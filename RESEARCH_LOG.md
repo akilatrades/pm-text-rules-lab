@@ -1,7 +1,7 @@
 # Research log
 
 Newest entries at the bottom. Every plan is committed before its run.
-Tests counted so far: **m = 4**.
+Tests counted so far: **m = 5**.
 
 ## 2026-12-10: Phase 0, captured data pinned
 
@@ -290,3 +290,49 @@ within 120 s of their 60-minute mark. One fill was traced by hand: NO bid
 6.5 contracts; the scorer's fill time matches the third. The numbers say
 nothing about H4-B. They show that the pipeline works and that a 60 s
 cadence is needed.
+
+## 2026-12-10: H4-04, H4-B under the earlier projects' fill standard (plan, written before the run)
+
+**Status:** exploratory, on the same captured data as H4-01 and H4-02.
+Counted as test 5 (m = 5). It cannot confirm H4-B; it shows whether
+H4-B's +2.28¢ survives the fill rule and live haircut the earlier projects
+used (the "tourist map", `sports-market-maker` log, 26 Nov 2026). It does
+not change H4-03, which runs as registered whatever this shows.
+
+**Data.** `kalshi_ladders`, the same 42 series, prints and filters as H4-02,
+plus the hourly candles (closing YES bid and ask of each hour with activity).
+Events are H4-B-qualifying exactly as in H4-02 (series median ≤ 2,911.5
+contracts in the prior 28 days, at least 5 events). All qualifying and
+non-qualifying events are scored; only the qualifying ones are tested.
+
+**Orders.** For each market and each hour starting from 14 to 4 hours before
+the anchor (so every order ends by 3 hours before): take the candle that
+ends exactly at the hour's start. Skip, and count, when there is none, when
+either side is empty (YES bid 0 or YES ask 1), or when the spread is under
+2¢ or over 15¢. Otherwise rest one YES bid at the YES bid + 1¢ and one NO
+bid at (1 − YES ask) + 1¢, for that hour only.
+
+**Fill.** An order fills, at its own price, if trades selling its side
+*strictly through* its price during that hour add up to at least 5
+contracts. YES bid at p: takers buying NO at YES prices below p. NO bid at
+q: takers buying YES at YES prices above 1 − q.
+
+**Measures.** Settlement net per fill = payoff − price − 1¢ fee. "After
+haircut" subtracts 2¢ more, the earlier projects' measured gap between
+paper and live NBA fills. Markout (descriptive): the held side's midpoint
+from the candle ending 2 hours after the order's hour start, minus the
+price, when that candle exists. Event-clustered; halves split at the median
+first-print date of qualifying events.
+
+**Bar ("survives the earlier standard").** On qualifying events: mean
+settlement net after the 2¢ haircut > 0, with the one-sided p of that
+passing Holm over all five tests at family level 0.0228; positive after the
+haircut in both halves; at least 1,000 fills and 100 events. Reported
+alongside: the same numbers before the haircut, and for non-qualifying
+events.
+
+**What follows.** Pass: H4-03 is the lab's top priority. Fail: H4-03 still
+runs as registered, but expectations are written down as low, and H1 and
+H2 get equal priority.
+
+**Labels.** Simulated, in-sample discovery, 5-contract trade-through queue.
