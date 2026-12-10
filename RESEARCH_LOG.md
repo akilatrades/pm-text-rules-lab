@@ -141,3 +141,47 @@ next step is forward recording of new small markets with order-book depth,
 scored first on markouts and then with a queue model.
 
 **Labels.** Simulated, in-sample discovery, first in line.
+
+## 2026-12-10: H4-02, small markets with a size known in advance (result)
+
+**B passes, A fails. H4 continues with rule B frozen; nothing trades.**
+Simulated, in-sample discovery, first in line. m = 3.
+
+Holm over the three tests (family level 0.0228): H4-02B p = 0.00002 passes,
+H4-01 p = 0.0003 passes, H4-02A p = 0.48 fails.
+
+| Measure, smallest tier | Fills | Events | Settlement net, ¢ per fill (t) | First / second half, ¢ | Close markout, ¢ (t) | Verdict |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| A: event volume before the fill | 2,002,075 | 14,229 | +0.01 (0.06) | +0.43 / −0.28 | −0.11 (−2.82) | Fail |
+| B: series' median event volume, prior 28 days | 177,972 | 4,619 | **+2.28 (4.10)** | +2.66 / +1.90 | +0.26 (0.63) | **Pass** |
+
+B dropped 373 of 14,229 events with fewer than 5 earlier events in the
+window. B's small tier holds events whose series' recent median is at most
+2,912 contracts.
+
+Diagnostics on B's small tier (descriptive, not counted):
+- 19 series; the largest supplies 15.6% of fills. Dropping any one series
+  leaves at least +2.16¢ (t 3.63).
+- 15–85¢ maker prices: +2.25¢ (t 3.57, 155,178 fills). Under 15¢: +9.68¢
+  (5,699 fills). Over 85¢: +0.11¢ (17,095 fills).
+- An extra 1¢ of cost per fill leaves +1.28¢.
+- Positive in 10 of 11 calendar months (June 2026: −0.50¢).
+
+Measure A failing says the H4-01 signal was mostly the after-the-fact
+sizing problem flagged there. B is a different claim: makers do better in
+series that are usually small.
+
+**Still unproven:** queue position (an earlier project's
+small-market selection lost its whole margin to it), the weak markout
+(t 0.63), the maker-fee assumption, and that this data was partly searched
+before.
+
+**Frozen rule H4-B (do not change; a change is a new entry):** a resting
+1-contract order on either side of a Kalshi sports or novelty market, before
+close, when the median total traded contracts of the same series' events
+closing in the 28 days before this event's first print is at most 2,912,
+with at least 5 such events. Every order also passes `lab/gates.py`.
+
+**Next:** forward recording of markets that qualify under H4-B, with
+order-book depth and trades, from a date after this entry. Scored first on
+markouts with a pessimistic queue model, then on settlement.

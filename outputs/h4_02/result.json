@@ -1,0 +1,194 @@
+{
+ "funnel": {
+  "series_with_trades": 46,
+  "series_after_exclusion": 42,
+  "prints_raw": 6006308,
+  "prints_settled_market": 6006308,
+  "prints_not_block": 6006308,
+  "prints_price_1_99": 6006308,
+  "prints_before_close": 6006224,
+  "events": 14229,
+  "tier_cut_contracts": [
+   3254.86,
+   25857.52
+  ],
+  "b_events_total": 14229,
+  "b_events_dropped_too_few_prior": 373,
+  "b_tier_cuts_contracts": [
+   2911.5,
+   25689.019999999997
+  ],
+  "a_tier_cuts_contracts": [
+   22587.960000000003,
+   149563.69
+  ]
+ },
+ "labels": "simulated, in-sample discovery, first in line",
+ "m": 3,
+ "A_event_volume_so_far": {
+  "small": {
+   "settle_net": {
+    "fills": 2002075,
+    "events": 14229,
+    "mean_cents": 0.012,
+    "se_cents": 0.202,
+    "t": 0.06,
+    "p_one_sided": 0.4769768034212834
+   },
+   "markout": {
+    "fills": 1884555,
+    "events": 13461,
+    "mean_cents": -0.111,
+    "se_cents": 0.039,
+    "t": -2.82,
+    "p_one_sided": 0.9976291178314988
+   },
+   "halves_settle_net_cents": {
+    "first": 0.425,
+    "second": -0.283
+   }
+  },
+  "medium": {
+   "settle_net": {
+    "fills": 2002074,
+    "events": 5058,
+    "mean_cents": -0.075,
+    "se_cents": 0.306,
+    "t": -0.25,
+    "p_one_sided": 0.5969255662543402
+   },
+   "markout": {
+    "fills": 1923117,
+    "events": 5027,
+    "mean_cents": -0.051,
+    "se_cents": 0.107,
+    "t": -0.48,
+    "p_one_sided": 0.6847779821338613
+   },
+   "halves_settle_net_cents": {
+    "first": -0.209,
+    "second": 0.002
+   }
+  },
+  "large": {
+   "settle_net": {
+    "fills": 2002075,
+    "events": 833,
+    "mean_cents": 1.734,
+    "se_cents": 2.383,
+    "t": 0.73,
+    "p_one_sided": 0.23341612428530834
+   },
+   "markout": {
+    "fills": 1981173,
+    "events": 828,
+    "mean_cents": -0.105,
+    "se_cents": 0.136,
+    "t": -0.77,
+    "p_one_sided": 0.7806810960240709
+   },
+   "halves_settle_net_cents": {
+    "first": 0.323,
+    "second": 2.235
+   }
+  },
+  "verdict": {
+   "mean_positive": "True",
+   "holm": false,
+   "both_halves_positive": false,
+   "markout_positive": "False",
+   "min_events_100": true,
+   "min_fills_2000": true,
+   "pass": false
+  }
+ },
+ "B_series_history": {
+  "small": {
+   "settle_net": {
+    "fills": 177972,
+    "events": 4619,
+    "mean_cents": 2.279,
+    "se_cents": 0.555,
+    "t": 4.1,
+    "p_one_sided": 2.0332560758400534e-05
+   },
+   "markout": {
+    "fills": 147712,
+    "events": 3895,
+    "mean_cents": 0.264,
+    "se_cents": 0.418,
+    "t": 0.63,
+    "p_one_sided": 0.2637057865101755
+   },
+   "halves_settle_net_cents": {
+    "first": 2.66,
+    "second": 1.895
+   }
+  },
+  "medium": {
+   "settle_net": {
+    "fills": 995646,
+    "events": 4618,
+    "mean_cents": 0.506,
+    "se_cents": 0.506,
+    "t": 1.0,
+    "p_one_sided": 0.15850625862613654
+   },
+   "markout": {
+    "fills": 907647,
+    "events": 4614,
+    "mean_cents": 0.273,
+    "se_cents": 0.315,
+    "t": 0.87,
+    "p_one_sided": 0.19318777827161915
+   },
+   "halves_settle_net_cents": {
+    "first": 0.95,
+    "second": 0.236
+   }
+  },
+  "large": {
+   "settle_net": {
+    "fills": 4687164,
+    "events": 4619,
+    "mean_cents": 0.547,
+    "se_cents": 1.085,
+    "t": 0.5,
+    "p_one_sided": 0.30714985309935616
+   },
+   "markout": {
+    "fills": 4592420,
+    "events": 4619,
+    "mean_cents": -0.164,
+    "se_cents": 0.057,
+    "t": -2.86,
+    "p_one_sided": 0.997900828951249
+   },
+   "halves_settle_net_cents": {
+    "first": -0.194,
+    "second": 0.92
+   }
+  },
+  "verdict": {
+   "mean_positive": "True",
+   "holm": true,
+   "both_halves_positive": true,
+   "markout_positive": "True",
+   "min_events_100": true,
+   "min_fills_2000": true,
+   "pass": true
+  }
+ },
+ "holm": {
+  "p": {
+   "H4-01": 0.00031773620324766734,
+   "H4-02A": 0.4769768034212834,
+   "H4-02B": 2.0332560758400534e-05
+  },
+  "passes": {
+   "H4-02B": true,
+   "H4-01": true,
+   "H4-02A": false
+  }
+ }
+}

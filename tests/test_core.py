@@ -74,3 +74,12 @@ def test_kalshi_fee_rounds_up_per_order():
     assert gates.kalshi_fee(0.50, 1, 0.0175) == pytest.approx(0.01)  # 0.44c -> 1c
     assert gates.kalshi_fee(0.50, 100, 0.0175) == pytest.approx(0.0044)
     assert math.isclose(gates.kalshi_fee(0.99, 1, 0.07), 0.01)
+
+
+def test_holm_steps_down_and_stops():
+    from research.h4_02_ex_ante import holm
+
+    assert holm({"a": 0.001, "b": 0.01, "c": 0.02}) == {"a": True, "b": True, "c": True}
+    assert holm({"a": 0.001, "b": 0.02, "c": 0.0001}) == {"c": True, "a": True, "b": True}
+    assert holm({"a": 0.009, "b": 0.001, "c": 0.5}) == {"b": True, "a": True, "c": False}
+    assert holm({"a": 0.012, "b": 0.001, "c": 0.013}) == {"b": True, "a": False, "c": False}

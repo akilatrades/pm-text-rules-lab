@@ -89,7 +89,7 @@ def clustered(df: pd.DataFrame, col: str) -> dict:
     if n == 0:
         return {"fills": 0}
     mean = d[col].mean()
-    r = (d[col] - mean).groupby(d.event_ticker).sum()
+    r = (d[col] - mean).groupby(d.event_ticker, observed=True).sum()
     g = len(r)
     se = np.sqrt((r**2).sum() * g / max(g - 1, 1)) / n
     tval = mean / se if se > 0 else float("nan")
