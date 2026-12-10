@@ -482,3 +482,44 @@ far too rare to trade (6 in 1,021 XRP windows, worth about 0.6¢ a $1 pair
 before fees). A pair bought only when XRP sits within the rounding band of
 the strike in the last minute could be different; that would be a separate,
 pre-registered H1-03, using the captured quote recordings.
+
+## 2026-12-10: H2-01 result: the gate is technically open, but trades are too sparse to time the reaction
+
+Descriptive; captured 2025–26 prices (discovery data); not counted (m = 5).
+
+**Reports.** 13,006 official injury reports fetched (30 Dec 2025 – 12 Feb
+2026 and 1 Mar – 30 May 2026, 96 a day; none are served for 21 Oct – 29 Dec
+2025 or 13 – 28 Feb 2026). Each is uploaded 4–9 s after its slot (median
+5 s, from HTTP Last-Modified). Parser: 852,030 player rows; on 300 random
+reports (50 required) the parsed rows equal an independent count of status
+words in the status column, 3,152 of 3,152 in the 50 reported. An earlier
+version swept the team name into the first player of each team; the
+independent count was added because the first check shared the parser's
+pattern and could not see that.
+
+**Events.** 2,886 game-day status changes between consecutive reports; 317
+for players with a Kalshi prop that day; 108 with trades both in the 30
+minutes before and the 60 minutes after the upload. All 108 are
+improvements (61 Questionable → Available, 44 Probable → Available, 3
+Questionable → Probable): no change to a worse status had trades on both
+sides of the upload in that player's own markets.
+
+| Measure (108 events) | Q1 | Median | Q3 |
+| --- | ---: | ---: | ---: |
+| Absolute move, −30 to +60 min, ¢ | 1.0 | 2.0 | 3.8 |
+| Share of the move done before upload (53 events with a move of 2¢+) | 0.0 | 0.0 | 0.5 |
+| Minutes to 80% of the post-upload move (75 events with 1¢+) | 14 | 24 | 39 |
+
+**Decision, as registered:** median latency 24 minutes (> 2) and median
+pre-move share 0 (< 50%), so the rule says a reaction window exists.
+
+**Reading, which limits that.** These are trade prices in thin markets. In
+the largest event (Keyonte George assists, 9 Mar 2026, +14¢), the first
+trade after the upload came 8.8 minutes later and was already at the new
+price: quotes may have moved within seconds and the next trade simply
+arrived later. Trade-based latency therefore overstates the window, and
+the median move (2¢) is about the size of one taker fee plus the spread.
+The registered next step (H2-02, a profit test) would not be informative on
+this data. A new entry first measures **quote** latency around report
+uploads with books recorded every few seconds, forward, before any profit
+test.

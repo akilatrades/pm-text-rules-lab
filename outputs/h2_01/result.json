@@ -1,0 +1,71 @@
+{
+ "labels": "descriptive; captured 2025-26 prices (discovery data)",
+ "m": 5,
+ "reports": 13006,
+ "first_slot": "2025-12-30T11:00",
+ "last_slot": "2026-05-30T23:45",
+ "parser_check_50": {
+  "reports_equal": 50,
+  "rows_parsed": 3152,
+  "status_lines": 3152
+ },
+ "upload_minus_slot_s": {
+  "p05": 4.0,
+  "median": 5.0,
+  "p95": 9.0
+ },
+ "parsed_rows": 852030,
+ "status_changes_game_day": 2886,
+ "events_with_prices": 108,
+ "events_with_player_markets": 317,
+ "all": {
+  "events": 108,
+  "with_total_move_2c": 53,
+  "with_post_move_1c": 75,
+  "pre_share": {
+   "q25": 0.0,
+   "median": 0.0,
+   "q75": 0.5
+  },
+  "latency_min": {
+   "q25": 14.0,
+   "median": 24.0,
+   "q75": 39.0
+  },
+  "abs_total_move_cents": {
+   "q25": 1.0,
+   "median": 2.0,
+   "q75": 3.826
+  }
+ },
+ "better": {
+  "events": 108,
+  "with_total_move_2c": 53,
+  "with_post_move_1c": 75,
+  "pre_share": {
+   "q25": 0.0,
+   "median": 0.0,
+   "q75": 0.5
+  },
+  "latency_min": {
+   "q25": 14.0,
+   "median": 24.0,
+   "q75": 39.0
+  },
+  "abs_total_move_cents": {
+   "q25": 1.0,
+   "median": 2.0,
+   "q75": 3.826
+  }
+ },
+ "by_transition": {
+  "Questionable -> Available": 61,
+  "Probable -> Available": 44,
+  "Questionable -> Probable": 3
+ },
+ "decision": {
+  "median_latency_min": 24.0,
+  "median_pre_share": 0.0,
+  "no_window": false
+ }
+}
