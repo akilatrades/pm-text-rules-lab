@@ -1,7 +1,7 @@
 # Research log
 
 Newest entries at the bottom. Every plan is committed before its run.
-Tests counted so far: **m = 3**.
+Tests counted so far: **m = 4**.
 
 ## 2026-12-10: Phase 0, captured data pinned
 
@@ -185,3 +185,75 @@ with at least 5 such events. Every order also passes `lab/gates.py`.
 **Next:** forward recording of markets that qualify under H4-B, with
 order-book depth and trades, from a date after this entry. Scored first on
 markouts with a pessimistic queue model, then on settlement.
+
+## 2026-12-10: H4-B clarifications (no change to the rule)
+
+Facts about the data behind H4-02 that the frozen rule inherits, written
+down before any forward data exists. The old download (`backfill_ladders`
+in `sports-market-maker`, read to establish provenance only) kept settled
+markets whose ticker ends in a number and whose volume is positive, and
+trades only from 14 to 3 hours before each market's anchor time
+(occurrence time, else expected expiration, else close). So H4-B's event
+volume and its fills both come from that window, and the forward test uses
+the same window. `lab/h4b.py` implements the rule. On the historical data it
+agrees with H4-02's small tier for 14,212 of 14,229 events; the other 17
+are ties at exactly 2,911.5 contracts, which "at most 2,912" includes.
+
+## 2026-12-10: H4-03, forward paper test of H4-B (plan, written before any data is recorded)
+
+**Status:** confirmatory. Counted as test 4 (m = 4). Paper: simulated fills
+on order books recorded after this entry. Out of sample.
+
+**Question.** Do 1-contract resting orders placed under H4-B earn a positive
+price movement after their fills on new data, with a pessimistic queue?
+
+**Universe and qualification.** The 42 series in `lab/h4b.py`. Each day the
+recorder computes, per series, the median window volume of events that
+closed in the prior 28 days, from Kalshi's public trades. A series
+qualifies for an event if that median, as of the event's window start, is
+at most 2,911.5 contracts with at least 5 earlier events.
+
+**Recording.** For qualifying events, from 14 to 3 hours before the anchor:
+order books (10 levels per side) for every ladder market, target every 60 s,
+achieved cadence reported; all public trades; market results after
+settlement. Public endpoints only, read-only. Every file carries receipt
+times. The recorder writes a heartbeat; a stale heartbeat is a gap, and gaps
+are reported, never filled.
+
+**Orders (simulated).** On the hour, at the first book received in that hour
+for each market side with no resting simulated order, place one contract at
+that side's best bid (join, not improve). Queue ahead = displayed size at
+that price. The order fills when contracts traded at its price after it was
+placed exceed the queue ahead, or at once on any trade through its price.
+Cancellations ahead are ignored (pessimistic). Unfilled orders cancel at 3
+hours before the anchor. One open order per market side. Every order passes
+`lab/gates.py`; G3 uses the book's receipt age at placement (at most 90 s
+here, since books arrive every 60 s) and G4 is met by construction.
+
+**Measures, per filled order.** Primary: 60-minute markout = the held
+side's midpoint 60 minutes after the fill minus the fill price, before fee.
+Secondary: settlement net = payoff − price − 1¢ fee. Also reported: the same
+markouts for unfilled orders, from placement time, and improve-by-1¢ orders
+(descriptive, not counted).
+
+**Pass bar.**
+1. Mean 60-minute markout > 0, event-clustered, one-sided p passing Holm
+   over all four tests at family level 0.0228.
+2. Mean settlement net ≥ 0.
+3. Mean markout positive in both halves (split by event date).
+4. At least 1,000 filled orders and 100 events.
+
+**Duration.** Recording starts once deployed and runs until both minimums
+are met or 10 weeks pass, whichever is first. Before the end, only coverage
+and heartbeat are read, never outcomes. If the minimums are not met at 10
+weeks, the result is "inconclusive" and nothing is promoted.
+
+**Power.** One contract's settlement has a standard deviation of about 44¢;
+at 1,000 fills with a design effect of 2, the standard error is about 2¢, so
+settlement alone cannot detect +2¢. That is why the markout is primary. Its
+standard deviation is measured at the end and the minimum detectable effect
+reported.
+
+**Kill rule.** Mean markout ≤ 0 or settlement net < 0: H4 stops. Passing
+earns a small live check with a budget the owner sets, scored on the same
+measures against these paper results.
