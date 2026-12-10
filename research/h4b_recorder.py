@@ -91,7 +91,8 @@ def window_volume(client: Client, m: dict) -> float:
     return total
 
 
-def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES) -> pd.DataFrame:
+def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES,
+                    deadline: float = float("inf")) -> pd.DataFrame:
     """Window volume of every settled event closing in the last 29 days.
     Settled events never change, so cached events are not fetched again."""
     path = store.root / "event_volumes.csv"
@@ -100,6 +101,9 @@ def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES)
     lo = int(now - h4b.LOOKBACK_S - 86400)
     rows = []
     for s in series:
+        if time.time() > deadline:
+            print("volume refresh stopped at the deadline; the rest continues next run", flush=True)
+            break
         markets = [m for m in client.markets(s, status="settled", min_close_ts=lo, max_close_ts=int(now))
                    if h4b.is_ladder_market(m) and m.get("result") in ("yes", "no")]
         by_event: dict[str, list] = {}
@@ -112,6 +116,8 @@ def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES)
             close = max(float(to_seconds([m["close_time"]])[0]) for m in ms)
             rows.append({"series": s, "event_ticker": ev, "close_ts": close, "contracts": vol, "markets": len(ms)})
         print(f"{s}: {len(by_event)} settled events in window, {sum(r['series'] == s for r in rows)} new", flush=True)
+        out = pd.concat([have, pd.DataFrame(rows)], ignore_index=True) if rows else have
+        out.to_csv(path, index=False)  # saved after every series
     out = pd.concat([have, pd.DataFrame(rows)], ignore_index=True) if rows else have
     out.to_csv(path, index=False)
     return out
@@ -231,7 +237,7 @@ def cmd_qualify(client, store):
 
 def cmd_record(client, store, minutes: float | None = None):
     stop_at = time.time() + 60 * minutes if minutes else float("inf")
-    vol = refresh_volumes(client, store, time.time())
+    vol = refresh_volumes(client, store, time.time(), deadline=stop_at - 600)
     rec = Recorder(client, store, vol, rate=client.rate)
     last_volume_refresh = time.time()
     while time.time() < stop_at:
