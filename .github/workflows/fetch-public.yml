@@ -1,0 +1,65 @@
+# Public data for H1-01, H1-02 and H2-01 (RESEARCH_LOG.md, 10 Dec 2026).
+# Read-only, no secrets. Each job appends its files to its own branch.
+name: fetch-public
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Which fetches (comma list: kalshi,pmus,nba)"
+        default: "kalshi,pmus,nba"
+permissions:
+  contents: write
+jobs:
+  kalshi:
+    if: contains(github.event.inputs.jobs, 'kalshi')
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas pyarrow numpy scipy
+      - run: python -m research.fetch_public kalshi-crypto-results out --start 2026-11-28 --end 2026-12-11
+      - run: python -m research.fetch_public kalshi-series out
+      - run: python -m research.fetch_public kalshi-events out
+      - name: Publish
+        if: always()
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+        run: bash .github/publish_fetched.sh fetched-kalshi out
+  pmus:
+    if: contains(github.event.inputs.jobs, 'pmus')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas pyarrow numpy scipy "polymarket-us>=2.4.1,<3"
+      - run: python -m research.fetch_public pmus-catalog out
+      - name: Publish
+        if: always()
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+        run: bash .github/publish_fetched.sh fetched-pmus out
+  nba:
+    if: contains(github.event.inputs.jobs, 'nba')
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        part:
+          - { start: "2025-10-21", end: "2025-12-31" }
+          - { start: "2026-01-01", end: "2026-02-28" }
+          - { start: "2026-03-01", end: "2026-04-30" }
+          - { start: "2026-05-01", end: "2026-06-20" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q poppler-utils && pip install pandas pyarrow numpy scipy
+      - run: python -m research.fetch_public nba-injury out --start ${{ matrix.part.start }} --end ${{ matrix.part.end }}
+      - name: Publish
+        if: always()
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+        run: bash .github/publish_fetched.sh fetched-nba out

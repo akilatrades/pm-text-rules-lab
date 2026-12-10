@@ -198,3 +198,18 @@ def test_sampling_is_deterministic_and_capped():
     a = rec.sample(ts, 10)
     assert len(a) == 10 and a == rec.sample(list(reversed(ts)), 10)
     assert rec.capacity(3.0) == 142
+
+
+def test_nba_report_urls_match_the_published_pattern():
+    from datetime import date
+
+    from research.fetch_public import _slot_urls
+
+    urls = dict(_slot_urls(date(2026, 11, 19)))
+    assert len(urls) == 96
+    base = "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-19_"
+    assert urls["2026-11-19T00:00"] == base + "12_00AM.pdf"
+    assert urls["2026-11-19T06:00"] == base + "06_00AM.pdf"
+    assert urls["2026-11-19T11:30"] == base + "11_30AM.pdf"
+    assert urls["2026-11-19T12:15"] == base + "12_15PM.pdf"
+    assert urls["2026-11-19T21:45"] == base + "09_45PM.pdf"
