@@ -1,0 +1,324 @@
+{
+ "funnel": {
+  "series_with_trades": 46,
+  "series_after_exclusion": 42,
+  "prints_raw": 6006308,
+  "prints_settled_market": 6006308,
+  "prints_not_block": 6006308,
+  "prints_price_1_99": 6006308,
+  "prints_before_close": 6006224,
+  "events": 14229,
+  "tier_cut_contracts": [
+   3254.86,
+   25857.52
+  ]
+ },
+ "labels": "simulated, in-sample discovery, first in line",
+ "m": 1,
+ "small": {
+  "settle_net": {
+   "fills": 100949,
+   "events": 4743,
+   "mean_cents": 1.39,
+   "se_cents": 0.407,
+   "t": 3.42,
+   "p_one_sided": 0.00031773620324766734
+  },
+  "markout": {
+   "fills": 72504,
+   "events": 3975,
+   "mean_cents": 0.15,
+   "se_cents": 0.107,
+   "t": 1.41,
+   "p_one_sided": 0.07985024258504608
+  },
+  "halves_settle_net_cents": {
+   "first": 2.341,
+   "second": 0.328
+  }
+ },
+ "medium": {
+  "settle_net": {
+   "fills": 745013,
+   "events": 4743,
+   "mean_cents": 0.409,
+   "se_cents": 0.304,
+   "t": 1.34,
+   "p_one_sided": 0.08944125646723577
+  },
+  "markout": {
+   "fills": 665073,
+   "events": 4743,
+   "mean_cents": 0.189,
+   "se_cents": 0.067,
+   "t": 2.82,
+   "p_one_sided": 0.002377051096176775
+  },
+  "halves_settle_net_cents": {
+   "first": 0.944,
+   "second": 0.106
+  }
+ },
+ "large": {
+  "settle_net": {
+   "fills": 5160262,
+   "events": 4743,
+   "mean_cents": 0.562,
+   "se_cents": 0.991,
+   "t": 0.57,
+   "p_one_sided": 0.28525157157860936
+  },
+  "markout": {
+   "fills": 5051268,
+   "events": 4743,
+   "mean_cents": -0.129,
+   "se_cents": 0.08,
+   "t": -1.62,
+   "p_one_sided": 0.947471405632865
+  },
+  "halves_settle_net_cents": {
+   "first": -0.004,
+   "second": 0.857
+  }
+ },
+ "small_by_maker_price": {
+  "<15c": {
+   "settle_net": {
+    "fills": 3512,
+    "events": 903,
+    "mean_cents": 8.428,
+    "se_cents": 1.585,
+    "t": 5.32,
+    "p_one_sided": 5.27598581397948e-08
+   },
+   "markout": {
+    "fills": 2418,
+    "events": 535,
+    "mean_cents": 8.334,
+    "se_cents": 1.179,
+    "t": 7.07,
+    "p_one_sided": 7.690223669367056e-13
+   }
+  },
+  "15-85c": {
+   "settle_net": {
+    "fills": 88853,
+    "events": 4641,
+    "mean_cents": 1.313,
+    "se_cents": 0.447,
+    "t": 2.94,
+    "p_one_sided": 0.0016576555466556778
+   },
+   "markout": {
+    "fills": 65661,
+    "events": 3899,
+    "mean_cents": -0.044,
+    "se_cents": 0.106,
+    "t": -0.42,
+    "p_one_sided": 0.6609637811186213
+   }
+  },
+  ">85c": {
+   "settle_net": {
+    "fills": 8584,
+    "events": 1638,
+    "mean_cents": -0.693,
+    "se_cents": 0.615,
+    "t": -1.13,
+    "p_one_sided": 0.8701089426136652
+   },
+   "markout": {
+    "fills": 4425,
+    "events": 937,
+    "mean_cents": -1.435,
+    "se_cents": 0.286,
+    "t": -5.02,
+    "p_one_sided": 0.9999997399084647
+   }
+  }
+ },
+ "small_by_series": [
+  {
+   "series": "KXMLBRBI",
+   "fills": 16714,
+   "events": 723,
+   "settle_net_cents": 0.36
+  },
+  {
+   "series": "KXMLBOUTS",
+   "fills": 14278,
+   "events": 389,
+   "settle_net_cents": 1.54
+  },
+  {
+   "series": "KXNHLGOAL",
+   "fills": 7809,
+   "events": 216,
+   "settle_net_cents": 0.88
+  },
+  {
+   "series": "KXNBASTL",
+   "fills": 7684,
+   "events": 546,
+   "settle_net_cents": 1.89
+  },
+  {
+   "series": "KXMLBTB",
+   "fills": 7568,
+   "events": 130,
+   "settle_net_cents": 0.79
+  },
+  {
+   "series": "KXNHLPTS",
+   "fills": 6196,
+   "events": 640,
+   "settle_net_cents": 4.14
+  },
+  {
+   "series": "KXNBABLK",
+   "fills": 6053,
+   "events": 471,
+   "settle_net_cents": -3.55
+  },
+  {
+   "series": "KXWNBAAST",
+   "fills": 5356,
+   "events": 166,
+   "settle_net_cents": -1.63
+  },
+  {
+   "series": "KXWNBA3PT",
+   "fills": 5277,
+   "events": 163,
+   "settle_net_cents": 6.74
+  },
+  {
+   "series": "KXNHLAST",
+   "fills": 5168,
+   "events": 594,
+   "settle_net_cents": 1.58
+  },
+  {
+   "series": "KXWNBAREB",
+   "fills": 4244,
+   "events": 95,
+   "settle_net_cents": 0.8
+  },
+  {
+   "series": "KXEPLGOAL",
+   "fills": 2222,
+   "events": 156,
+   "settle_net_cents": 5.94
+  },
+  {
+   "series": "KXNFLPASSYDS",
+   "fills": 1526,
+   "events": 56,
+   "settle_net_cents": 2.13
+  },
+  {
+   "series": "KXNFLREC",
+   "fills": 1377,
+   "events": 69,
+   "settle_net_cents": 5.77
+  },
+  {
+   "series": "KXNFLRECYDS",
+   "fills": 1338,
+   "events": 41,
+   "settle_net_cents": 3.18
+  },
+  {
+   "series": "KXNFLPASSTDS",
+   "fills": 1303,
+   "events": 56,
+   "settle_net_cents": 3.09
+  },
+  {
+   "series": "KXNFLRSHYDS",
+   "fills": 1287,
+   "events": 42,
+   "settle_net_cents": 7.38
+  },
+  {
+   "series": "KXMLBKS",
+   "fills": 1221,
+   "events": 24,
+   "settle_net_cents": 0.82
+  },
+  {
+   "series": "KXLALIGAGOAL",
+   "fills": 1146,
+   "events": 21,
+   "settle_net_cents": 1.16
+  },
+  {
+   "series": "KXWNBAPTS",
+   "fills": 1055,
+   "events": 24,
+   "settle_net_cents": 0.56
+  },
+  {
+   "series": "KXUCLGOAL",
+   "fills": 889,
+   "events": 61,
+   "settle_net_cents": -2.28
+  },
+  {
+   "series": "KXNFLLONGREC",
+   "fills": 529,
+   "events": 25,
+   "settle_net_cents": -6.59
+  },
+  {
+   "series": "KXNFLFFPTS",
+   "fills": 267,
+   "events": 17,
+   "settle_net_cents": -1.07
+  },
+  {
+   "series": "KXMLBHR",
+   "fills": 146,
+   "events": 6,
+   "settle_net_cents": 10.23
+  },
+  {
+   "series": "KXUEFANLGOAL",
+   "fills": 134,
+   "events": 4,
+   "settle_net_cents": 16.87
+  },
+  {
+   "series": "KXWCTEAMGOALS",
+   "fills": 95,
+   "events": 5,
+   "settle_net_cents": -7.38
+  },
+  {
+   "series": "KXWCTOTALGOAL",
+   "fills": 52,
+   "events": 1,
+   "settle_net_cents": -5.79
+  },
+  {
+   "series": "KXWCCLUBGOALS",
+   "fills": 14,
+   "events": 1,
+   "settle_net_cents": 15.79
+  },
+  {
+   "series": "KXWCGAMEGOALS",
+   "fills": 1,
+   "events": 1,
+   "settle_net_cents": 0.0
+  }
+ ],
+ "verdict": {
+  "mean_positive": "True",
+  "t_ge_2": true,
+  "both_halves_positive": true,
+  "min_events_100": true,
+  "min_fills_2000": true,
+  "pass": true
+ }
+}

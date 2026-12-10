@@ -19,7 +19,7 @@ Separate from earlier projects: it takes their lessons
 | H1 | Rule wording: look-alike contracts that resolve differently, across Kalshi and Polymarket US | Needs Kalshi rules text (fetch) |
 | H2 | Text into features: how fast prices react to injury reports and Fed text | Needs timestamped text (fetch) |
 | H3 | Media sentiment against large-trader positioning | Parked: no data |
-| H4 | Resting orders in small niche markets | H4-01 in [`RESEARCH_LOG.md`](RESEARCH_LOG.md) |
+| H4 | Resting orders in small niche markets | H4-01 passed its screen weakly (+1.39¢ a fill, simulated, first in line); follow-up H4-02 next |
 
 ## Commands
 

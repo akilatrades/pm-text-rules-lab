@@ -1,7 +1,7 @@
 # Research log
 
 Newest entries at the bottom. Every plan is committed before its run.
-Tests counted so far: **m = 1** (after H4-01).
+Tests counted so far: **m = 1**.
 
 ## 2026-12-10: Phase 0, captured data pinned
 
@@ -61,3 +61,48 @@ on this data. A pass only earns a pre-registered follow-up with a tier rule
 known in advance, scored on newly recorded data.
 
 **Labels.** Simulated, in-sample (discovery), first in line.
+
+## 2026-12-10: H4-01, do makers earn more in small markets? (result)
+
+**Passes the screen, weakly. H4 stays alive; nothing is promoted.**
+Simulated, in-sample discovery, first in line. m = 1.
+
+Funnel: 46 series → 42 after the NBA exclusion; 6,006,308 prints; none
+dropped as unsettled, block or out of the 1–99¢ range; 84 dropped as after
+close. 14,229 events, split into terciles at 3,255 and 25,858 contracts.
+
+| Tier | Fills | Events | Settlement net, ¢ per fill (t) | First / second half, ¢ | Close markout, ¢ (t) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Small | 100,949 | 4,743 | **+1.39 (3.42)** | +2.34 / +0.33 | +0.15 (1.41) |
+| Medium | 745,013 | 4,743 | +0.41 (1.34) | +0.94 / +0.11 | +0.19 (2.82) |
+| Large | 5,160,262 | 4,743 | +0.56 (0.57) | −0.00 / +0.86 | −0.13 (−1.62) |
+
+Every item of the bar is met: mean above 0, t 3.42 against 2, both halves
+positive, 4,743 events and 100,949 fills.
+
+Checks: settlement net recomputed independently as minus the taker's
+profit minus the fee, matching to 1e-16. Three rows checked by hand. The
+top 20 of 4,743 small events supply $570 of the $1,403 simulated total; the
+bottom 20 lose $617.
+
+Small tier by maker price (descriptive, not counted): under 15¢ +8.43¢
+(t 5.32, 3,512 fills); 15–85¢ +1.31¢ (t 2.94, 88,853 fills); over 85¢
+−0.69¢ (t −1.13, 8,584 fills). The close markout swings with price in the
+same way (+8.33¢, −0.04¢, −1.44¢), which is partly the bounce between bid
+and ask, not information.
+
+**Why it is weak:**
+1. The tier uses each event's final volume, which is not known at trade
+   time. Events where news moved prices draw volume and land in the larger
+   tiers, so "small" partly means "nothing happened". The planned follow-up
+   needs a tier known in advance.
+2. The second half (+0.33¢) is a seventh of the first (+2.34¢).
+3. The close markout does not confirm it (t 1.41).
+4. First in line: queue position and other makers are not modelled. Every
+   fill here happened to someone; it may not have reached our order.
+
+**Next (to be pre-registered before running):** H4-02, the same question
+with a tier known in advance: the event's traded volume *before* each fill
+and the series' median event volume in earlier weeks. That still uses
+discovery data and counts as test 2. Only a pass there earns a frozen rule
+and forward recording of new small markets with depth.
