@@ -1,7 +1,7 @@
 # Research log
 
 Newest entries at the bottom. Every plan is committed before its run.
-Tests counted so far: **m = 1**.
+Tests counted so far: **m = 3**.
 
 ## 2026-12-10: Phase 0, captured data pinned
 
@@ -106,3 +106,38 @@ with a tier known in advance: the event's traded volume *before* each fill
 and the series' median event volume in earlier weeks. That still uses
 discovery data and counts as test 2. Only a pass there earns a frozen rule
 and forward recording of new small markets with depth.
+
+## 2026-12-10: H4-02, small markets with a size known in advance (plan, written before the run)
+
+**Status:** exploratory, same discovery data as H4-01. Two counted tests,
+2 and 3, so m = 3 after this entry.
+
+**Question.** Does H4-01's small-market maker profit survive when "small"
+is measured only with information available before each fill?
+
+**Data and fills.** Exactly as H4-01: the same 42 series, filters, maker
+side, 1¢ fee, settlement net, close markout, event clustering and halves.
+
+**Two size measures, each a counted test:**
+- **A (test 2), event volume so far:** contracts traded in the same event
+  strictly before the print. Tier = tercile over all fills of this measure.
+  Primary cell: bottom tercile.
+- **B (test 3), series history:** for each event, the median total
+  contracts of the same series' events that closed in the 28 days before
+  the event's first print. Events with fewer than 5 such earlier events are
+  dropped and counted. Tier = tercile over events of this measure, events
+  weighted equally. Primary cell: bottom tercile.
+
+Tier cut points use only the size measure, never outcomes.
+
+**Pass bar, for each test separately:** settlement net mean > 0; one-sided
+p passes Holm across every test counted so far (H4-01, A, B) at family level
+0.0228; positive in both halves; close markout mean > 0 (new, stricter than
+H4-01); at least 100 events and 2,000 fills.
+
+**Kill rule.** If both A and B fail, H4 stops on captured data and the stop
+is logged. If either passes, its rule is frozen exactly as run, and the only
+next step is forward recording of new small markets with order-book depth,
+scored first on markouts and then with a queue model.
+
+**Labels.** Simulated, in-sample discovery, first in line.
