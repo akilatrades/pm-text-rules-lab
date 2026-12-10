@@ -1,0 +1,130 @@
+{
+ "funnel": {
+  "kalshi_markets_fetched": 110418,
+  "pmus_15m_windows": 4117,
+  "kalshi_in_pmus_date_range": 4128,
+  "kalshi_duplicate_windows": 0,
+  "pairs": 4085,
+  "pmus_unmatched": 32,
+  "kalshi_unmatched": 43,
+  "pairs_both_settled": 4085
+ },
+ "labels": "descriptive; settled outcomes, not trades",
+ "disagree": {
+  "count": 6,
+  "share": 0.00147
+ },
+ "by_asset": {
+  "btc": {
+   "pairs": 1022,
+   "disagree": 0
+  },
+  "eth": {
+   "pairs": 1021,
+   "disagree": 0
+  },
+  "sol": {
+   "pairs": 1021,
+   "disagree": 0
+  },
+  "xrp": {
+   "pairs": 1021,
+   "disagree": 6
+  }
+ },
+ "by_move": {
+  "<0.01%": {
+   "pairs": 93,
+   "disagree": 6
+  },
+  "0.01-0.05%": {
+   "pairs": 428,
+   "disagree": 0
+  },
+  ">0.05%": {
+   "pairs": 3561,
+   "disagree": 0
+  }
+ },
+ "pm_ties": 2,
+ "pm_tie_outcomes": {
+  "1": 2
+ },
+ "reference_price_diff_rel_quantiles": {
+  "0.05": -3.75e-05,
+  "0.5": 0.0,
+  "0.95": 3.59e-05
+ },
+ "settlement_value_diff_rel_quantiles": {
+  "0.05": -3.75e-05,
+  "0.5": 0.0,
+  "0.95": 3.68e-05
+ },
+ "base_rates": {
+  "kalshi_yes": 0.4793,
+  "pmus_up": 0.4778
+ },
+ "kalshi_rules_example": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 11:00 PM EST on Nov 28, 2026 is at least the simple average of the sixty seconds of CF Benchmarks' BRTI before 10:45 PM EST on November 28, 2026, then the market resolves to Yes.",
+ "disagree_examples": [
+  {
+   "slug": "cpcxrp-xrp-updown-15m-2026-11-29-0630z",
+   "ticker": "KXXRP15M-26NOV290145-45",
+   "price_to_beat": 0.93444,
+   "k_strike": 0.9344,
+   "settlement_price": 0.93443,
+   "k_value": 0.9344,
+   "settlement": 0,
+   "k_result": "yes"
+  },
+  {
+   "slug": "cpcxrp-xrp-updown-15m-2026-11-30-0700z",
+   "ticker": "KXXRP15M-26NOV300215-15",
+   "price_to_beat": 0.94691,
+   "k_strike": 0.9469,
+   "settlement_price": 0.94685,
+   "k_value": 0.9469,
+   "settlement": 0,
+   "k_result": "yes"
+  },
+  {
+   "slug": "cpcxrp-xrp-updown-15m-2026-11-30-0800z",
+   "ticker": "KXXRP15M-26NOV300315-15",
+   "price_to_beat": 0.94303,
+   "k_strike": 0.943,
+   "settlement_price": 0.94297,
+   "k_value": 0.943,
+   "settlement": 0,
+   "k_result": "yes"
+  },
+  {
+   "slug": "cpcxrp-xrp-updown-15m-2026-11-30-1745z",
+   "ticker": "KXXRP15M-26NOV301300-00",
+   "price_to_beat": 0.92902,
+   "k_strike": 0.929,
+   "settlement_price": 0.92897,
+   "k_value": 0.929,
+   "settlement": 0,
+   "k_result": "yes"
+  },
+  {
+   "slug": "cpcxrp-xrp-updown-15m-2026-12-02-0330z",
+   "ticker": "KXXRP15M-26DEC012245-45",
+   "price_to_beat": 0.94343,
+   "k_strike": 0.9434,
+   "settlement_price": 0.94336,
+   "k_value": 0.9434,
+   "settlement": 0,
+   "k_result": "yes"
+  },
+  {
+   "slug": "cpcxrp-xrp-updown-15m-2026-12-09-1200z",
+   "ticker": "KXXRP15M-26DEC090715-15",
+   "price_to_beat": 0.79593,
+   "k_strike": 0.7959,
+   "settlement_price": 0.79592,
+   "k_value": 0.7959,
+   "settlement": 0,
+   "k_result": "yes"
+  }
+ ]
+}

@@ -441,3 +441,44 @@ across events; split by status direction.
 median pre-move share is above 50%, there is no reaction window a
 REST-polling reader can use: H2 stops for injury reports. Otherwise H2-02,
 a pre-registered profit test, is written.
+
+## 2026-12-10: H1-02 result: matching crypto windows settle differently 0.15% of the time, all XRP, all from rounding
+
+Descriptive; settled outcomes, not trades; not counted (m = 5).
+
+Data: 4,117 Polymarket US 15-minute windows (captured `results_v2`, 29 Nov –
+9 Dec 2026; blob ids match the manifest) and Kalshi's settled KXBTC15M,
+KXETH15M, KXSOL15M and KXXRP15M markets fetched on 10 Dec (110,418 markets
+returned; the date filter was not applied server-side, so it is applied
+here). Funnel: 4,128 Kalshi markets in the date range, 4,085 pairs on asset
+and window end to the second, 32 Polymarket US and 43 Kalshi windows
+unmatched, all 4,085 pairs settled on both venues.
+
+| Asset | Pairs | Different outcomes |
+| --- | ---: | ---: |
+| BTC | 1,022 | 0 |
+| ETH | 1,021 | 0 |
+| SOL | 1,021 | 0 |
+| XRP | 1,021 | **6** |
+
+All 6 had a Polymarket US move under 0.01% (93 pairs in that bucket), and
+all 6 are Kalshi YES against Polymarket US DOWN. Mechanism, from the rules
+text and the market fields: Kalshi resolves YES if the 60-second average of
+CF Benchmarks' index before close is **at least** the one before open, and
+rounds XRP (and SOL) to 4 decimals (`custom_strike.round_digits`); BTC and
+ETH to 2. Polymarket US reports XRP to 5 decimals. A fall smaller than
+$0.0001 is a tie on Kalshi, so YES, and a fall on Polymarket US, so DOWN.
+Example: Polymarket US 0.93444 → 0.93443 (DOWN); Kalshi 0.9344 → 0.9344
+(YES). Polymarket US's two exact ties both settled UP, so the tie rule
+itself appears to be the same; the difference is the rounding.
+
+Reference prices otherwise agree closely: the 5th–95th percentile of the
+relative difference between Kalshi's strike and Polymarket US's price to
+beat is −0.0038% to +0.0036%, median 0.
+
+**Use.** G5 for any Kalshi–Polymarket US crypto pair must compare rounding
+precision as well as the index and the tie rule. Unconditionally, the gap is
+far too rare to trade (6 in 1,021 XRP windows, worth about 0.6¢ a $1 pair
+before fees). A pair bought only when XRP sits within the rounding band of
+the strike in the last minute could be different; that would be a separate,
+pre-registered H1-03, using the captured quote recordings.
