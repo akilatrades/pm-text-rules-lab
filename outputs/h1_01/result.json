@@ -1,0 +1,201 @@
+{
+ "labels": "descriptive; open/active catalog on 10 Dec 2026",
+ "kalshi_events": 18461,
+ "kalshi_markets": 160586,
+ "kalshi_markets_with_rules_text": 160586,
+ "pmus_events": 4048,
+ "pmus_markets": 68408,
+ "pmus_markets_with_description": 68408,
+ "by_category": [
+  {
+   "category": "ai",
+   "kalshi_events": 5,
+   "kalshi_markets": 9,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "business",
+   "kalshi_events": 1,
+   "kalshi_markets": 1,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "climate",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 53,
+   "pmus_markets": 277
+  },
+  {
+   "category": "climate and weather",
+   "kalshi_events": 252,
+   "kalshi_markets": 1707,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "commodities",
+   "kalshi_events": 108,
+   "kalshi_markets": 2377,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "companies",
+   "kalshi_events": 78,
+   "kalshi_markets": 582,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "crypto",
+   "kalshi_events": 154,
+   "kalshi_markets": 4951,
+   "pmus_events": 63,
+   "pmus_markets": 1467
+  },
+  {
+   "category": "culture",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 219,
+   "pmus_markets": 2762
+  },
+  {
+   "category": "economics",
+   "kalshi_events": 594,
+   "kalshi_markets": 4901,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "elections",
+   "kalshi_events": 7270,
+   "kalshi_markets": 21332,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "entertainment",
+   "kalshi_events": 777,
+   "kalshi_markets": 9640,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "finance",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 70,
+   "pmus_markets": 250
+  },
+  {
+   "category": "financials",
+   "kalshi_events": 901,
+   "kalshi_markets": 13273,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "geopolitics",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 35,
+   "pmus_markets": 206
+  },
+  {
+   "category": "health",
+   "kalshi_events": 6,
+   "kalshi_markets": 16,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "macro",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 79,
+   "pmus_markets": 638
+  },
+  {
+   "category": "mentions",
+   "kalshi_events": 155,
+   "kalshi_markets": 2264,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "politics",
+   "kalshi_events": 1081,
+   "kalshi_markets": 4497,
+   "pmus_events": 283,
+   "pmus_markets": 1697
+  },
+  {
+   "category": "science",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 5,
+   "pmus_markets": 17
+  },
+  {
+   "category": "science and technology",
+   "kalshi_events": 198,
+   "kalshi_markets": 1406,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "social",
+   "kalshi_events": 5,
+   "kalshi_markets": 20,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "sports",
+   "kalshi_events": 6868,
+   "kalshi_markets": 93585,
+   "pmus_events": 3185,
+   "pmus_markets": 60689
+  },
+  {
+   "category": "technology",
+   "kalshi_events": 0,
+   "kalshi_markets": 0,
+   "pmus_events": 56,
+   "pmus_markets": 405
+  },
+  {
+   "category": "transportation",
+   "kalshi_events": 3,
+   "kalshi_markets": 15,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "unknown",
+   "kalshi_events": 1,
+   "kalshi_markets": 2,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  },
+  {
+   "category": "world",
+   "kalshi_events": 4,
+   "kalshi_markets": 8,
+   "pmus_events": 0,
+   "pmus_markets": 0
+  }
+ ],
+ "pmus_sports_market_types": {
+  "SPORTS_MARKET_TYPE_PROP": 21449,
+  "SPORTS_MARKET_TYPE_TOTAL": 15575,
+  "SPORTS_MARKET_TYPE_SPREAD": 11087,
+  "SPORTS_MARKET_TYPE_FUTURE": 8930,
+  "SPORTS_MARKET_TYPE_MONEYLINE": 2169,
+  "SPORTS_MARKET_TYPE_DRAWABLE_OUTCOME": 1479
+ }
+}

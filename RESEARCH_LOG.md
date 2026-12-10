@@ -523,3 +523,24 @@ The registered next step (H2-02, a profit test) would not be informative on
 this data. A new entry first measures **quote** latency around report
 uploads with books recorded every few seconds, forward, before any profit
 test.
+
+## 2026-12-10: H1-01 result: rules census
+
+Descriptive; open or active catalog on 10 Dec 2026; not counted.
+
+Kalshi: 18,461 open events, 160,586 markets, every one with `rules_primary`.
+Polymarket US: 4,048 active events, 68,408 markets, every one with a
+`description`. The venues name categories differently. Both list sports
+(Kalshi 93,585 markets, Polymarket US 60,689), crypto (4,951 / 1,467) and
+politics (4,497 / 1,697). Economics, finance and climate appear under
+different labels on each (Kalshi "economics", "financials", "climate and
+weather"; Polymarket US "macro", "finance", "climate"). Kalshi alone lists
+elections, mentions, entertainment and commodities; Polymarket US alone
+lists "culture" (2,762 markets). Polymarket US sports markets: 21,449
+props, 15,575 totals, 11,087 spreads, 8,930 futures, 2,169 moneylines,
+1,479 three-way.
+
+**Next for H1 (not yet registered):** pair sports props and totals across
+the venues, then hand-label at least 100 pairs for whether they settle on
+the same thing (as H1-02 did for crypto) before any language model reads
+the texts.
