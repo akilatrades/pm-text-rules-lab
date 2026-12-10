@@ -1,0 +1,222 @@
+{
+ "funnel": {
+  "order_hours_with_candle": 1451598,
+  "order_hours_skipped_quote": 676135,
+  "orders": 1548460,
+  "filled": 214450
+ },
+ "labels": "simulated, in-sample discovery, 5-contract trade-through",
+ "m": 5,
+ "qualifying": {
+  "settle_net": {
+   "fills": 20200,
+   "events": 3028,
+   "mean_cents": 0.734,
+   "se_cents": 0.511,
+   "t": 1.44,
+   "p_one_sided": 0.07557973043358661
+  },
+  "after_haircut": {
+   "fills": 20200,
+   "events": 3028,
+   "mean_cents": -1.266,
+   "se_cents": 0.511,
+   "t": -2.48,
+   "p_one_sided": 0.9933580415294063
+  },
+  "markout": {
+   "fills": 17073,
+   "events": 2654,
+   "mean_cents": 0.568,
+   "se_cents": 0.075,
+   "t": 7.56,
+   "p_one_sided": 2.0025354893600588e-14
+  },
+  "orders": 236506,
+  "fill_rate": 0.0854,
+  "halves_after_haircut_cents": {
+   "first": -1.555,
+   "second": -0.96
+  },
+  "by_series": [
+   {
+    "series": "KXNHLPTS",
+    "fills": 2750,
+    "events": 354,
+    "net_cents": 2.67
+   },
+   {
+    "series": "KXMLBOUTS",
+    "fills": 2304,
+    "events": 347,
+    "net_cents": 0.58
+   },
+   {
+    "series": "KXMLBRBI",
+    "fills": 2252,
+    "events": 639,
+    "net_cents": 0.66
+   },
+   {
+    "series": "KXWNBA3PT",
+    "fills": 2127,
+    "events": 198,
+    "net_cents": 0.7
+   },
+   {
+    "series": "KXNBASTL",
+    "fills": 2103,
+    "events": 385,
+    "net_cents": 0.41
+   },
+   {
+    "series": "KXNHLAST",
+    "fills": 1675,
+    "events": 292,
+    "net_cents": 0.53
+   },
+   {
+    "series": "KXNBABLK",
+    "fills": 1580,
+    "events": 299,
+    "net_cents": -2.09
+   },
+   {
+    "series": "KXNHLGOAL",
+    "fills": 1303,
+    "events": 116,
+    "net_cents": 2.25
+   },
+   {
+    "series": "KXNFLPASSTDS",
+    "fills": 1251,
+    "events": 76,
+    "net_cents": -0.29
+   },
+   {
+    "series": "KXWNBAAST",
+    "fills": 970,
+    "events": 147,
+    "net_cents": -0.05
+   },
+   {
+    "series": "KXNFLREC",
+    "fills": 867,
+    "events": 37,
+    "net_cents": 0.19
+   },
+   {
+    "series": "KXWNBAREB",
+    "fills": 594,
+    "events": 73,
+    "net_cents": 3.37
+   },
+   {
+    "series": "KXNFLLONGREC",
+    "fills": 194,
+    "events": 18,
+    "net_cents": 1.74
+   },
+   {
+    "series": "KXLALIGAGOAL",
+    "fills": 74,
+    "events": 11,
+    "net_cents": -1.35
+   },
+   {
+    "series": "KXNFLFFPTS",
+    "fills": 49,
+    "events": 10,
+    "net_cents": -9.49
+   },
+   {
+    "series": "KXUEFANLGOAL",
+    "fills": 36,
+    "events": 2,
+    "net_cents": 1.83
+   },
+   {
+    "series": "KXEPLGOAL",
+    "fills": 28,
+    "events": 14,
+    "net_cents": 3.25
+   },
+   {
+    "series": "KXWNBAPTS",
+    "fills": 28,
+    "events": 4,
+    "net_cents": 5.79
+   },
+   {
+    "series": "KXUCLGOAL",
+    "fills": 15,
+    "events": 6,
+    "net_cents": -2.13
+   }
+  ]
+ },
+ "not_qualifying": {
+  "settle_net": {
+   "fills": 194250,
+   "events": 9086,
+   "mean_cents": -1.039,
+   "se_cents": 0.207,
+   "t": -5.01,
+   "p_one_sided": 0.9999997331588586
+  },
+  "after_haircut": {
+   "fills": 194250,
+   "events": 9086,
+   "mean_cents": -3.039,
+   "se_cents": 0.207,
+   "t": -14.67,
+   "p_one_sided": 1.0
+  },
+  "markout": {
+   "fills": 181572,
+   "events": 8914,
+   "mean_cents": 0.488,
+   "se_cents": 0.021,
+   "t": 22.95,
+   "p_one_sided": 7.65861265169709e-117
+  },
+  "orders": 1311954,
+  "fill_rate": 0.1481
+ },
+ "all": {
+  "settle_net": {
+   "fills": 214450,
+   "events": 12114,
+   "mean_cents": -0.872,
+   "se_cents": 0.194,
+   "t": -4.5,
+   "p_one_sided": 0.9999965387662901
+  },
+  "after_haircut": {
+   "fills": 214450,
+   "events": 12114,
+   "mean_cents": -2.872,
+   "se_cents": 0.194,
+   "t": -14.81,
+   "p_one_sided": 1.0
+  },
+  "markout": {
+   "fills": 198645,
+   "events": 11568,
+   "mean_cents": 0.495,
+   "se_cents": 0.02,
+   "t": 24.17,
+   "p_one_sided": 2.3650693483488052e-129
+  },
+  "orders": 1548460,
+  "fill_rate": 0.1385
+ },
+ "verdict": {
+  "after_haircut_positive_holm": "False",
+  "both_halves_positive_after_haircut": false,
+  "min_fills_1000": true,
+  "min_events_100": true,
+  "pass": false
+ },
+ "half_split_date": "2026-05-06"
+}

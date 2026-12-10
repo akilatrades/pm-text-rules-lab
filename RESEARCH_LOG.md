@@ -336,3 +336,30 @@ runs as registered, but expectations are written down as low, and H1 and
 H2 get equal priority.
 
 **Labels.** Simulated, in-sample discovery, 5-contract trade-through queue.
+
+## 2026-12-10: H4-04, H4-B under the earlier projects' fill standard (result)
+
+**Fails. H4-B does not survive the earlier projects' standard.** Simulated,
+in-sample discovery, 5-contract trade-through. m = 5.
+
+| Events | Orders | Fill rate | Settlement net, ¢ per fill (t) | After 2¢ haircut, ¢ (t) | Markout, ¢ (t) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| H4-B qualifying | 236,506 | 8.5% | +0.73 (1.44) | **−1.27 (−2.48)** | +0.57 (7.56) |
+| Not qualifying | 1,311,954 | 14.8% | −1.04 (−5.01) | −3.04 (−14.67) | +0.49 (22.95) |
+| All | 1,548,460 | 13.9% | −0.87 (−4.50) | −2.87 (−14.81) | +0.50 (24.17) |
+
+Qualifying: 20,200 fills in 3,028 events; after the haircut −1.56¢ and
+−0.96¢ in the halves (split at 6 May 2026). Funnel: 1,451,598 order hours
+with a candle at the hour's start; 676,135 skipped for an empty side or a
+spread outside 2–15¢. One fill traced by hand (KXNHLPTS, NO bid at 50¢,
+503.5 contracts sold through it, settled NO, +49¢ net): matches.
+
+Reading: with a queue and a 1¢-inside price, H4-B's selection still beats
+the rest by about 1.8¢ a fill (+0.73¢ against −1.04¢), but the level is
+under the 2¢ gap the earlier projects measured between paper and live
+fills. The markout here is positive everywhere because the order rests 1¢
+inside the bid, below the later midpoint; it reflects the spread, not
+information. H4-02's +2.28¢ came mostly from counting every trade as a fill.
+
+**Consequence, as registered:** H4-03 still runs unchanged; expectations
+for it are low; H1 and H2 now have equal priority with H4.
