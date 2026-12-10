@@ -363,3 +363,81 @@ information. H4-02's +2.28¢ came mostly from counting every trade as a fill.
 
 **Consequence, as registered:** H4-03 still runs unchanged; expectations
 for it are low; H1 and H2 now have equal priority with H4.
+
+## 2026-12-10: H1-01, rules census across Kalshi and Polymarket US (plan, before any fetch)
+
+**Status:** descriptive. Not a hypothesis test; not counted (m stays 5).
+
+**Question.** Which kinds of contract do both venues list, and what do their
+rules texts say about the measured quantity, the source, the cutoff time
+and edge cases?
+
+**Data (fetched by `.github/workflows/fetch-public.yml`, public endpoints
+only).** Kalshi: every series' metadata (`/series`: category, settlement
+sources, contract terms link) and every open event with its markets
+(`/events`, nested markets: title, subtitle, `rules_primary`,
+`rules_secondary`, strike fields, close and expiration times). Polymarket
+US: every active event and market from the public catalog (`description`
+is its rules text). Raw responses are kept, gzipped, with fetch times.
+
+**Output.** Counts of events and markets per category per venue, and the
+categories both venues list. No pairing claims and no language model yet:
+a hand-labelled sample of at least 100 pairs comes before any model reads
+these texts (CLAUDE.md).
+
+## 2026-12-10: H1-02, do matching crypto windows settle the same on both venues? (plan, before the Kalshi results are fetched)
+
+**Status:** descriptive measurement; not counted.
+
+**Question.** For the same asset and the same 15-minute window, how often
+do Kalshi's "up in next 15 mins" contract and Polymarket US's up/down
+contract settle differently, and how close is the move when they do?
+
+**Data.** Polymarket US: captured `results_v2` (29 Nov – 9 Dec 2026:
+window start and end, price to beat, settlement, settlement price).
+Kalshi: settled KXBTC15M, KXETH15M, KXSOL15M and KXXRP15M markets closing
+in the same dates, fetched from the public API (result, strike fields,
+expiration value, rules text).
+
+**Method.** Pair on asset and window end (Kalshi close time = Polymarket US
+window end, to the second). Report the funnel (unmatched on each side and
+why). For each pair: both outcomes, both reference prices, both settlement
+values. Measures: share of pairs with different outcomes, overall and by
+the size of the Polymarket US move (|settlement price − price to beat|
+relative to price to beat: under 0.01%, 0.01–0.05%, over 0.05%); and the
+difference between the two venues' reference prices.
+
+**Use.** A non-zero disagreement rate shows that same-looking contracts are
+different bets; it sets gate G5 for any cross-venue rule. A profit test on
+it, if any, is a separate later entry.
+
+## 2026-12-10: H2-01, how fast do NBA prop prices react to the official injury report? (plan, before any report is fetched)
+
+**Status:** descriptive measurement that decides H2's gate ("a reaction
+window exists"); not counted.
+
+**Data.** Official NBA injury reports, 2025–26 season: every 15-minute
+slot from 21 October 2025 to 20 June 2026 is requested; each existing PDF
+is stored as extracted text with its server upload time (HTTP
+Last-Modified) and SHA-256. Since 19 December 2025 the league publishes
+every 15 minutes. Prices: the captured Kalshi NBA 2025–26 prop trades
+(`kalshi_nba_2025_26`, 6 hours before tip-off only) and tip-off times.
+
+**Events.** A player's status changing between two consecutive reports
+(for example Questionable → Out, or Questionable → Available) on a game
+day, where that player has a Kalshi prop with at least one trade in the 30
+minutes before and the 60 minutes after the later report's upload time.
+Report parsing is deterministic (no language model); 50 parsed reports are
+checked by hand against their PDFs first.
+
+**Measures.** For each event's markets: the volume-weighted price in
+1-minute bins from 30 minutes before to 60 minutes after upload. The total
+move = price at +60 min minus price at −30 min. Pre-move share = the part
+of the move already done at upload time. Latency = the first minute after
+upload by which 80% of the post-upload move is done. Medians and quartiles
+across events; split by status direction.
+
+**Decision rule.** If the median latency is 2 minutes or less, or the
+median pre-move share is above 50%, there is no reaction window a
+REST-polling reader can use: H2 stops for injury reports. Otherwise H2-02,
+a pre-registered profit test, is written.
