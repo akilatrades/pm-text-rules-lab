@@ -51,12 +51,13 @@ def g2_late_execution(o: Order) -> bool:
     return (o.late_replay_value > 0) == (o.expected_value > 0) and o.late_replay_value > 0
 
 
-def g3_fresh_quote(o: Order) -> bool:
+def g3_fresh_quote(o: Order, max_age_s: float | None = None) -> bool:
     if _missing(o.quote_age_s, o.best_bid, o.best_ask):
         return False
     if not (0 < o.best_bid < o.best_ask < 1):
         return False  # an empty or crossed side
-    return o.quote_age_s <= MAX_QUOTE_AGE_S and o.best_ask - o.best_bid <= MAX_SPREAD
+    limit = MAX_QUOTE_AGE_S if max_age_s is None else max_age_s
+    return o.quote_age_s <= limit and o.best_ask - o.best_bid <= MAX_SPREAD + 1e-9
 
 
 def g4_depth(o: Order) -> bool:

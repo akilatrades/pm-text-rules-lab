@@ -1,0 +1,24 @@
+# H4-03 forward recorder. Public Kalshi data only; no keys needed.
+# Install (owner): copy the repo to /opt/pm-text-rules-lab, then
+#   sudo cp deploy/h4b-recorder.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now h4b-recorder
+[Unit]
+Description=pm-text-rules-lab H4-03 recorder (public data, read-only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/pm-text-rules-lab
+Environment=H4B_DIR=/opt/pm-text-rules-lab/recordings/h4b
+# Requests per second. Raise only within your Kalshi read limit, and lower it
+# if another collector shares this machine's address.
+Environment=KALSHI_RATE=3
+ExecStart=/usr/bin/python3 -m research.h4b_recorder record
+Restart=always
+RestartSec=30
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/pm-text-rules-lab/recordings
+
+[Install]
+WantedBy=multi-user.target

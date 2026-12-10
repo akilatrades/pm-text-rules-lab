@@ -266,3 +266,27 @@ part of H4-03 are unchanged: orders are still placed and cancelled within
 14 to 3 hours before the anchor. A fill whose 60-minute mark has no book
 received within the 120 s before it has a missing markout, counted and
 reported.
+
+## 2026-12-10: H4-03 recording capacity and scorer dry run (before any H4-03 data)
+
+**Capacity.** At 3 requests a second the recorder keeps 142 markets' books
+at a 60 s cadence. Trades come from one exchange-wide feed per cycle rather
+than one call per market. When more markets qualify than fit, the recorder
+keeps a fixed subset chosen by SHA-256 of the ticker, which is unrelated to
+outcomes; markets already being recorded are kept. The share recorded is in
+the heartbeat and is reported with the result.
+
+**G3 in the scorer.** An order is placed when a book arrives. Its quote age
+for G3 is the gap since that market's previous book, at most 90 s.
+
+**Dry run (engineering check, not counted, not a verdict).** The scorer ran
+on the captured NBA prop books of 2–9 December 2026 (blob ids match the
+manifest), with qualification ignored and the quote-age limit loosened to
+900 s, because those series are outside H4-B and that collector reached each
+market only about every 20–25 minutes. 59,037 orders: 51,055 gated (49,968
+on quote age alone), 5,032 unfilled, 2,950 filled; 2,417 fills had no book
+within 120 s of their 60-minute mark. One fill was traced by hand: NO bid
+38¢ with 75 contracts ahead, cleared by takers selling NO 59, then 16, then
+6.5 contracts; the scorer's fill time matches the third. The numbers say
+nothing about H4-B. They show that the pipeline works and that a 60 s
+cadence is needed.

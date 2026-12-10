@@ -1,0 +1,200 @@
+import json
+import urllib.error
+
+import pandas as pd
+import pytest
+
+from lab import h4b, kalshi_public
+from research import h4_03_score as sc
+from research import h4b_recorder as rec
+
+A = 1_800_000_000.0  # anchor (Unix seconds)
+
+
+def test_qualify_uses_prior_28_days_and_min_events():
+    ev = pd.DataFrame({"close_ts": [A - 86400 * d for d in (1, 2, 3, 4, 40)],
+                       "contracts": [100, 200, 300, 400, 10]})
+    q = h4b.qualify("KXNHLPTS", ev, A)
+    assert q.prior_events == 4 and not q.qualifies  # the 40-day-old event is out
+    ev.loc[4, "close_ts"] = A - 86400 * 5
+    q = h4b.qualify("KXNHLPTS", ev, A)
+    assert q.prior_events == 5 and q.median_contracts == 200 and q.qualifies
+    assert not h4b.qualify("KXNBAPTS", ev, A).qualifies  # not in the frozen universe
+    ev["contracts"] = 2912
+    assert not h4b.qualify("KXNHLPTS", ev, A).qualifies
+    ev["contracts"] = 2911.5
+    assert h4b.qualify("KXNHLPTS", ev, A).qualifies
+
+
+def test_ladder_and_window():
+    assert h4b.is_ladder_market({"ticker": "KXNHLPTS-26DEC10BOSNYR-BOSDPASTRNAK88-2", "volume_fp": "5"})
+    assert not h4b.is_ladder_market({"ticker": "KXNHLPTS-26DEC10BOSNYR-BOSDPASTRNAK88-2", "volume_fp": "0"})
+    assert not h4b.is_ladder_market({"ticker": "KXNHLGAME-26DEC10BOSNYR-BOS", "volume_fp": "5"})
+    assert h4b.in_window(A - 5 * 3600, A, A)
+    assert not h4b.in_window(A - 2 * 3600, A, A)
+    assert not h4b.in_window(A - 15 * 3600, A, A)
+    m = {"occurrence_datetime": None, "expected_expiration_time": "2027-01-15T08:00:00Z", "close_time": "x"}
+    from lab.timeutil import to_seconds
+
+    assert h4b.anchor_seconds(m) == pytest.approx(to_seconds(["2027-01-15T08:00:00Z"])[0])
+
+
+def test_client_refuses_account_paths():
+    for p in ("/portfolio/balance", "/portfolio/orders", "/markets/X/orders", "/fills"):
+        with pytest.raises(PermissionError):
+            kalshi_public.check_path(p)
+    kalshi_public.check_path("/markets/KXNHLPTS-1/orderbook")
+    kalshi_public.check_path("/markets/trades")
+
+
+def test_orderbook_shapes():
+    fp = {"orderbook_fp": {"yes_dollars": [["0.40", "5"], ["0.38", "2"]], "no_dollars": [["0.55", "1"]]}}
+    assert kalshi_public.parse_orderbook(fp) == {"yes": [[0.38, 2.0], [0.40, 5.0]], "no": [[0.55, 1.0]]}
+    legacy = {"orderbook": {"yes": [[40, 5]], "no": None}}
+    assert kalshi_public.parse_orderbook(legacy) == {"yes": [[0.40, 5.0]], "no": []}
+    assert kalshi_public.parse_orderbook({}) is None
+
+
+def test_client_backs_off_on_429_then_reads():
+    calls = []
+
+    class Resp:
+        def __init__(self, body):
+            self.body = body
+
+        def read(self):
+            return json.dumps(self.body).encode()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def opener(req, timeout):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            raise urllib.error.HTTPError(req.full_url, 429, "slow", {}, None)
+        return Resp({"markets": [{"ticker": "T"}], "cursor": ""})
+
+    c = kalshi_public.Client(rate=10, opener=opener)
+    c_sleep = kalshi_public.time.sleep
+    kalshi_public.time.sleep = lambda s: None
+    try:
+        assert c.paged("/markets", {"series_ticker": "S"}, "markets") == [{"ticker": "T"}]
+    finally:
+        kalshi_public.time.sleep = c_sleep
+    assert len(calls) == 2 and c.errors == 1
+
+
+# --- queue model -------------------------------------------------------------------
+
+
+def books_every_minute(t0, t1, yes, no):
+    return [sc.Book(t, yes, no) for t in range(int(t0), int(t1), 60)]
+
+
+def trade(ts, yes_price, count, taker):
+    return {"ts": ts, "yes_price": yes_price, "count": count, "taker_outcome_side": taker}
+
+
+def run(trades, yes=None, no=None, improve=0):
+    lo, hi = A - h4b.WINDOW_START_S, A - 2 * 3600
+    b = books_every_minute(lo - 300, hi, yes or [[0.40, 10.0]], no or [[0.55, 4.0]])
+    return sc.simulate_market(b, pd.DataFrame(trades, columns=["ts", "yes_price", "count", "taker_outcome_side"]),
+                              A, improve=improve)
+
+
+def test_join_waits_for_the_queue_ahead():
+    lo = A - h4b.WINDOW_START_S
+    # YES bid 0.40 x 10 ahead. Takers selling YES at 0.40 (taker buys NO): 6, then 5.
+    out = run([trade(lo + 100, 0.40, 6, "no"), trade(lo + 200, 0.40, 5, "no")])
+    yes = [o for o in out if o["side"] == "yes"]
+    assert yes[0]["status"] == "filled" and yes[0]["fill_ts"] == lo + 200
+    assert yes[0]["markout"] == pytest.approx((0.40 + 0.45) / 2 - 0.40)
+
+
+def test_trade_through_fills_at_once_and_wrong_side_does_not():
+    lo = A - h4b.WINDOW_START_S
+    out = run([trade(lo + 100, 0.45, 50, "yes"), trade(lo + 150, 0.39, 1, "no")])
+    yes = [o for o in out if o["side"] == "yes"]
+    assert yes[0]["fill_ts"] == lo + 150  # the YES buy at 0.45 does not fill a YES bid
+
+
+def test_no_side_fills_from_yes_buyers():
+    lo = A - h4b.WINDOW_START_S
+    # NO bid 0.55 x 4: a taker buying YES at 0.45 sells NO at 0.55.
+    out = run([trade(lo + 100, 0.45, 5, "yes")])
+    no = [o for o in out if o["side"] == "no"]
+    assert no[0]["status"] == "filled" and no[0]["price"] == 0.55
+
+
+def test_unfilled_order_rests_until_window_end_and_wide_books_are_gated():
+    out = run([])
+    assert {o["status"] for o in out} == {"unfilled"} and len(out) == 2
+    out = run([], yes=[[0.20, 1.0]], no=[[0.60, 1.0]])  # spread 20c
+    assert out and all(o["status"] == "gated" for o in out)
+
+
+def test_refill_starts_next_hour_after_a_fill():
+    lo = A - h4b.WINDOW_START_S
+    out = run([trade(lo + 100, 0.39, 1, "no")])
+    yes = [o for o in out if o["side"] == "yes"]
+    assert yes[0]["status"] == "filled" and len(yes) == 2 and yes[1]["status"] == "unfilled"
+    assert yes[1]["placed"] == lo + 3600  # next hourly slot
+
+
+# --- recorder -------------------------------------------------------------------------
+
+
+class FakeClient:
+    requests = errors = 0
+
+    def __init__(self, now):
+        self.now = now
+
+    def markets(self, series, status=None, **ts):
+        if series != "KXNHLPTS":
+            return []
+        occ = pd.Timestamp(self.now + 5 * 3600, unit="s", tz="UTC").isoformat().replace("+00:00", "Z")
+        return [{"ticker": "KXNHLPTS-E1-P-1", "event_ticker": "KXNHLPTS-E1", "occurrence_datetime": occ,
+                 "close_time": occ, "volume_fp": "3", "series_ticker": "KXNHLPTS"}]
+
+    def orderbook(self, t):
+        return {"yes": [[0.40, 3.0]], "no": [[0.55, 2.0]]}
+
+    def trades_all(self, lo, hi):
+        one = {"trade_id": "a", "ticker": "KXNHLPTS-E1-P-1", "created_time": "2027-01-15T00:00:00Z",
+               "yes_price_dollars": "0.40", "count_fp": "1", "taker_outcome_side": "no"}
+        other = dict(one, trade_id="b", ticker="KXNBAPTS-X-Y-1")
+        return [one, one, other]
+
+
+def test_recorder_records_only_qualifying_events_and_dedupes(tmp_path):
+    now = A
+    store = rec.Store(tmp_path)
+    vol = pd.DataFrame({"series": ["KXNHLPTS"] * 5, "event_ticker": list("abcde"),
+                        "close_ts": [now - 86400 * d for d in range(1, 6)], "contracts": [10] * 5})
+    r = rec.Recorder(FakeClient(now), store, vol)
+    r.refresh_markets(now)
+    assert list(r.markets) == ["KXNHLPTS-E1-P-1"]
+    r.poll_market("KXNHLPTS-E1-P-1", r.markets["KXNHLPTS-E1-P-1"], now)
+    r.poll_trades(now)
+    r.poll_trades(now)
+    lines = [json.loads(x) for p in (tmp_path / "events").glob("*.jsonl") for x in open(p)]
+    kinds = [x["event_type"] for x in lines]
+    assert kinds.count("market_snapshot") == 1 and kinds.count("book_snapshot") == 1
+    assert kinds.count("public_trade") == 1  # duplicate ids and untracked markets are dropped
+    q = [json.loads(x) for x in open(tmp_path / "qualification.jsonl")]
+    assert q[0]["qualifies"] and q[0]["prior_events"] == 5
+    vol["contracts"] = 5000
+    r2 = rec.Recorder(FakeClient(now), rec.Store(tmp_path / "b"), vol)
+    r2.refresh_markets(now)
+    assert r2.markets == {}
+
+
+def test_sampling_is_deterministic_and_capped():
+    ts = [f"KXNHLPTS-E{i}-P-1" for i in range(50)]
+    a = rec.sample(ts, 10)
+    assert len(a) == 10 and a == rec.sample(list(reversed(ts)), 10)
+    assert rec.capacity(3.0) == 142

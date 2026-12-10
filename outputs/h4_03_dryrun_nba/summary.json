@@ -1,0 +1,45 @@
+{
+ "funnel": {
+  "files": 8,
+  "markets_with_books": 9029,
+  "trades": 877552,
+  "orders": 59037,
+  "gated": 51055,
+  "unfilled": 5032,
+  "filled": 2950
+ },
+ "labels": "paper, out of sample, pessimistic queue",
+ "m": 4,
+ "markout": {
+  "fills": 533,
+  "events": 60,
+  "mean_cents": 0.304,
+  "se_cents": 0.299,
+  "t": 1.02,
+  "p_one_sided": 0.15499244183522093
+ },
+ "markout_missing": 2417,
+ "settle_net": {
+  "fills": 0
+ },
+ "unfilled_markout": {
+  "fills": 1836,
+  "events": 39,
+  "mean_cents": 0.151,
+  "se_cents": 0.044,
+  "t": 3.43,
+  "p_one_sided": 0.00030284274586947827
+ },
+ "halves_markout_cents": {
+  "first": 0.865,
+  "second": -0.084
+ },
+ "verdict": {
+  "markout_positive_holm": false,
+  "settlement_nonnegative": false,
+  "halves_positive": false,
+  "min_fills_1000": false,
+  "min_events_100": false,
+  "pass": false
+ }
+}
