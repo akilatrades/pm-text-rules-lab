@@ -1,0 +1,4 @@
+data/sources.json
+outputs/*/cache/
+__pycache__/
+.pytest_cache/

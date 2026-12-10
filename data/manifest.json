@@ -1,0 +1,4234 @@
+{
+ "datasets": {
+  "kalshi_ladders": {
+   "repo": "akilatrades/sports-market-maker",
+   "commit": "b715d4356222eabcff27267471ba69efe6094280",
+   "prefix": "data/kalshi_history_ladders/",
+   "files": [
+    {
+     "path": "data/kalshi_history_ladders/candles_KXEPLGOAL.parquet",
+     "git_blob": "3b15748e5487ea2fbe6ec4f249e83f8845c59335",
+     "bytes": 76011,
+     "sha256": "1794a5b394b25ef07218796a6ce12347f749e984d726f351a862625cd3fd1e24",
+     "rows": 6605
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXLALIGAGOAL.parquet",
+     "git_blob": "ba489cd02e17242634b7516d0f7ea0398e826946",
+     "bytes": 40512,
+     "sha256": "28ae58cf2f294a9b1a26ab784ef50a5beeadfdf76ef6ba8c3d2da520c7307bbe",
+     "rows": 3361
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMARMADPTS.parquet",
+     "git_blob": "84483edc069f57c4adfa66add3d38683e383f423",
+     "bytes": 5117,
+     "sha256": "29514fc3816dd4d8934f3f25bf62ede100c00fbf84750d620d25efebe2d16241",
+     "rows": 42
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBALLSTARHR.parquet",
+     "git_blob": "85eecf1e0f686b460bd0d81fa35e329e6169bba1",
+     "bytes": 7024,
+     "sha256": "32ccb8ec391aec9fa3922069bcbe9c6c74400a44ada0125d49c8488bcc8cd93c",
+     "rows": 104
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBASGHR.parquet",
+     "git_blob": "6d08bd0c196e36e39f3b151b7aa416a4eb37e0a4",
+     "bytes": 12925,
+     "sha256": "1be77b2216aa6c1a326a00f6bb339ec9a04c03afddd38c13b146d67197523de3",
+     "rows": 642
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBASGKS.parquet",
+     "git_blob": "1be3284f60e1967f1b6979ae05f3eab84805f8eb",
+     "bytes": 9619,
+     "sha256": "58d191e8edfd206fe24658f61639e4ef96efc0275d1a1dee3e1653230b51e15c",
+     "rows": 649
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBHR.parquet",
+     "git_blob": "fc367c534b411bae6e963cfe6385963ce80af81e",
+     "bytes": 4955426,
+     "sha256": "5dc4e01bc05436860adc578ed4650723721e616909e13ca4752cc3d6068fa3dd",
+     "rows": 478486
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBKS.parquet",
+     "git_blob": "2a708d4f1ba6cf43736554743b52eeed0b769cfb",
+     "bytes": 3787800,
+     "sha256": "8f95ecb84cc6c99e14c46a7be330184e001f71fa357d6622efa833f578c8824b",
+     "rows": 437250
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBOUTS.parquet",
+     "git_blob": "003c11699be3c0c138dfa16738fe3264eb29aaec",
+     "bytes": 356150,
+     "sha256": "74e74df9c5c8ab84032c8ae879ca2a371ea899318d5ede6467b29ad3e3722ecf",
+     "rows": 30565
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBRBI.parquet",
+     "git_blob": "4c85b5aa6bb21597ad4f6329c391245058e4728c",
+     "bytes": 1351840,
+     "sha256": "21a64b2cddc2b922cfbd3e844f9f21dda5bd00e248dc6fccfd152c9a245dba8e",
+     "rows": 234503
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXMLBTB.parquet",
+     "git_blob": "d7cbfc16f2ca4d85af611b1021904fbf7fab875c",
+     "bytes": 2956325,
+     "sha256": "76f1fd2460b86e64cbfb2392559a7278c0e39d0488d9e781b677d61e05076f6a",
+     "rows": 490234
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBA3PT.parquet",
+     "git_blob": "17d586ebc1353ecc118c8e605f3995fb3020a0db",
+     "bytes": 1332895,
+     "sha256": "de1a66cc66a934b07ee7a4d26da4785fda71af53ae2b35dd9f217076d4565f29",
+     "rows": 199455
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBAAST.parquet",
+     "git_blob": "f5f6bb7a3aead0e433ce4b58573d284c71d39714",
+     "bytes": 1056458,
+     "sha256": "eefd292101add0685d7fd36f57557a1ec03161b38899c3022163a05e6ed10109",
+     "rows": 147964
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBABLK.parquet",
+     "git_blob": "71b9296c530d8a85019b5149873b8c4836ba4706",
+     "bytes": 190777,
+     "sha256": "ef9977950639c9853a03fbedae6725d522043b7740378001ab4e3cd821b5ca55",
+     "rows": 30162
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBAPTS.parquet",
+     "git_blob": "3b987b66bf1f0c7b6e63ddc93e3ead0c7c06d54c",
+     "bytes": 1625377,
+     "sha256": "3761a59c8c54a728afed2d8d1e3a4d5cf1ed09c1bcaff1a16131763dfd34e5a3",
+     "rows": 172735
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBAREB.parquet",
+     "git_blob": "d28daa7858779183269501bfb0dd1d45ccd14f48",
+     "bytes": 1319213,
+     "sha256": "2e57982653745aeb8393ee80b7a3f8ce97f23c663e25783c71691360bd32ee7f",
+     "rows": 195380
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBASTL.parquet",
+     "git_blob": "dd5455390562dd15c3577a0a006da5d61e002dbf",
+     "bytes": 312495,
+     "sha256": "7b3c1385b36652b9065244fe7a55c4e46d592a225b9cbda86794be203225fb80",
+     "rows": 58652
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNBASUMMERPTS.parquet",
+     "git_blob": "afcf728e389f8bcf43c23a2cae62976974734a00",
+     "bytes": 5183,
+     "sha256": "befa157c5f64ab479b203bf96b4a68cdcfea4e9f9ca9cc3ce88d524a2ff81c4b",
+     "rows": 24
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNCAABBHR.parquet",
+     "git_blob": "14e84a0f3880a371b30a665bd86dea720f462638",
+     "bytes": 5208,
+     "sha256": "94a308e1e89780b6fd454283107658fdeb95a38613fa7a5851cc1d405358835f",
+     "rows": 154
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLFFPTS.parquet",
+     "git_blob": "0293ec068ec6001cbb92d223f20f99820f6a43d3",
+     "bytes": 10489,
+     "sha256": "160b80608d78eac63d0b1f5bea3945746c95153f11b6bc36894b3917f8388331",
+     "rows": 457
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLLONGREC.parquet",
+     "git_blob": "476a54881fe0e5d78deb6b7a845b307d6dfc75f8",
+     "bytes": 32787,
+     "sha256": "37864e985f0c7a98ecc8df09b59b5081737fed52d63bdeb16f7e93c62bb4e878",
+     "rows": 4535
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLPASSTDS.parquet",
+     "git_blob": "88a24f5ea4c3e01e3a68578b18aa3035596c7dd9",
+     "bytes": 110979,
+     "sha256": "6c51d48c8e8cc9af1b6574d2910e9229db1b26f377f2e6baa49cf473b5e68c49",
+     "rows": 14082
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLPASSYDS.parquet",
+     "git_blob": "71ff09526b162c7052c1163823f239058b66e4b0",
+     "bytes": 378013,
+     "sha256": "616308dddd0ce6484cb1c3af148f8185c18076a2b6818039d504b61cce177389",
+     "rows": 56695
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLREC.parquet",
+     "git_blob": "21760c01c07233938d4d77e5c999090b163d2e5a",
+     "bytes": 559728,
+     "sha256": "278976b1a16f564b35298f744efbaee3bc530968fe398c184d2d51a0ab66ecf6",
+     "rows": 102117
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLRECYDS.parquet",
+     "git_blob": "bdb11995d54af06c3498cada57958a9342b99053",
+     "bytes": 970134,
+     "sha256": "cc1ff594e73741674cd80f97111a70c9f2e88fba703ce5815867caf451b1698d",
+     "rows": 167250
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNFLRSHYDS.parquet",
+     "git_blob": "b4286f65115097eaab71f5ab550d246dc15b9a51",
+     "bytes": 574415,
+     "sha256": "7e866b623106fa90705697cb2846c063b98e7f7a601cf0210c4d8da9c517c002",
+     "rows": 87030
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNHLAST.parquet",
+     "git_blob": "2738943337afe2e6ed963616618a3e412b623e94",
+     "bytes": 218764,
+     "sha256": "00ccd2d590c0210e3f1062b03dbf2d765d47989590fa5cd16b4f27c9b0ea2d5d",
+     "rows": 36066
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNHLGOAL.parquet",
+     "git_blob": "68b9d56acce98184e0ac5357f133f94bf79ddee8",
+     "bytes": 728543,
+     "sha256": "4bfe57943611a03d6a1dadd8d823a49cbfc0c9d593ac7aa9e1c3e0892c407310",
+     "rows": 100194
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXNHLPTS.parquet",
+     "git_blob": "8f744ad8c96d06df9a3e357ef0dafe7e46e584c8",
+     "bytes": 444034,
+     "sha256": "8897e422e47b85ed698b2943439750ebcfd8fc6e6a8bab44cc9b8870c202eceb",
+     "rows": 64868
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXUCLAST.parquet",
+     "git_blob": "fc529eee67cb84f4e92f7d3f5ca5fba72141b338",
+     "bytes": 6855,
+     "sha256": "980ed1d5de1949789f25791bef6efd09cce170cc71c54b9ad24dec90be861000",
+     "rows": 188
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXUCLGOAL.parquet",
+     "git_blob": "79ddcf512710a79e02fc088eb734611e796d3c32",
+     "bytes": 44608,
+     "sha256": "1d932ae863ac1989ae7616ce77545d46320a71537112b9f8b606227c21701459",
+     "rows": 3573
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXUEFANLGOAL.parquet",
+     "git_blob": "ae1926fbe83992ed9d24647e8e07e05aff6651d0",
+     "bytes": 12493,
+     "sha256": "7620a425170ca5c63ca439f7274ec5e30ddc43529cf56ccb1dc38ded13d39ffd",
+     "rows": 592
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXUEFASCGOAL.parquet",
+     "git_blob": "184a90b30b44e18c1d276edf0d23cceeff089023",
+     "bytes": 5762,
+     "sha256": "6567f022c64616e1ced9552f4ac70579d3719efbd89f384935f1f6259e4b4705",
+     "rows": 45
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWBCHR.parquet",
+     "git_blob": "7f014be9c4ddd5a33e2eedfe12edc33375e664f0",
+     "bytes": 9655,
+     "sha256": "2196b4c33a28a363c78843b3f76eb3d9f20a7bf579645a59a001539e8e174aff",
+     "rows": 415
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWBCKS.parquet",
+     "git_blob": "61f397dea9f5211b297ea49aa2aefbee5804030c",
+     "bytes": 7014,
+     "sha256": "f2461a1f001890dfd37862f3c61462355d3cd84d378d446b1cc01acf0941bf6c",
+     "rows": 161
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCAST.parquet",
+     "git_blob": "c84b7e755149e5c245a28151ac360742a44bb2e7",
+     "bytes": 234297,
+     "sha256": "b04f185bafa5a4aa7ebee0ac4b78ee2e77a7f1d177de7d8acb6397778f848b77",
+     "rows": 19184
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCCLUBGOALS.parquet",
+     "git_blob": "08b49d52e21a27bb9a9b0b1a6d5b0a1588f298d7",
+     "bytes": 5028,
+     "sha256": "9ea1b60b9013d2232d37556e882e6943b1e3be41554ba33bfe5b187bf540aada",
+     "rows": 40
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCGAMEGOALS.parquet",
+     "git_blob": "e6a205051f59b3a9638c6d130b41496a1856da3c",
+     "bytes": 5304,
+     "sha256": "8441be82822f7cc720bd5ffb71e0b917d222b33c85d85a5a6aacf141712470a9",
+     "rows": 48
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCGBOOTGOALS.parquet",
+     "git_blob": "13e71e5dae4330add0ce30059b1a6d8e22989d73",
+     "bytes": 5672,
+     "sha256": "cbecd4defd392737d4ddb99a1651b1c7ab4db278b5bcf711d6845d8a6dcebdc2",
+     "rows": 84
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCGOAL.parquet",
+     "git_blob": "1ddf5ac97a2942f05fbbb1817d58aefa6af1806f",
+     "bytes": 408784,
+     "sha256": "5c2f9e89cf04e410fcf90ef74d3d90d36be0caab0210cc4003228afc6668f35f",
+     "rows": 27714
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCTEAMGOALS.parquet",
+     "git_blob": "c03d3db6295e84b1e893b6045ea23d817d2c4716",
+     "bytes": 7923,
+     "sha256": "e4e4c217fab9d7395255154205e224afe14f6729d9e81a8133896a7f3129794d",
+     "rows": 491
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCTEAMTOTALGOALS.parquet",
+     "git_blob": "8a074c426164d520c665dfccbfe237d52aefcd27",
+     "bytes": 6074,
+     "sha256": "125ad04b067473c53fa3ddf3acf63b6f6454fbd5a81b70a9e882fea46211e31d",
+     "rows": 60
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWCTOTALGOAL.parquet",
+     "git_blob": "319dbb8cd6b0a4b32daf58739bb662f0b3a77e27",
+     "bytes": 7725,
+     "sha256": "f2e074a29fc98b2d6c2c4877f2f10a7a8797d1e9c913ef28afdaef43b4c94e9b",
+     "rows": 221
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWNBA3PT.parquet",
+     "git_blob": "e59b654773d2044e60541fbac4a9f9e8f035a1be",
+     "bytes": 295047,
+     "sha256": "ff82e61673d36fcb98257b1d5bfe98ed86b36b0ad84b5f85ae2952532409af51",
+     "rows": 41489
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWNBAAST.parquet",
+     "git_blob": "4e8448e9420c15ecf1e03706b0e71648c3ad83d5",
+     "bytes": 176370,
+     "sha256": "32858b912c7106435c00b806a500876aca5666e0858fa44ecfebe59c70d8aef6",
+     "rows": 19367
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWNBAPTS.parquet",
+     "git_blob": "992147c1eaf45a358f19cf19144f2af79e222f4b",
+     "bytes": 755537,
+     "sha256": "84bf2e88b616f67b3ca28be8032bbb68b567cae1b63cc5e6fc13602cd507c221",
+     "rows": 90458
+    },
+    {
+     "path": "data/kalshi_history_ladders/candles_KXWNBAREB.parquet",
+     "git_blob": "fd63a421c73afd7ba01b686d225ccf71f7967369",
+     "bytes": 451949,
+     "sha256": "a233c742d440ca8b66d2d452b06cdccfba6fec9c6eb2cf86d542bfad9e3cf20e",
+     "rows": 67361
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXBDS3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXBUNDESLIGAFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXBUNDESLIGAGOAL.txt",
+     "git_blob": "0eac7e62129154dcf97aac4329cc9ff706f4677a",
+     "bytes": 26056,
+     "sha256": "3db1ccefa6d7f248a2405eefd2667ddb813a7981d916732aec11ed3b8d949666",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXBUNDESLIGALAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXDONATEMRBEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXENGCSFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXENGCSGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXEPLANYGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXEPLAST.txt",
+     "git_blob": "98e7342208224a64cc1547787f05b1f0ce12af14",
+     "bytes": 10006,
+     "sha256": "3a8f37e8cb2bde734d9c770f2cbed151fb83f11488ee29ad41df29f67d259902",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXEPLFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXEPLGOAL.txt",
+     "git_blob": "ff2252625adb445d69a87ea542d59cb60ddf0935",
+     "bytes": 130378,
+     "sha256": "c6aa4c2653575d92c50673521e9c223cac12e8edecfc33ad4912c4296019ecc4",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXEPLLAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXINTLFRIENDLYAST.txt",
+     "git_blob": "545a6aaa757a573e7e81cbe1a8c6fdf13228bda5",
+     "bytes": 141,
+     "sha256": "249830cb3a359d4cecf08cb2e19a8c1c8777604a79331cd1ae445c344dcdb98b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXINTLFRIENDLYGOAL.txt",
+     "git_blob": "d28fa6c867212aae7c04a3b6e3510b6c8f838fc1",
+     "bytes": 235,
+     "sha256": "42e3096f2c4ba3f351035b6b80beb245d9c296e9535436bc68b4b730d1fd8764",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXKNUEPPEL3PTREC.txt",
+     "git_blob": "26555b2d03592b09d35947bd2633c9a73b56d30e",
+     "bytes": 474,
+     "sha256": "5d879fb903c13f6d67db82886cfd08ae81eb5d1b17b08ad67b279fa97933104d",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLALIGAFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLALIGAGOAL.txt",
+     "git_blob": "1b644f1a5c6658688a32b6bf562a81c5a1378f73",
+     "bytes": 98579,
+     "sha256": "18bc703515494d35459044069d9881263670879f14ee773fc2d0b8c701b7f6ff",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLALIGALAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBHITS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBHR.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBKS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBRBI.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBRUNS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBSAVES.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERMLBSTRIKEOUTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNBA3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNBAAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNBABLK.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNBAPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNBAREB.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNBASTL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNFLPTDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNFLRTDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNFLRUSHTDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNFLRUSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERNFLSACKS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERUCLGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERWNBA3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERWNBAAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERWNBAPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLEADERWNBAREB.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLIGAMXFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLIGAMXGOAL.txt",
+     "git_blob": "b98b3ff524dec2f7f17e6692046358dd5e7eadd3",
+     "bytes": 34238,
+     "sha256": "876ba79ea4a564235adffd2094d21b2f20d43a2680ec3d3d1a1daba3135497cc",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLIGUE1FIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLIGUE1GOAL.txt",
+     "git_blob": "26ea6cba972ebbf26e315a248dc724b375ed2e79",
+     "bytes": 21284,
+     "sha256": "81e370af9ffaba1cf5639332cf4a68fa453c73867dde53b647a268b8a28e9ce7",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXLIGUE1LAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMARATHONCOURSEREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMARMADPTS.txt",
+     "git_blob": "b7e13ca2d7b724835bedfc4a7278181958a88736",
+     "bytes": 90,
+     "sha256": "a88cd97a03ddfdca78b254d02de2d2997090f03b96e775bdae4c29f5edb0c58e",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMBLNLEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBALEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBALLSTARHR.txt",
+     "git_blob": "34a124e8b5038ec160816791ac27e4090fde96ba",
+     "bytes": 140,
+     "sha256": "72ccb514698655c26e99af8a27183a2367ae14d02e68344056255471fdb4c464",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBASGHR.txt",
+     "git_blob": "52fb9ea7ae042b23c7e309f54df078fe3fdd8185",
+     "bytes": 1744,
+     "sha256": "8cee042d52f437d310a0c5b63f16f66afb3c475e1fd35f9dd41f15c3cfab2520",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBASGKS.txt",
+     "git_blob": "d2a5168733ea068dadfe8892c44961731dbb7195",
+     "bytes": 2067,
+     "sha256": "3f22481e7e96adc59bc727e85fae3ef081532134000439f8fcdde3321770ac30",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBHR.txt",
+     "git_blob": "706d20aac0e627863eee1e7c90237eb72c58e00d",
+     "bytes": 2438426,
+     "sha256": "7e70690a87ab0b3ec8cdf31a5e7c5b9b3b632feebb3027a991bad412d4029eb4",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBHRDERBYFORECAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBKS.txt",
+     "git_blob": "6b0b0bfbf3856a8eaa0f341b8e34198457204813",
+     "bytes": 1364870,
+     "sha256": "1c8cd9d22e3fff720733262924818391766dfd8915d9583ac20e047ca9911e2e",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBNEXTHR.txt",
+     "git_blob": "bb09579d60c8724740b5674fd5d258885acc8c2f",
+     "bytes": 320,
+     "sha256": "1a2d095a0fdde91ed503f9652d4c615e336f86caf745c11d87e2c7b8a5be3adb",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBNLEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBOUTS.txt",
+     "git_blob": "0d4ceae8da8d09262a34784fe842ac2fe1780e87",
+     "bytes": 101376,
+     "sha256": "0879e36c7153d27afc702ae3e6d315c4d6bd770247310b3f5a512e660af065ed",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBRBI.txt",
+     "git_blob": "e56370c010cff04d0366eaafa8c289e9ce7a5fe6",
+     "bytes": 1279090,
+     "sha256": "db7def45e5878d0338d2ea588ac5f06baee41963ddcc938af8e9bd73402633bd",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBSEASONHR.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBSERIESHR.txt",
+     "git_blob": "993aae89555450264b43fd395b41d41371b4caa2",
+     "bytes": 1618,
+     "sha256": "f38402c84ebfa065d811466a904f3fa30ba61fbfb1b13160c297ad778330ef21",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBTB.txt",
+     "git_blob": "dda350477f08fa9ea1421f03374321dc2bcddbfb",
+     "bytes": 2436591,
+     "sha256": "3d6e3848525e4d01b9e78d8182c8b4541aff979dfdfc4522abe183765e56742f",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBWINS-STL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLBWINS-TB.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLSEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLSFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXMLSGOAL.txt",
+     "git_blob": "8fda0159cd7be1859abc489bd1f1387e50ca098d",
+     "bytes": 43469,
+     "sha256": "6bdb7883e0b727ef4a28164199057a3135f92ee468aafba993bed1bd3947bb06",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBA3PT.txt",
+     "git_blob": "4251427497639f5e3823080552655b0ab1a0cc52",
+     "bytes": 572814,
+     "sha256": "ed15e72234a091cdf684182cd0282990afb8c080353bafb9d8defe61abd55878",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAAST.txt",
+     "git_blob": "0e27eb956bfcd70f3faaf3fea4a2cfde6664ed0b",
+     "bytes": 428823,
+     "sha256": "aad38c44e4798e0a2d9b3425dc12894938cd2ec37053dda077797f5539fd4145",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBABENCHPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBABLK.txt",
+     "git_blob": "7a3bcb9688fe87a0333b10cb8fce109508a73123",
+     "bytes": 192344,
+     "sha256": "6ec1bf60febe5e0fa53ebb7ba904c7a7323f907215edb3e305c2bc9f50b8dd49",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBACELEBRITY3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAESCALATOR3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAESCALATORPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAFIRST50PTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAH2H3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAH2HBENCHPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAH2HPRA.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAH2HPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAH2HTEAM3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBALADDER3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBALADDERPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAONE3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAPLAYOFFPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAPOSTASREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAPRA.txt",
+     "git_blob": "43636284fc5bcfc87d3262b71d7b14ede3254157",
+     "bytes": 319130,
+     "sha256": "4be235537a588cfbe4e347c822b83b62e64c8c5e908aa5a82f78e2fd4e0d611a",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAPTS.txt",
+     "git_blob": "7edb362fb9c7b913dc48edcccfa6abdbdbcbd563",
+     "bytes": 536161,
+     "sha256": "133810d77f7d7141c85867d9a67e4a1a25ee8fe3b2214912af819911766c6c06",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBAREB.txt",
+     "git_blob": "8a0f257621f8b35dd18d25950f4409ab760cb04f",
+     "bytes": 574715,
+     "sha256": "5c3380b49f12c8643ce41cfd19a38d6b18833daf0ea2ca212298f6aefe32af94",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBASERIESPTS.txt",
+     "git_blob": "fcbbeae15449eba3e0981636ce566a3e9ccf3a88",
+     "bytes": 709,
+     "sha256": "6c2988ce46b83983751e1a2a44b8e55b6aeca5fe0becd61604e5e2f9a66430b2",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBASERIESTOTALPTS.txt",
+     "git_blob": "10fae2190e0aa5ec59b309497eb86055f5385adb",
+     "bytes": 331,
+     "sha256": "c10f76847a442028f20d33bf689ccd6cf6d147c6746d594b4a272279b9e5aa00",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBASOUTHEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBASTL.txt",
+     "git_blob": "09649625e8af3484fedfcb38b5b388dfd30e4d01",
+     "bytes": 380720,
+     "sha256": "71747a10988ccfb30d2f93a6911158de0939f5e5364fcffad0e3b3d16428fd65",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBASTOCKS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNBASUMMERPTS.txt",
+     "git_blob": "39af52fa774bb597e2475ec8b64b1642dd1ce07e",
+     "bytes": 372,
+     "sha256": "269cc2b5b5ad574ca58cb8cea72a34f9259cf910adb07dbd6e08cf7563691834",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAABBHR.txt",
+     "git_blob": "8c85b1f9f34b8b3b6547191d7001ce4361a612f2",
+     "bytes": 204,
+     "sha256": "b6b217a6d28bc7d637fe8f571e1005ef55fa764606b29b4e8dbc4eec0e790b8e",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAABBIGEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAFTEAMREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAFTEAMRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAFTEAMRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAMBBIGEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAMBFIRST3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAMBIGEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAMBTEAMMOSTPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAWBBIGEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNCAAWBFIRST3PT.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLAFCEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLANYTD.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLCAREERPASSTDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLCAREERPASSYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLCAREERRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLCAREERRSHTDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLCAREERRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLESCALATORREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLESCALATORRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLESCALATORRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLEXACTWINSTB.txt",
+     "git_blob": "88b84c062473b7f046ca053e4504222360d7550a",
+     "bytes": 203,
+     "sha256": "dd67d427e4b4fd10cdb5c2e6caae24a8b13b763f05fff120cdf800a34e3e656b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLFF40PTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLFF50PTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLFFPTS.txt",
+     "git_blob": "19682e973141effd7ba1678606e784a3c99a197c",
+     "bytes": 6883,
+     "sha256": "fba20fd5a7496d7d1bd6504d0cf7fa28e459cbec97571cefdf40e3e97d049eda",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLLADDERREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLLADDERRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLLADDERRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLLONGESTREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLLONGREC.txt",
+     "git_blob": "f14a132fcc880e40b9a92c6907b1037d8a58b754",
+     "bytes": 75340,
+     "sha256": "ae12ba4abe9bdec9f75c246bd4774daa545ab7a2060219f5821f7170b0fdcfcc",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLMOSTRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLMOSTRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLNFCEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLPASSTDS.txt",
+     "git_blob": "911d877c76c1069c5fd238298963949c343470c4",
+     "bytes": 86731,
+     "sha256": "6f4e4b17fb8fedc3211c810df6ada9887a07c95271f8a22078c46c4b78f84917",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLPASSYDS.txt",
+     "git_blob": "0dca7e506194a719083b66ffbd78fbe963699522",
+     "bytes": 279823,
+     "sha256": "f35f265bf35faa424155ff80a5b64dee5de8f22cd29d86cd4e037dbbc41e2b0f",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLREC.txt",
+     "git_blob": "30b6d40c29bc108c1b4ddf207a66198085e5c5f4",
+     "bytes": 718841,
+     "sha256": "1bd1234b1a01d52a21bfae33207b731c909e6c2427f87c2352318d4a248c8677",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLRECYDS.txt",
+     "git_blob": "880f8f765f13bd1572eb07a62eabdf8f69632f2e",
+     "bytes": 1159332,
+     "sha256": "5197cc9f8f2955ea4a7995cd4028cbe622156a95b356398ba7358ccf2faf80db",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLRSHYDS.txt",
+     "git_blob": "d5eccad569fe8690291652b61435ade546819a5f",
+     "bytes": 573509,
+     "sha256": "e557547f755d73b12c386784d2a6ad946967ba01e173d71453d145a5251273d0",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLSEASONPASSTDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLSEASONPASSYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLSEASONREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLSEASONRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLSEASONRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLSEASONRUSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLTEAMDPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLTEAMPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLWEEKMOSTPASSYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLWEEKMOSTRECYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLWEEKMOSTRSHYDS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNFLWINS-TB.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLANYGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLAST.txt",
+     "git_blob": "6151f1df298c1003549d013dc3b2544018afba41",
+     "bytes": 653720,
+     "sha256": "69fe4abd4df064ac1be1d64cd0953d3ddd6afeee87d70157122ee3ed1bb9ca37",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLGOAL.txt",
+     "git_blob": "2196017ea14d6340bb7830fa3bad24bb702fbfb5",
+     "bytes": 1199959,
+     "sha256": "01806d26d54fd822a7dc251fa475705adc1e4165230286f247122a1a7225ae1f",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLPLAYOFFGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLPSEASONGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLPTS.txt",
+     "git_blob": "646043411e23495ac71338aa021f70d3880dfe45",
+     "bytes": 990583,
+     "sha256": "e5e1f8f2734e38008aea1199141d0ac4a2ae42709b5fb95e6a328c4ee13e5e10",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLSAVES.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLSEASONGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLSEASONPPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLSEASONPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLSERIESTOTALGOAL.txt",
+     "git_blob": "f5a6e24a45a9996d37cc6b5082d8a615a27178cd",
+     "bytes": 252,
+     "sha256": "5c855e282907a7fa65a0b1c49032710477fdd3b268717f4309ad2ad6b9152313",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXNHLSERIESTOTALGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXPRESCUPPTS.txt",
+     "git_blob": "d068849ef22b2153ee6aa69144e67136151e8b36",
+     "bytes": 440,
+     "sha256": "74b94716a20417901d1864f5afe05a443da1ee4f51f64371071217ebd0682398",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXSERIEAFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXSERIEAGOAL.txt",
+     "git_blob": "1a9535ed3ca415283627d608193d1cbda067f0bb",
+     "bytes": 41967,
+     "sha256": "d9bfc33c09cd6b68674282a2d136f7fb1a53f4a9ee9e704fec0369339b2cc76c",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXSERIEALAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXSHAI20PTREC.txt",
+     "git_blob": "045c092a61e509e2844052e215b6b60da5c25827",
+     "bytes": 437,
+     "sha256": "df338ab039eb74d9c1445cf49f9a75c603fb8712b4f635b2b25eca40dd530d72",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXTEMPNHLAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXTEMPPLAYERPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXTEMPSAVES.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUCL16PSGSTB.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUCLAST.txt",
+     "git_blob": "c1eb9ea9176242afd401d253531aaf8ef4c1df61",
+     "bytes": 13429,
+     "sha256": "91b9a6396a4ed0d06c7952ed48a319bda75bf044d5d8d9f19aac10c694e47199",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUCLFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUCLGOAL.txt",
+     "git_blob": "fb7fd1a9293bc4d4528236af14f9e58fa9157ac4",
+     "bytes": 118615,
+     "sha256": "2e21d5b01f020b9768e29fe03b69a1d186f24d3c3687a53778749ef7a2015b7b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUEFACLTOPGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUEFANLFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUEFANLGOAL.txt",
+     "git_blob": "360ba65342617ef6104cc3107bad18fdc3ae72de",
+     "bytes": 38609,
+     "sha256": "767c2935da7ef664c39d2c0b8377d6d7054b32e151b5e695ade6ffc3df08796a",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUEFASCFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUEFASCGOAL.txt",
+     "git_blob": "9c896cd0943320f8b4d1980ee2f1ca5d1495754a",
+     "bytes": 522,
+     "sha256": "8e64b24529b10b4ad68202d71caf99fb7084e2d4981648a5d68fa3b7eaeaf907",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXUFAEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXVTB.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWBCHR.txt",
+     "git_blob": "e978e1ba5b9348dc96a3fc9c47152eee7a101b36",
+     "bytes": 1997,
+     "sha256": "9a78cf2d1938c759baac1b0d43526f6ffa693279aa15649dc59ef2f7187d3f71",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWBCKS.txt",
+     "git_blob": "35e2cd7f20da3ebb279cb6642a4e7b070fc31a11",
+     "bytes": 803,
+     "sha256": "72a5eb78e39fd6b65399f57490c1c25ec5681dacd27ac93dec6265f3faf989c3",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCAST.txt",
+     "git_blob": "4e69f20c28a2284899f1f95c0c83b99a437b8a36",
+     "bytes": 86641,
+     "sha256": "97d94cf318328d379e77a8b0f5d5b4b013e04a9b3e71589b4b6937c86a579d15",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCCAREERGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCCLUBGOALS.txt",
+     "git_blob": "a0964d01b226e3800d20f5a1f82662a3c58daad7",
+     "bytes": 179,
+     "sha256": "c71d00e7885bec198548a18fbc59abdd02d3bdd0726be35a45dcdc1851c05659",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCEVERYTEAMGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCFASTESTGOAL.txt",
+     "git_blob": "d4153af032b8a668d43c45cabf32791a6bfab02d",
+     "bytes": 127,
+     "sha256": "0e8e86556b4a4d1af94f9ba774bc86e229fd55b0c5fd0819047aeb55f0283731",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCFREEKICKGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGAMEGOALS.txt",
+     "git_blob": "0c482786b2e0a9b24bf79b581c60d55e70f38698",
+     "bytes": 363,
+     "sha256": "1e1de0df3489a73c8cb3cd771b1a3268701f8a6a28e169eb9ba562f1013df278",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGBOOTGOALS.txt",
+     "git_blob": "e6a05684f9df179a640b5cf709baefc0abff5512",
+     "bytes": 206,
+     "sha256": "e3677924d374fe492b4da2bc71f88f686468872a5cb71919df16455904ff5100",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGOAL.txt",
+     "git_blob": "8e5b858c97c895f13af55b070c19ffb043e81589",
+     "bytes": 143789,
+     "sha256": "37f1ec97b736f778fa45e84c1abec4ff2879fcdf70e67ea86954f5d490a01ae9",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGOALIEGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGROUPGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGROUPPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCGSGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCPLAYERGOALS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCSOG.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTEAM1STGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTEAMFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTEAMGOALS.txt",
+     "git_blob": "b31630c76f17a5053d79e3a7e09febd6e694f442",
+     "bytes": 2470,
+     "sha256": "f169527abf944e527280a1b990727ba6861ab9ae836769ace6cd8f97bcc15360",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTEAMLEADGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTEAMSOG.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTEAMTOTALGOALS.txt",
+     "git_blob": "d7ebf6b89081be8e14962bde91dd86f2ca1059ca",
+     "bytes": 6710,
+     "sha256": "9ed33d3d234e4d5584dff7e7db9e6b270013935a738133b68bb66717615e0162",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWCTOTALGOAL.txt",
+     "git_blob": "157b8802ef14e42a67bbfc749dce5a7ea06d02ea",
+     "bytes": 2713,
+     "sha256": "c69b8e16bd93f828a0fd4996c2f906c10e2b3a270c42f7624122c2cf58edb5e5",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBA3PT.txt",
+     "git_blob": "eb54bd99658434f03452ebde06fbcf545869b241",
+     "bytes": 128872,
+     "sha256": "47be43349e71aa2a322917f122d71ab374625653c5c9ad7668b217cc79684d91",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBA40PTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAAST.txt",
+     "git_blob": "ce47717fdcc8cbf9891d6dc878bf1bf5122170e7",
+     "bytes": 58332,
+     "sha256": "97517e2bb3705fb520f6c981018583592eed9e400930db02cd6ce4d69ca50e7a",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAEAST.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAH2HPRA.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAH2HPTS.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAPTS.txt",
+     "git_blob": "7016a1e22d1e8444a62d48788f4ea389e29b25b0",
+     "bytes": 279522,
+     "sha256": "40cb679e983000cc1d72fa67c8171da752206420530e54ca24e64fceede15f9f",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAREB.txt",
+     "git_blob": "c0f8fad24ea9d000de69f5d56139cfbf54ee2f3a",
+     "bytes": 206669,
+     "sha256": "e7f956b3ec3c834d35507309ad297a3e1a83a0ce01b0f337f117ee69229020e3",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWNBAWORSTREC.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWOMHOCKEYFGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWOMHOCKEYFIRSTGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/done_KXWOMHOCKEYGOAL.txt",
+     "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+     "bytes": 1,
+     "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+     "rows": null
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXBDS3PT.parquet",
+     "git_blob": "55f41709c624c38a57a9066903ceeb2a748d6035",
+     "bytes": 5542,
+     "sha256": "e6ee3827f58b8420f28aaa2e269c1b074ee6fc840f5a9e8292595dae685a2c1d",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXBUNDESLIGAFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXBUNDESLIGAGOAL.parquet",
+     "git_blob": "7a0cdd2eb007b5c6e27ee18b448e9ab09a33854d",
+     "bytes": 19937,
+     "sha256": "8cfbdfb0cb95b64ab262ed47316681b27bc05849ebcf9c2e21afdc791f6c0f53",
+     "rows": 586
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXBUNDESLIGALAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXDONATEMRBEAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXENGCSFIRSTGOAL.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXENGCSGOAL.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXEPLANYGOAL.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXEPLAST.parquet",
+     "git_blob": "876630a29c72f6605fbf46c01c86075e1de15b17",
+     "bytes": 14412,
+     "sha256": "250de7193c85a7a363baafdccda66eabb7435815de9306c2d93c0368b0e881c2",
+     "rows": 274
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXEPLFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXEPLGOAL.parquet",
+     "git_blob": "93736142710d82d087b0ff7df5a72a05f4b72c15",
+     "bytes": 71139,
+     "sha256": "2df4b67ff2d1fde3728873605143813dd14ddac68b41448a0dbe9fd14a1c2bdc",
+     "rows": 3486
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXEPLLAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXINTLFRIENDLYAST.parquet",
+     "git_blob": "f04c672c1c1bfd293c1828f910f78b633492f4bc",
+     "bytes": 7549,
+     "sha256": "f279d0be5e1bc3c3c2a23949c79d05fbd9b162816620b494e46405a8efdd2213",
+     "rows": 3
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXINTLFRIENDLYGOAL.parquet",
+     "git_blob": "574ab9c504bf6f346c1d27984d0707cb3bc36723",
+     "bytes": 7624,
+     "sha256": "e0f9a9737e672b4bf941e41f51097005e0fc4b500e90a88abf8e5796ad954ab1",
+     "rows": 5
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXKNUEPPEL3PTREC.parquet",
+     "git_blob": "812756de83550af6dd9d9a1174b5e1b56ef2d572",
+     "bytes": 7477,
+     "sha256": "16b651bf70e91732b00defa0f1f547f15c5f40f61e7235a04227efea5e17166c",
+     "rows": 17
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLALIGAFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLALIGAGOAL.parquet",
+     "git_blob": "6f04ccac0a721190ca74007b7535c1423058c52c",
+     "bytes": 50600,
+     "sha256": "3563e0bf8b09c47f1a6f10ed7606a3009a7642ae4d1d4d457b8ce7619f8ad08d",
+     "rows": 2437
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLALIGALAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBHITS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBHR.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBKS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBRBI.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBRUNS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBSAVES.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERMLBSTRIKEOUTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNBA3PT.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNBAAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNBABLK.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNBAPTS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNBAREB.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNBASTL.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNFLPTDS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNFLRTDS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNFLRUSHTDS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNFLRUSHYDS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERNFLSACKS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERUCLGOALS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERWNBA3PT.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERWNBAAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERWNBAPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLEADERWNBAREB.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLIGAMXFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLIGAMXGOAL.parquet",
+     "git_blob": "f6fe66f56c526bf1b4b6ffe74fe97f7b62543f88",
+     "bytes": 24352,
+     "sha256": "97837113bdc3eb9c79e40a5f4bb231cb772e42b05746c8e14852047e147e4702",
+     "rows": 845
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLIGUE1FIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLIGUE1GOAL.parquet",
+     "git_blob": "09ed195315a3358f3ec8c8903c7f134376cdd6d4",
+     "bytes": 19017,
+     "sha256": "8d23a60919c12a1354d3a1ee478b53094f389b5dddf449a78b5c772049e624a1",
+     "rows": 528
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXLIGUE1LAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMARATHONCOURSEREC.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMARMADPTS.parquet",
+     "git_blob": "68a2f937ea6aa83e02102d80888bb4c46ce9e976",
+     "bytes": 7392,
+     "sha256": "7f82e28f193ff9787b09c451cbe504d45da71cc79475ac320b767497cd32cfa6",
+     "rows": 5
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMBLNLEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBALEAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBALLSTARHR.parquet",
+     "git_blob": "79e83169e08c2af1a5771a2a5412c5e13d597a4d",
+     "bytes": 7412,
+     "sha256": "466fedc366bf989ab33441e57c5e9622a6f9e9aac46cb508f7c4008234c1e0b7",
+     "rows": 7
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBASGHR.parquet",
+     "git_blob": "d1e3eef20d56896d957194423a320e2580998886",
+     "bytes": 8730,
+     "sha256": "10f6705b418f1e8e6b899e40f38f19017c47c500bee8c15a5c28b7463b7c2023",
+     "rows": 42
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBASGKS.parquet",
+     "git_blob": "544bc2433af807882f96540d38fe4c58402932ce",
+     "bytes": 8626,
+     "sha256": "c816f91f54d7ded42c5087862dde8ab47867f7bbb43bfb070b1e9d99c5315400",
+     "rows": 50
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBHR.parquet",
+     "git_blob": "cf3f0d307e788dbc6d6e1aa7ba39db6e49907a4f",
+     "bytes": 1149997,
+     "sha256": "394bcea1753f50550eea2987612c0659f3da244523f1e157edfb7304204dc0c2",
+     "rows": 66798
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBHRDERBYFORECAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBKS.parquet",
+     "git_blob": "9ec1fea1329895625e22d20ec6580a114366ad1f",
+     "bytes": 504547,
+     "sha256": "14aca16d51b204d09c37a1c834f32fb59502b9b0bc1d2386fdbf9fb6d07248a8",
+     "rows": 33440
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBNEXTHR.parquet",
+     "git_blob": "3ea5494324b6eb17c49a48518ebef7fa5816da78",
+     "bytes": 7511,
+     "sha256": "ed352c0f3804eaa6bc30d994924308ff864d530ca337778bc199d3c8fb9bba4d",
+     "rows": 10
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBNLEAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBOUTS.parquet",
+     "git_blob": "025fa60b5c76e5b0b9aef9b79c0995bcec5d25c5",
+     "bytes": 86339,
+     "sha256": "f2d0e10c521a111371648b26b77fd44a65fe3fc0248547eb0d3cf5cff3a35e1a",
+     "rows": 2321
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBRBI.parquet",
+     "git_blob": "3068d1136107849a78e3fd7591e9149879164b7c",
+     "bytes": 474927,
+     "sha256": "4c7fd35d3df1da436e99a7692eebfc3da62311a91479deba090434ce223ec42e",
+     "rows": 30767
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBSEASONHR.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBSERIESHR.parquet",
+     "git_blob": "273a2d38fb1df7048a2216bbba1341a0452e214c",
+     "bytes": 8429,
+     "sha256": "0b9ea06bfca9872cdcd6e6a1794a09590dd777e5f5f32a31d19e7d36daa62576",
+     "rows": 42
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBTB.parquet",
+     "git_blob": "9ed86073c31f9f5bb53e7908429e99ed7e3d640e",
+     "bytes": 1409814,
+     "sha256": "7c2374167fb593e35e0775811224974a8d570bc326ca5b2f2067b6ec47a8260c",
+     "rows": 109121
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBWINS-STL.parquet",
+     "git_blob": "02db47e9adf8404cb051debbc9c8c87b7a4a5d5f",
+     "bytes": 5561,
+     "sha256": "a72150cc8bf5fac2e29da1c840daddbc41617cc86647e29ba6c81912fdc7f8be",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLBWINS-TB.parquet",
+     "git_blob": "02db47e9adf8404cb051debbc9c8c87b7a4a5d5f",
+     "bytes": 5561,
+     "sha256": "a72150cc8bf5fac2e29da1c840daddbc41617cc86647e29ba6c81912fdc7f8be",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLSEAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLSFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXMLSGOAL.parquet",
+     "git_blob": "fbf1695c17244ca4b47dd593bb84e9c78146d2bb",
+     "bytes": 30925,
+     "sha256": "094af4db38c18c489b33b8813db78d2f896fdab76cc0559146a862a2389532e5",
+     "rows": 1163
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBA3PT.parquet",
+     "git_blob": "f1df53fe767dce829c430c71ad2bfc5262b3ed81",
+     "bytes": 255285,
+     "sha256": "092a3947fa11e83adaf3824813ff47127a40a155a5795d8855d5a09d5c10b796",
+     "rows": 15023
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAAST.parquet",
+     "git_blob": "07f1a0bab66587359edc137eb511fd8ec9dd0b69",
+     "bytes": 211360,
+     "sha256": "be524aaa7fb6206300580905988f19b310d90d28b162ccfc47e9a423dee9b02c",
+     "rows": 11225
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBABENCHPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBABLK.parquet",
+     "git_blob": "b44741f34ff57bca6f8ca3b26692dcd944659fc6",
+     "bytes": 105286,
+     "sha256": "e6202776d47bab5dd6dbb9d83448ace0504bc769e78638da1c9d7145da787fd8",
+     "rows": 5044
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBACELEBRITY3PT.parquet",
+     "git_blob": "4b47a935a8520b6adb5b294a1f7ad8d81221f664",
+     "bytes": 5542,
+     "sha256": "51b6df992f0d21c38de7fbe9bd19d257e490550971d78f56f58576f3ff3cee7e",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAEAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAESCALATOR3PT.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAESCALATORPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAFIRST50PTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAH2H3PT.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAH2HBENCHPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAH2HPRA.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAH2HPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAH2HTEAM3PT.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBALADDER3PT.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBALADDERPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAONE3PT.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAPLAYOFFPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAPOSTASREC.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAPRA.parquet",
+     "git_blob": "60dfb5621c6d3a38e66e10a9e2959fc2ed86a704",
+     "bytes": 158816,
+     "sha256": "6c2adb7ea82dd8c60d222f85f28770797106750f555f8e26c1751feafb731fc5",
+     "rows": 8161
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAPTS.parquet",
+     "git_blob": "702652cf05d9d3c34751bdb81c0b42c0a4b1b0a2",
+     "bytes": 275336,
+     "sha256": "42f7f7badb773b7e43cbeb80c16d51ce9ecbcc31aa70eb88f82d1819c90db834",
+     "rows": 13693
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBAREB.parquet",
+     "git_blob": "fe2210a0c07b3dc3a5d220309821786ec0f83aed",
+     "bytes": 278461,
+     "sha256": "0c18a31c2eb12eb62aec80ab0af316946e52d6cbd069d74121394dd15239d2d4",
+     "rows": 14969
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBASERIESPTS.parquet",
+     "git_blob": "1c2d6a850f2a67e46153b7b7ed640e4011bb49a1",
+     "bytes": 7967,
+     "sha256": "d1593574d20d909c23a1ed0057797af8ddb59a34960da2cbde1256d58fc9400d",
+     "rows": 16
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBASERIESTOTALPTS.parquet",
+     "git_blob": "52c9f5ca4b6890d6832afb6142f82183f6721744",
+     "bytes": 7738,
+     "sha256": "249905966e7f9a8669ee632be9e28ddb57a5e9f3db2949915f55e33d72f53207",
+     "rows": 9
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBASOUTHEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBASTL.parquet",
+     "git_blob": "64ca217c496a18ec0d74efcb865a47a99cf9fe7f",
+     "bytes": 181347,
+     "sha256": "61256f39df5fa7949f289b045f750f961b067aca3c041666b97ddccfe6a8cf2f",
+     "rows": 9941
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBASTOCKS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNBASUMMERPTS.parquet",
+     "git_blob": "31bc9c30a11a9c67ee8ca201e2646047c0877f8f",
+     "bytes": 7639,
+     "sha256": "c2d18f16481cd149749add0eefadff926570b310dfdeba81dfb082496df42412",
+     "rows": 8
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAABBHR.parquet",
+     "git_blob": "c6b651d4cfb4269503aa71d72f21354d06953dcb",
+     "bytes": 7426,
+     "sha256": "5f059430172113550076a68cf395d65d0cc923813a234113dc5c4e7d3c689121",
+     "rows": 12
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAABBIGEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAFTEAMREC.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAFTEAMRECYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAFTEAMRSHYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAMBBIGEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAMBFIRST3PT.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAMBIGEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAMBTEAMMOSTPTS.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAWBBIGEAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNCAAWBFIRST3PT.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLAFCEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLANYTD.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLCAREERPASSTDS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLCAREERPASSYDS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLCAREERRECYDS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLCAREERRSHTDS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLCAREERRSHYDS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLESCALATORREC.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLESCALATORRECYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLESCALATORRSHYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLEXACTWINSTB.parquet",
+     "git_blob": "0160efc472f99876e7e557af7432c5150d34bf54",
+     "bytes": 7356,
+     "sha256": "c8dcf87f2de2f3288f380ac85277e3b7fbe9a8fc94c1b4681dd36325bad0c5f3",
+     "rows": 9
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLFF40PTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLFF50PTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLFFPTS.parquet",
+     "git_blob": "c9b44e66a96fa006111048143157420e9dcef70c",
+     "bytes": 15339,
+     "sha256": "3e1b1121c9f0957e377b9692279f53e7a7d0e813940b631af973d31699a71a39",
+     "rows": 174
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLLADDERREC.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLLADDERRECYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLLADDERRSHYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLLONGESTREC.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLLONGREC.parquet",
+     "git_blob": "d0880138b40f9faab7f2c2db664367ad2dd0e273",
+     "bytes": 52942,
+     "sha256": "92e27c6b4b8b03d21da3d7e32ff7050355bc92d4f127fb84e1f6e05152f46d44",
+     "rows": 1781
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLMOSTRECYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLMOSTRSHYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLNFCEAST.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLPASSTDS.parquet",
+     "git_blob": "638f6b5859be5d6ae9c43d880e347765713a8df7",
+     "bytes": 51221,
+     "sha256": "c5ebdc24497232f5ad0e8a907f693013bc8207aab432761552a5a77630b220ae",
+     "rows": 2126
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLPASSYDS.parquet",
+     "git_blob": "726292f17772e68a380a0473c1daa016ad76b7a4",
+     "bytes": 124668,
+     "sha256": "759433fb7302958ec9f2be807ccc29c90a751d2eaa56eb0e82a9874616aa2146",
+     "rows": 6543
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLREC.parquet",
+     "git_blob": "88c30e21ef298d2aabf333133344929c6330fd1e",
+     "bytes": 340098,
+     "sha256": "ddeab4c5cf95b43bec875c1efe51e448117ec9a48ff8f0fa0d3a2a321f39bf74",
+     "rows": 19184
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLRECYDS.parquet",
+     "git_blob": "b5dd4e289dd227dfac36b95609458d96d5bb513b",
+     "bytes": 493338,
+     "sha256": "8e7a37e0ec2c36a64ca7a3bec39e9e5834f6a8b9f388f95b0d7467de53560681",
+     "rows": 27940
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLRSHYDS.parquet",
+     "git_blob": "dabc6f106f2d3f0292090042e84ac3dd25bdd9a5",
+     "bytes": 251876,
+     "sha256": "368b11c8e2fdc3743192c0721a4fbfe312d1f1df7d35fd421b95af97fd67ce99",
+     "rows": 13852
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLSEASONPASSTDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLSEASONPASSYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLSEASONREC.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLSEASONRECYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLSEASONRSHYDS.parquet",
+     "git_blob": "2cbef36cfbb4a2b966479b650f6f2983d0532b37",
+     "bytes": 5553,
+     "sha256": "c00e20d555197348c71ab58e1396cf782072a1795f4c822c52d3439f7977dc79",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLSEASONRUSHYDS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLTEAMDPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLTEAMPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLWEEKMOSTPASSYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLWEEKMOSTRECYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLWEEKMOSTRSHYDS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNFLWINS-TB.parquet",
+     "git_blob": "02db47e9adf8404cb051debbc9c8c87b7a4a5d5f",
+     "bytes": 5561,
+     "sha256": "a72150cc8bf5fac2e29da1c840daddbc41617cc86647e29ba6c81912fdc7f8be",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLANYGOAL.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLAST.parquet",
+     "git_blob": "d99c4b7e5e514fa338717d75686d738515fac1ac",
+     "bytes": 285465,
+     "sha256": "9b96fd820ca2714a22262f91016af5c7d2e82303033d397c85fe048da814d0f6",
+     "rows": 17000
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLEAST.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLGOAL.parquet",
+     "git_blob": "01d47b9a531adcbf5c86bf0bf71ed2bc567a26cb",
+     "bytes": 441291,
+     "sha256": "46006e0d9b7b8d9a937b2106c7ff78c193a235ae82ed5237c584c377857eb75d",
+     "rows": 30380
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLPLAYOFFGOALS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLPSEASONGOALS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLPTS.parquet",
+     "git_blob": "247c031b35d47683383c9b6804f68973a43216fc",
+     "bytes": 399963,
+     "sha256": "a1e19c8822e619e0bb0fc67b9817ff9af59b40a86de9dbd861b9a5fcd9d17a7f",
+     "rows": 25767
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLSAVES.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLSEASONGOALS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLSEASONPPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLSEASONPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLSERIESTOTALGOAL.parquet",
+     "git_blob": "bace18e5dc909d4db32b839bb4ef9f2424e90f62",
+     "bytes": 7710,
+     "sha256": "8cd3eda5d6bc02566c70e9227cbee968b4da9fc5e195c901b124972272c77c4c",
+     "rows": 7
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXNHLSERIESTOTALGOALS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXPRESCUPPTS.parquet",
+     "git_blob": "80ff6ac3bce46a9268d22bfb01138cd5396377ed",
+     "bytes": 7458,
+     "sha256": "2cebab8ff502d218a9b741a9c0f20f4cefef89778065f77eab8fd47c91360da4",
+     "rows": 20
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXSERIEAFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXSERIEAGOAL.parquet",
+     "git_blob": "7f67b6d12a67073c0bcc46f0007d1cfcac959ea7",
+     "bytes": 27381,
+     "sha256": "28188754a2c5e18738dac5c02357d3217d27e07441c2874e8951132efb7ac7b9",
+     "rows": 1034
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXSERIEALAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXSHAI20PTREC.parquet",
+     "git_blob": "8e0ee24dccef60711ac860c8eb6287643e4cc4e8",
+     "bytes": 7723,
+     "sha256": "e2187351dd2e953b590194c2fce703befb004eeff48d5b998862549afd7afeee",
+     "rows": 19
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXTEMPNHLAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXTEMPPLAYERPTS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXTEMPSAVES.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUCL16PSGSTB.parquet",
+     "git_blob": "4b47a935a8520b6adb5b294a1f7ad8d81221f664",
+     "bytes": 5542,
+     "sha256": "51b6df992f0d21c38de7fbe9bd19d257e490550971d78f56f58576f3ff3cee7e",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUCLAST.parquet",
+     "git_blob": "b597c1c1654c338a76639897f1f15ca2fee02b1c",
+     "bytes": 16979,
+     "sha256": "bb864b52724411ea4225a5f8252a64e42b33a5746e9fcebd2d5f5fc603febcac",
+     "rows": 369
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUCLFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUCLGOAL.parquet",
+     "git_blob": "4cc5ffd625e75ae1c4c892f059b9ee37672f0550",
+     "bytes": 68545,
+     "sha256": "05d6a614de30a658c57a52ca1790018c04db0d2bf776616d50790f25b9d37a0f",
+     "rows": 3171
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUEFACLTOPGOAL.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUEFANLFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUEFANLGOAL.parquet",
+     "git_blob": "0a1b2d88dbb6165c1c057cb0107cfed7991fc5c2",
+     "bytes": 26205,
+     "sha256": "3b6fcabfcc9077af2acca2e20b315eaef6b0a66c1f72e381e641e4f1293e613e",
+     "rows": 955
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUEFASCFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUEFASCGOAL.parquet",
+     "git_blob": "b8f6b207d45d53fb3de39d1e59d0b5f1cc141121",
+     "bytes": 7866,
+     "sha256": "dd79d102a75262ca3fb970158b4f8aaa4e4f7d4d2dc9c311aef3eac016801d93",
+     "rows": 13
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXUFAEAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXVTB.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWBCHR.parquet",
+     "git_blob": "653ae9d6b70ecda4a3f5194ee5867fee9b6e5cd9",
+     "bytes": 8663,
+     "sha256": "6b1bf388b3603f589fa887b2a5fd4e8e72594be5103900199a0af4bfac803f13",
+     "rows": 48
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWBCKS.parquet",
+     "git_blob": "fd368608bf7bb21944fb86d17ddb5ddb9d1f19c1",
+     "bytes": 7764,
+     "sha256": "b2c1a2afc8347e4ec86eca2da5113affecefd0964492d96606b3366c3c7a13a8",
+     "rows": 19
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCAST.parquet",
+     "git_blob": "21406194376fc6110db7c82e371d7a582f107e96",
+     "bytes": 60912,
+     "sha256": "c64b9704100cafca10ad4d407cea998cf204d2498cde215ccb757bd07fbed913",
+     "rows": 2450
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCCAREERGOALS.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCCLUBGOALS.parquet",
+     "git_blob": "b5a949ac5e3f42b1b31a747ecb8711aca2594bc9",
+     "bytes": 7476,
+     "sha256": "6b6c5b0d756747694ff8163da2e60dd6c9342cb370a2e5e50fcfc81a4fe43f9f",
+     "rows": 9
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCEVERYTEAMGOAL.parquet",
+     "git_blob": "dfaddab5fd981ec26444bde36506862a700637ca",
+     "bytes": 5549,
+     "sha256": "b648d7c5e4648df18664a9dbcda1d774a77134d043d2ebcc443bcc75b60fec1b",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCFASTESTGOAL.parquet",
+     "git_blob": "74cf1ba432c5eae8ae045957fd1501ca7eac05cd",
+     "bytes": 7314,
+     "sha256": "e96bff1c85bea6e19e973eef5fb6dd24c74d8bc032a240d138e4f8f694dcb118",
+     "rows": 6
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCFREEKICKGOAL.parquet",
+     "git_blob": "55f41709c624c38a57a9066903ceeb2a748d6035",
+     "bytes": 5542,
+     "sha256": "e6ee3827f58b8420f28aaa2e269c1b074ee6fc840f5a9e8292595dae685a2c1d",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGAMEGOALS.parquet",
+     "git_blob": "c2603d4074d85d3d0c4c9615e4c3a98f8e12af85",
+     "bytes": 7652,
+     "sha256": "d4f19c9de0a3f2d2a67da5324e07694c354904a3b1e5c08dfed65f0bc7288bc8",
+     "rows": 17
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGBOOTGOALS.parquet",
+     "git_blob": "4d14883f366b63e900ce14c56ddbe66803d031b7",
+     "bytes": 7527,
+     "sha256": "1ce81bbee12fe778ae9817c8e74448982bc91ff68c39395561721f71101dd7e7",
+     "rows": 10
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGOAL.parquet",
+     "git_blob": "4a64d1002ca71ece4f34b83bfeeef1b930dfd275",
+     "bytes": 91419,
+     "sha256": "6ff683827a21efdccc5bd26667cdef69f1341f937a9929d465f1f7caa3e885f8",
+     "rows": 3952
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGOALIEGOAL.parquet",
+     "git_blob": "55f41709c624c38a57a9066903ceeb2a748d6035",
+     "bytes": 5542,
+     "sha256": "e6ee3827f58b8420f28aaa2e269c1b074ee6fc840f5a9e8292595dae685a2c1d",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGROUPGOALS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGROUPPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCGSGOALS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCPLAYERGOALS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCSOG.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTEAM1STGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTEAMFIRSTGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTEAMGOALS.parquet",
+     "git_blob": "c8508c8bb81eefc5fc9363525ea6d28962f81406",
+     "bytes": 9094,
+     "sha256": "c37a0fdd12ecea43b17b55f5e3505c638bdb090414c1a797ff50463c2cf51f80",
+     "rows": 111
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTEAMLEADGOAL.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTEAMSOG.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTEAMTOTALGOALS.parquet",
+     "git_blob": "659871b2e615bbdff50714b317ba15dbb207dabc",
+     "bytes": 11256,
+     "sha256": "ad3a3134d600618561bddbff9867c2d6b1f17e5b0dfd308806031f9faf513171",
+     "rows": 245
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWCTOTALGOAL.parquet",
+     "git_blob": "b25e201cf0af3f58712914856fd5884b65255127",
+     "bytes": 9048,
+     "sha256": "a2097dc44b15723cd56542be17ae60f4944cee371be82ba5f124c411b5dd022b",
+     "rows": 107
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBA3PT.parquet",
+     "git_blob": "33f0d6f15f076c6ce2fcb5e849baaad69b1e4911",
+     "bytes": 63720,
+     "sha256": "0c366d1157e985d6f864318f29d2ca667908e67f20783dfb5cb8c33d430d3326",
+     "rows": 3381
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBA40PTS.parquet",
+     "git_blob": "dfaddab5fd981ec26444bde36506862a700637ca",
+     "bytes": 5549,
+     "sha256": "b648d7c5e4648df18664a9dbcda1d774a77134d043d2ebcc443bcc75b60fec1b",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAAST.parquet",
+     "git_blob": "37ab76ac3f52c0858b75969610947d026e02ce50",
+     "bytes": 41348,
+     "sha256": "638b5c3417e3f91592389561facf656efb3fca0ad0727a0ba1f8227943c8f1e5",
+     "rows": 1538
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAEAST.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAH2HPRA.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAH2HPTS.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAPTS.parquet",
+     "git_blob": "76563fca4ac56d125d2af87822a55142d1b00fc8",
+     "bytes": 113393,
+     "sha256": "c88238873b49885e3c001b1ca54964c1def4bdfa6852cecaab7f384011aa133a",
+     "rows": 7141
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAREB.parquet",
+     "git_blob": "109ef20358159cff420a510141bdfd95523bcf32",
+     "bytes": 86586,
+     "sha256": "ca4d0c26751121493704680ac0ceecb5d520ff86c4865940f448df9a39c6865d",
+     "rows": 5445
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWNBAWORSTREC.parquet",
+     "git_blob": "ac9abdc5e78273edfa4d46571ea73b59f2249a77",
+     "bytes": 5534,
+     "sha256": "5c26cf6b37b4dc8d9e7a9e9d6fc133d8ce0bb8ac12a23ae845eb2f0fd9151c3a",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWOMHOCKEYFGOAL.parquet",
+     "git_blob": "221675842360b1748fd504f0ca7ad724727bbc3d",
+     "bytes": 5542,
+     "sha256": "0284a47802d42d3b0961dfa986a5c9adabf22c0fe07314629e89f83264fcb55f",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWOMHOCKEYFIRSTGOAL.parquet",
+     "git_blob": "a7a415339a655c6b2e36ad896628d7464e53435a",
+     "bytes": 5167,
+     "sha256": "99fbfdfda7b8459d48ddf05eaf1dc3e993cc4ef624f2fd43fc860d2270567386",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/markets_KXWOMHOCKEYGOAL.parquet",
+     "git_blob": "9aa0bf198c4b69bd3dacfa199ad4d9659261e52a",
+     "bytes": 5553,
+     "sha256": "6ec293770f227ff31497822806876ffa905c19f3ee3bd6e405d0e1fa09c60f7c",
+     "rows": 0
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXEPLGOAL.parquet",
+     "git_blob": "362e683a78cd1f00d22acbddedeae57ce9cac570",
+     "bytes": 461040,
+     "sha256": "5fe66c96fad7c733fa0de04391014eb55889463987e025bad53a158521f5b655",
+     "rows": 47006
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXLALIGAGOAL.parquet",
+     "git_blob": "a44cf36b0a6ab12732ff73b6d92a058848a4c59a",
+     "bytes": 598348,
+     "sha256": "e69fe452939dacb42547901260cc9af9a805bf25f06a6689d402889ed7e878e1",
+     "rows": 71918
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMARMADPTS.parquet",
+     "git_blob": "432c588a7210f3232a3f09759624b6696667a408",
+     "bytes": 5098,
+     "sha256": "933c9df2f64f54b90c3eb62e45b1d21db656f1bc717040ff00eefd4fa657b01d",
+     "rows": 79
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBALLSTARHR.parquet",
+     "git_blob": "5b48dd5d6e466ec793598f4213ba08d659b33a08",
+     "bytes": 25137,
+     "sha256": "a66364e37df7f763d2982cc7963bad1a7e2f9f2c5edab4ca256ba3d2bb087cd0",
+     "rows": 2296
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBASGHR.parquet",
+     "git_blob": "ede8e57698f95b2a06cb0440b92ed1f3e719359a",
+     "bytes": 75468,
+     "sha256": "775d97206731e3edfbcf1a6912e69c28fb94dc02501da323d9ca04b774dec5fe",
+     "rows": 6581
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBASGKS.parquet",
+     "git_blob": "241438648bcfbe52e30d0d30191b5a10e81a7ae9",
+     "bytes": 9998,
+     "sha256": "f79a3596e82852a42e5de12a41ff2e24737fd2879c1c126aea77397e25e07f8f",
+     "rows": 434
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBHR.parquet",
+     "git_blob": "f5184cf85653ad5e6bc197042d9152071c9ca51f",
+     "bytes": 14646441,
+     "sha256": "5a40c43eb6850ded22d86253b19d0d14ee5d9bc09697f7378f8e891a811692ca",
+     "rows": 1604611
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBKS.parquet",
+     "git_blob": "076661ce00e08c17fb541384f2cf8286852afabd",
+     "bytes": 9528634,
+     "sha256": "f3731fc9baf6c58a4e45e33bf8360bee544cb6d764a9a734274ea13d162c0a1d",
+     "rows": 1098523
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBOUTS.parquet",
+     "git_blob": "602f7d5afd4a3a9d4b4c5d702fd7da0c4ebea05e",
+     "bytes": 1175058,
+     "sha256": "1042a717f907920d60999ff0287b0626e465529d1c70851222b409b22260f6e7",
+     "rows": 135912
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBRBI.parquet",
+     "git_blob": "a4b2b5592744615496d5f8e2f2fe4b20aa5594f0",
+     "bytes": 830375,
+     "sha256": "0da949d372b4e48da4f65e6ec3e7dbb0f85fb97c9fc72ba80b9e589b4b2ec5ab",
+     "rows": 65244
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXMLBTB.parquet",
+     "git_blob": "d883a07d4584bae48b4430c71ba135ca2d2533b9",
+     "bytes": 2349956,
+     "sha256": "3d76d98362c164f9ac56bfc9c7088de80cad439372a5978508235e463131a5b9",
+     "rows": 213358
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNBA3PT.parquet",
+     "git_blob": "ac0cbc744521f52383bbf92a4cbb1ecd91ca49a2",
+     "bytes": 1441592,
+     "sha256": "3debc8d5543ada222859845aeb8b896d5f99b1653809c307dc2b0135f6e8b5d2",
+     "rows": 158932
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNBAAST.parquet",
+     "git_blob": "392aaeacce0dad02863e70b1a32cc59f1ef81045",
+     "bytes": 1411688,
+     "sha256": "e4563559f57c142ed1663575fb3c65a009dc70c6e66621b1f1c200d96ed2e2f8",
+     "rows": 162402
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNBABLK.parquet",
+     "git_blob": "5dd6b2299f0b260d46068e4cf2aef7963b170df4",
+     "bytes": 247855,
+     "sha256": "95e5b9ddb98108f317b3b6165da267659536b830bd8cbaafebf60135997d514c",
+     "rows": 19485
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNBAPTS.parquet",
+     "git_blob": "5ed4537d853bf62d42ab12f7228186c4beaff608",
+     "bytes": 3138924,
+     "sha256": "7043ad4106d1dc548270333b3ffcfe8da3e22ca4b23749f29817de5ce8583d51",
+     "rows": 375355
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNBAREB.parquet",
+     "git_blob": "04a1ba83a07b7cce45e6f75b042fb6c432ead703",
+     "bytes": 1406402,
+     "sha256": "91ca2fdf1bac2b4702e4cb42af4bf71dd9676c21c037a97f8fa5159cf330b1f2",
+     "rows": 155656
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNBASTL.parquet",
+     "git_blob": "ce8331b00cfed5b4f05be2608a2519cf0f2a34e6",
+     "bytes": 234707,
+     "sha256": "2294dcba4b0b890e18b06954905af476fb6b37ba1b0ecebb2782a234375ba25b",
+     "rows": 17580
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNCAABBHR.parquet",
+     "git_blob": "bfcdba2e77ff6129091d34c6a5c3e715322e0fd0",
+     "bytes": 4319,
+     "sha256": "d08d000b6a748f44bf683689b1925c8548bd406eebd87fb546ab8cba3a250ed8",
+     "rows": 12
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLFFPTS.parquet",
+     "git_blob": "479485ae4ab9c80e19d1a8f64e6297f7af307432",
+     "bytes": 15234,
+     "sha256": "2147e4691919fae295941ca58e4675bbbb3a7c1bed7a37bec742365acda54281",
+     "rows": 900
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLLONGREC.parquet",
+     "git_blob": "4577af0f9c2ffc2374fb7edad373c176eac4943f",
+     "bytes": 32984,
+     "sha256": "2d4ea6b4e40dd8c971d65c0538d7b13dc959c26ca67c8865ad0eb8b5d79d2c65",
+     "rows": 2440
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLPASSTDS.parquet",
+     "git_blob": "50de5674569e4261d84d9294735d52c1729fa5c9",
+     "bytes": 495428,
+     "sha256": "dc88039c883e2a4f28d1891f7c9688daa5b4eb0d3370ed2b561c154cde0b1d7e",
+     "rows": 43471
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLPASSYDS.parquet",
+     "git_blob": "cf7912ad2a043c62300e5a1b309bf30aa40711d8",
+     "bytes": 1199463,
+     "sha256": "5762a28ef0406a5873f2e19469f9b35deb88b285b711f1da0f8178185c9820e4",
+     "rows": 119008
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLREC.parquet",
+     "git_blob": "9e73e1a4c8106884fc431ecba5a6c079da74cbd5",
+     "bytes": 811927,
+     "sha256": "699579ae1f47820f3b519407db2d627be3a450967f50155cb4cb3507064fc19c",
+     "rows": 72207
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLRECYDS.parquet",
+     "git_blob": "da189eac06aa9fd19e5a1a8a86e3e479285c5f94",
+     "bytes": 1913794,
+     "sha256": "96be62d54c1e85dc4e5c6fbaccf71ed145cb5ed7188e6f18ee1cb322ce3d93a2",
+     "rows": 185138
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNFLRSHYDS.parquet",
+     "git_blob": "4bc95a042cc5a1e3542c68a5b786113487516bc0",
+     "bytes": 1610292,
+     "sha256": "126c8157d8d48dd7b18616ba06ef4e8fd45aff7452aa47959fb7409e1c86e054",
+     "rows": 159641
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNHLAST.parquet",
+     "git_blob": "1a280438a1c8acc323b9f9a864587a4832932d31",
+     "bytes": 127768,
+     "sha256": "758da755db781de71576a9be8f3751950eaa20486bf3bc182b2739d9d76c1428",
+     "rows": 8098
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNHLGOAL.parquet",
+     "git_blob": "5a3c452fed9912fb2967bdbd725b5dc6b32e00c1",
+     "bytes": 1036089,
+     "sha256": "b6a646511cdc9b8a590a65812aaf284d9b746f6560b79ab18ea423b27e21b754",
+     "rows": 90712
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXNHLPTS.parquet",
+     "git_blob": "9eb368536dea35dc6b59e72af41a2006003d53c3",
+     "bytes": 387828,
+     "sha256": "8102a27d8812698cfe0e4544d9b76b4974dc0edfc8387d83722f9c2ec3fa1dcf",
+     "rows": 27997
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXUCLAST.parquet",
+     "git_blob": "c918b3693851da0baab69e32bca810c804485b13",
+     "bytes": 8255,
+     "sha256": "8d9a5d55c0927ae9ba670e1cc92965afaaf42652646deb8eb9c4be629eb9c023",
+     "rows": 359
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXUCLGOAL.parquet",
+     "git_blob": "eca5cd7d620fc9f36e388b2227b486c6642c61c8",
+     "bytes": 354856,
+     "sha256": "0c80a5024837c7a471dec0a7cc2546490a670f9415b12233d63125ef409c1458",
+     "rows": 35194
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXUEFANLGOAL.parquet",
+     "git_blob": "0d0d0f85c8e5ba2389aea8dca68876356920fa01",
+     "bytes": 171126,
+     "sha256": "fa7ca6fa9c05cb78f1975718e7e6242ae65ec42a1c836e4513e267651ed86cc6",
+     "rows": 18859
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXUEFASCGOAL.parquet",
+     "git_blob": "5930a0707c8a3a61f882083372462e969f06db9f",
+     "bytes": 6230,
+     "sha256": "1aa4f3665381b22cb997726aceed99088807b0ab5a180e3c2f8b2eb792a824e6",
+     "rows": 157
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWBCHR.parquet",
+     "git_blob": "f5d2b2ea1f85204d80dccd60e966827116c0f7e7",
+     "bytes": 48972,
+     "sha256": "81f2c32d2daa2d29048c436343bc01f4f38f21c7b31e1da58791d4bce96f5890",
+     "rows": 4789
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWBCKS.parquet",
+     "git_blob": "edab406c2b09d56e8146eeb89584c2a120bbe000",
+     "bytes": 13785,
+     "sha256": "d9516b97c30838b4f8fb69d25c0d4602dd45c8b0a27d540e1aec546be00dfca4",
+     "rows": 991
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCAST.parquet",
+     "git_blob": "eff8a0b175657fd763af9466d82c6a9bb54096c4",
+     "bytes": 1410834,
+     "sha256": "4bd55bc1b9c5a5e083871ca836f40a00d9ba2931a435aab12ee30122c9acb749",
+     "rows": 150742
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCCLUBGOALS.parquet",
+     "git_blob": "e3d12b596d3deafb63be9a69f0fbea4254bbda60",
+     "bytes": 4409,
+     "sha256": "4014d654eb82a405efa39f43d956bbedb1ce9dd48a9d83dab0e61acc17600496",
+     "rows": 14
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCGAMEGOALS.parquet",
+     "git_blob": "79a0e69ebe8be3708bfe3c07e9a39e7b7e4c20a1",
+     "bytes": 4474,
+     "sha256": "fcdacfec1348fbe1bf8b2d19bc0559442e1707b9efe1c05df3fc73d36ed12810",
+     "rows": 21
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCGBOOTGOALS.parquet",
+     "git_blob": "1e54cb72978137303196bc1b6a52cf3b51acb99c",
+     "bytes": 8750,
+     "sha256": "00f682e668602ab386855459a45e0a4566ed908a077e97a6e49b47ba2843f270",
+     "rows": 460
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCGOAL.parquet",
+     "git_blob": "4ba9a56db6d72397d106e6783d5136dcbdfec9a1",
+     "bytes": 13870689,
+     "sha256": "99ddefbd3f566044eda581cb4ac9bc94c85b835b259298d2a4eeec181d2df95d",
+     "rows": 1565904
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCTEAMGOALS.parquet",
+     "git_blob": "6304cb96a6d48d735a8a17736eca8dd98b78bf58",
+     "bytes": 7684,
+     "sha256": "acc2e85292d99c7552a0f0d5ccc313813e7c926f0ad324589620438d8da103da",
+     "rows": 319
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCTEAMTOTALGOALS.parquet",
+     "git_blob": "425954844777407ea6ff980705f74e686b6b2f51",
+     "bytes": 12615,
+     "sha256": "9154e210065c5d66c6ce011b322c78bd73cb13b1e34eb536fee4f437045d9252",
+     "rows": 883
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWCTOTALGOAL.parquet",
+     "git_blob": "30f6ceda4bed839397fc724704f5e8eeafdcfccb",
+     "bytes": 37373,
+     "sha256": "0b034113fc8698a92e42d583a8f7147b3096bef8b9e281ce7d21b307eb33c5a7",
+     "rows": 3549
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWNBA3PT.parquet",
+     "git_blob": "bb50b4dfee1eff4d48cfe7b7df868217167357e3",
+     "bytes": 334132,
+     "sha256": "db97c1e445effec3e130a0b81b81ee662f0c2866ba2a0c3c55ccd248b9de7377",
+     "rows": 28453
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWNBAAST.parquet",
+     "git_blob": "2d7be6b35f1fbb405617f9423696051a6eff5992",
+     "bytes": 279180,
+     "sha256": "24dd39081b592ba44821bd115f29f6724f65ce88ccc5a854c8a131cf32e7d5f4",
+     "rows": 24548
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWNBAPTS.parquet",
+     "git_blob": "c48ff42e4642adfd7855dc9a20c6e8baf0491e82",
+     "bytes": 1271658,
+     "sha256": "594e1add804c8ec50f465498f300b4a301edd54144501480526a65160ad2165c",
+     "rows": 134653
+    },
+    {
+     "path": "data/kalshi_history_ladders/trades_KXWNBAREB.parquet",
+     "git_blob": "94ebccf0699e57ef495891baa283be6cbe3a0b5d",
+     "bytes": 503413,
+     "sha256": "d7003eea8b43ef8211cb3416a71a87ab9bc7eb1cc6715db0da03980539df376d",
+     "rows": 43762
+    }
+   ]
+  },
+  "kalshi_nba_2025_26": {
+   "repo": "akilatrades/kalshi-maker",
+   "commit": "a96ec1373cbc9f23b73c9ba1970c77fd65e44db6",
+   "prefix": "data/public/nba_2025_26/",
+   "files": [
+    {
+     "path": "data/public/nba_2025_26/candles_KXNBA3PT.parquet",
+     "git_blob": "95a0544c006c8ebf681b8f545992ee93c350eca1",
+     "bytes": 846566,
+     "sha256": "403d204a08accc93c4c5ac08a7e6756853c7cea93b0a6d03bd01c17da3619b50",
+     "rows": 134323
+    },
+    {
+     "path": "data/public/nba_2025_26/candles_KXNBAAST.parquet",
+     "git_blob": "e97eb48c8695e3f670234ba8780efc32e12d6048",
+     "bytes": 839315,
+     "sha256": "f3daff316595d45b60bb6c9c79da1088c4c2e9d05dd6422d7a33a4d72c8261e4",
+     "rows": 137263
+    },
+    {
+     "path": "data/public/nba_2025_26/candles_KXNBAPTS.parquet",
+     "git_blob": "7c87bd53216d34fd93eba209c675f081aa8cd4e9",
+     "bytes": 1559531,
+     "sha256": "3473ad92146e8ecaca99b43369e967db59b3c99e1cb1bd7a90bd14f5e3307451",
+     "rows": 214015
+    },
+    {
+     "path": "data/public/nba_2025_26/candles_KXNBAREB.parquet",
+     "git_blob": "b261a054854c3df68b309870e527c01eded49696",
+     "bytes": 1109966,
+     "sha256": "a7b182dd0f5d3f839716802532db60dd02d8be7b09539ef0f28ece033cd20bb0",
+     "rows": 179310
+    },
+    {
+     "path": "data/public/nba_2025_26/markets_KXNBA3PT.parquet",
+     "git_blob": "63c728b61de06df435f00daad4f6525f568d5566",
+     "bytes": 336467,
+     "sha256": "ec1c9a2c298fcb06175fb4a6d54962a6ec49fcca9db4255c2786c0f84aaadc80",
+     "rows": 16619
+    },
+    {
+     "path": "data/public/nba_2025_26/markets_KXNBAAST.parquet",
+     "git_blob": "b3b4117a7d81bca533eea4c2172dd2d9d3732451",
+     "bytes": 372959,
+     "sha256": "3a76c313236415739c5658be690d795b54e2dc7125473a6d80870fa0fe91e8ba",
+     "rows": 17745
+    },
+    {
+     "path": "data/public/nba_2025_26/markets_KXNBAPTS.parquet",
+     "git_blob": "58cb57c7f6607ec04ad713389128760d18d3ffc4",
+     "bytes": 529372,
+     "sha256": "da51793e1d38cdba5005116f9effab92b421f8e762d72e0530ec964a401f6b7d",
+     "rows": 23562
+    },
+    {
+     "path": "data/public/nba_2025_26/markets_KXNBAREB.parquet",
+     "git_blob": "9d701b5db61fa3d8d0b0a2097e0c5b79672cf5b4",
+     "bytes": 475215,
+     "sha256": "181963c3f7806bd15d3f137701d143f14e6ab1beee39cd0016e93b71ea92de18",
+     "rows": 22656
+    },
+    {
+     "path": "data/public/nba_2025_26/tips.csv",
+     "git_blob": "784de58a17c47757e19ad3ad7e36ecc5f32e7d45",
+     "bytes": 60245,
+     "sha256": "3bc6d61be917b3fc9d4429cdf9cf03e83020342140b9162ab080f4eac0115e4c",
+     "rows": 1095
+    },
+    {
+     "path": "data/public/nba_2025_26/trades_KXNBA3PT.parquet",
+     "git_blob": "7077c13f7995165551a66973f439f91f2bcd9166",
+     "bytes": 1130946,
+     "sha256": "a7d58eb5dddabe5579a581122a798d7faa0435e2440a228662b66d7fb9e2715e",
+     "rows": 105737
+    },
+    {
+     "path": "data/public/nba_2025_26/trades_KXNBAAST.parquet",
+     "git_blob": "054308dd57ca09bd60317e43f04ef281e0560a00",
+     "bytes": 901151,
+     "sha256": "9f094319d615d602d57dfc1dcc232640142bd8c9b4ede8db6b5ccadc1ef60826",
+     "rows": 80299
+    },
+    {
+     "path": "data/public/nba_2025_26/trades_KXNBAPTS.parquet",
+     "git_blob": "a4eea3db6a458390945d98da9c679ec469f438cc",
+     "bytes": 3605070,
+     "sha256": "3d97e47ebcc12e5ce169057b6ef062fa9632c0e1587f0fad19ec1fef9d1e64c2",
+     "rows": 372172
+    },
+    {
+     "path": "data/public/nba_2025_26/trades_KXNBAREB.parquet",
+     "git_blob": "ffe62a7817eda4bc10567439afa181b49f14850a",
+     "bytes": 1105987,
+     "sha256": "3733f96e43c85330dbe76c0a573b3229d491438f4f8e37b0c61334841a087871",
+     "rows": 99515
+    }
+   ]
+  },
+  "rec_kalshi_crypto": {
+   "repo": "akilatrades/polymarket-us-crypto-bot",
+   "commit": "02d25e1bb07e4c9218ac63bf8a31716149aac452",
+   "prefix": "kalshi_crypto/",
+   "files": [
+    {
+     "path": "kalshi_crypto/live_events_2026-11-28.jsonl.gz",
+     "git_blob": "870f32d0b7a5034c71119b8b3c368a07fd362bf4",
+     "bytes": 101555337
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-11-29.jsonl.gz.part0000",
+     "git_blob": "65e104fffdf6eb9750b501710de4d08eeb797a71",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-11-29.jsonl.gz.part0001",
+     "git_blob": "ca0a63764f0bc3fe74295eee072645f11ec071f0",
+     "bytes": 53773088
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-11-29.jsonl.gz.parts.json",
+     "git_blob": "7bf0cf22601658e0ebb16f961bc85d29c4aeb8f7",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-11-30.jsonl.gz.part0000",
+     "git_blob": "246f72742b2522b7b31aa909284f3e2add551f98",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-11-30.jsonl.gz.part0001",
+     "git_blob": "77e3a44a4f7ee7039c0eeafedfd42088b3d17d5e",
+     "bytes": 62248574
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-11-30.jsonl.gz.parts.json",
+     "git_blob": "e859c3ecf2fe18d98267809f5b845ad284078bb6",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-01.jsonl.gz.part0000",
+     "git_blob": "d89c2ba4120e0bf5f6f6e88edc85e2f8d9cfb492",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-01.jsonl.gz.part0001",
+     "git_blob": "1144666e92d8657520463049e0a55b49686440fc",
+     "bytes": 60954734
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-01.jsonl.gz.parts.json",
+     "git_blob": "a706e27cda941fe8e6b6a68ee8cd1d421f0f6812",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-02.jsonl.gz.part0000",
+     "git_blob": "a8ba557c6ac5afa6b5f0502d63060ce9eb2df4cb",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-02.jsonl.gz.part0001",
+     "git_blob": "1d329b974b61410f736cbaf98de60a04001de389",
+     "bytes": 60200089
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-02.jsonl.gz.parts.json",
+     "git_blob": "86921aca34a768f1c961ecc28d8cfaa142abf1a0",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-03.jsonl.gz.part0000",
+     "git_blob": "dd1ef462ca6b8ada552d36dfb573e08e437661da",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-03.jsonl.gz.part0001",
+     "git_blob": "91ffa382056473afc47f2bdd5c3a7903516072fc",
+     "bytes": 52005060
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-03.jsonl.gz.parts.json",
+     "git_blob": "58c905b20d26645864e9aec41f9eb7fe8219bae9",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-04.jsonl.gz.part0000",
+     "git_blob": "7a98fe8097d136548f936dbce0238c3b7c680453",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-04.jsonl.gz.part0001",
+     "git_blob": "40d6c0affd72cbe0c8b4578c347eff41bc6a9817",
+     "bytes": 60999540
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-04.jsonl.gz.parts.json",
+     "git_blob": "272c98502fd0fcea138403c7a511304db4588640",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-05.jsonl.gz.part0000",
+     "git_blob": "dae2745dbcdba69ee629e60f8f2edb090b95e7da",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-05.jsonl.gz.part0001",
+     "git_blob": "6f965540581fe9bbea31dcd09d6375661fc39ef5",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-05.jsonl.gz.part0002",
+     "git_blob": "056aa4f4ea6622f8bb2defbd8be74edd45bad7aa",
+     "bytes": 1260278
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-05.jsonl.gz.parts.json",
+     "git_blob": "08d2ce856fd2349f05391c910a5773e28765040a",
+     "bytes": 436
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-06.jsonl.gz.part0000",
+     "git_blob": "3454d82e41a9a7fc9aa1420efb99deecea4eb9dd",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-06.jsonl.gz.part0001",
+     "git_blob": "fc6e9d9f2dcd67b8664ee885c30dc1746dde3895",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-06.jsonl.gz.part0002",
+     "git_blob": "a3c8604461163452e6da7118167bd7642d8e9724",
+     "bytes": 4133001
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-06.jsonl.gz.parts.json",
+     "git_blob": "6e6e9126278a6787fa1c27f1a56c8655081aec80",
+     "bytes": 436
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-07.jsonl.gz.part0000",
+     "git_blob": "808a381b90ccefd2f7661f4077491096dffdd1fa",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-07.jsonl.gz.part0001",
+     "git_blob": "94c9539b7d4a1b58202cca27298e901372c64214",
+     "bytes": 64018549
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-07.jsonl.gz.parts.json",
+     "git_blob": "fe1e6d9cd07705fd86aea7a5d7bd26516bb5526d",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-08.jsonl.gz.part0000",
+     "git_blob": "9e3f29ceaed164620fe71fc3c385c94298fd5720",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-08.jsonl.gz.part0001",
+     "git_blob": "67cd534fd26dbcb74271fbb557dc09d57bd89894",
+     "bytes": 61987151
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-08.jsonl.gz.parts.json",
+     "git_blob": "a2bc48f2a457d0ffb7d94a547f16b175c11502df",
+     "bytes": 343
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-09.jsonl.gz.part0000",
+     "git_blob": "b76ed82b38486e6b33144add9812b47ab407ebb3",
+     "bytes": 67108864
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-09.jsonl.gz.part0001",
+     "git_blob": "1c2b0d4dda133a63dba49fb905e13184d9205116",
+     "bytes": 60872330
+    },
+    {
+     "path": "kalshi_crypto/live_events_2026-12-09.jsonl.gz.parts.json",
+     "git_blob": "d1df04134ae4a7d85520451b778057c61dbf384f",
+     "bytes": 343
+    }
+   ]
+  },
+  "rec_nba_books": {
+   "repo": "akilatrades/polymarket-us-crypto-bot",
+   "commit": "02d25e1bb07e4c9218ac63bf8a31716149aac452",
+   "prefix": "nba/",
+   "files": [
+    {
+     "path": "nba/live_events_2026-11-27.jsonl.gz",
+     "git_blob": "48f2b03480a6b5bc800690f8890287f7f97037da",
+     "bytes": 17556301
+    },
+    {
+     "path": "nba/live_events_2026-11-28.jsonl.gz",
+     "git_blob": "59871e456bd182e06ff3253f4a2c82bf2c59f7b9",
+     "bytes": 18908117
+    },
+    {
+     "path": "nba/live_events_2026-11-29.jsonl.gz",
+     "git_blob": "d1cfe931800ddefa8311220eb1750e3a5c1141a8",
+     "bytes": 13172059
+    },
+    {
+     "path": "nba/live_events_2026-11-30.jsonl.gz",
+     "git_blob": "46d752310b318020d796d7181bbb2fab212e3de6",
+     "bytes": 12095049
+    },
+    {
+     "path": "nba/live_events_2026-12-01.jsonl.gz",
+     "git_blob": "0069cf5825db368f4cf0609b5148058ae10a7455",
+     "bytes": 13619926
+    },
+    {
+     "path": "nba/live_events_2026-12-02.jsonl.gz",
+     "git_blob": "e727812836c0b6fa67dd6c1010b7c53d8bf0be26",
+     "bytes": 14758785
+    },
+    {
+     "path": "nba/live_events_2026-12-03.jsonl.gz",
+     "git_blob": "eb3d10d45095098f9e76178cb55bc5641a6d68b5",
+     "bytes": 12107221
+    },
+    {
+     "path": "nba/live_events_2026-12-04.jsonl.gz",
+     "git_blob": "4fcd8ff34808f516398c40038685b975d9bcd266",
+     "bytes": 9189260
+    },
+    {
+     "path": "nba/live_events_2026-12-05.jsonl.gz",
+     "git_blob": "83083d0f64cb7278ed54e10b7ee487017f89e331",
+     "bytes": 8627076
+    },
+    {
+     "path": "nba/live_events_2026-12-06.jsonl.gz",
+     "git_blob": "e5b951d8f3d58c8f10217312a7da6ca04ab09cc5",
+     "bytes": 11497654
+    },
+    {
+     "path": "nba/live_events_2026-12-07.jsonl.gz",
+     "git_blob": "711fc8c5857e3d436932917779c70f29f205cadb",
+     "bytes": 8349786
+    },
+    {
+     "path": "nba/live_events_2026-12-08.jsonl.gz",
+     "git_blob": "078e5c247db2db8da41a019740d6a734400a0154",
+     "bytes": 8940950
+    },
+    {
+     "path": "nba/live_events_2026-12-09.jsonl.gz",
+     "git_blob": "897d636a2c5584aae7553cfec619d0771935f541",
+     "bytes": 5517545
+    }
+   ]
+  },
+  "rec_mentions_books": {
+   "repo": "akilatrades/polymarket-us-crypto-bot",
+   "commit": "02d25e1bb07e4c9218ac63bf8a31716149aac452",
+   "prefix": "mentions/",
+   "files": [
+    {
+     "path": "mentions/live_events_2026-11-28.jsonl.gz",
+     "git_blob": "64a7df83816562fd94bf0e2a0a01385aef40c3a8",
+     "bytes": 63865
+    },
+    {
+     "path": "mentions/live_events_2026-11-29.jsonl.gz",
+     "git_blob": "5b933d09432868ebbda87e72c13f6b996e8e45aa",
+     "bytes": 274491
+    },
+    {
+     "path": "mentions/live_events_2026-11-30.jsonl.gz",
+     "git_blob": "ab1a554fa251652ba04be53e6e47e1c37523147c",
+     "bytes": 327731
+    },
+    {
+     "path": "mentions/live_events_2026-12-01.jsonl.gz",
+     "git_blob": "6d7bcb1d31e98ce8db66a5e03ffaa91673ab387c",
+     "bytes": 752175
+    },
+    {
+     "path": "mentions/live_events_2026-12-02.jsonl.gz",
+     "git_blob": "594f5e06b9857bc070a53725f4a9b8c6575d9745",
+     "bytes": 1195344
+    },
+    {
+     "path": "mentions/live_events_2026-12-03.jsonl.gz",
+     "git_blob": "e0d006d5bb3e3ff73c38fac0cc098a21c8472ed0",
+     "bytes": 1811653
+    },
+    {
+     "path": "mentions/live_events_2026-12-04.jsonl.gz",
+     "git_blob": "bc6ff795937ce668f28fd2b51bc7f4350b8bdd41",
+     "bytes": 4491426
+    },
+    {
+     "path": "mentions/live_events_2026-12-05.jsonl.gz",
+     "git_blob": "13660b1fa3765d3c893e13c72e2a6a6603c511bc",
+     "bytes": 4395041
+    },
+    {
+     "path": "mentions/live_events_2026-12-06.jsonl.gz",
+     "git_blob": "68be9d818ab75822fa7b846aed79866128bd3636",
+     "bytes": 4402866
+    },
+    {
+     "path": "mentions/live_events_2026-12-07.jsonl.gz",
+     "git_blob": "990663877f0dcd19ec3a65249b237e79401b5361",
+     "bytes": 4384272
+    },
+    {
+     "path": "mentions/live_events_2026-12-08.jsonl.gz",
+     "git_blob": "a702b3c24604686909841286b04f6b8658216378",
+     "bytes": 4285099
+    },
+    {
+     "path": "mentions/live_events_2026-12-09.jsonl.gz",
+     "git_blob": "aac157b24fb1c4dac2f0458381c48f3541464ac0",
+     "bytes": 4389250
+    }
+   ]
+  },
+  "rec_pmus_snapshots_v2": {
+   "repo": "akilatrades/polymarket-us-crypto-bot",
+   "commit": "02d25e1bb07e4c9218ac63bf8a31716149aac452",
+   "prefix": "snapshots_v2/",
+   "files": [
+    {
+     "path": "snapshots_v2/2026-11-29.csv.gz",
+     "git_blob": "c42dce9e481e6603a7aa4a0978824dbfa6cbe44a",
+     "bytes": 826983
+    },
+    {
+     "path": "snapshots_v2/2026-11-30.csv.gz",
+     "git_blob": "099301bf60ef4c7dbead32fd985ae8a74fc00df2",
+     "bytes": 991111
+    },
+    {
+     "path": "snapshots_v2/2026-12-01.csv.gz",
+     "git_blob": "a6106343d7ecb3b72c416159f7f2213a9fe4c779",
+     "bytes": 1000963
+    },
+    {
+     "path": "snapshots_v2/2026-12-02.csv.gz",
+     "git_blob": "7796ede10591c1487a25187e995110f465bfbf72",
+     "bytes": 988227
+    },
+    {
+     "path": "snapshots_v2/2026-12-03.csv.gz",
+     "git_blob": "71e9f53ae6846fae544afc89f17ea211ba7f5d77",
+     "bytes": 987032
+    },
+    {
+     "path": "snapshots_v2/2026-12-04.csv.gz",
+     "git_blob": "d5946bdd232b6d340bef648aa7912f73ec95ca1f",
+     "bytes": 1004839
+    },
+    {
+     "path": "snapshots_v2/2026-12-05.csv.gz",
+     "git_blob": "062bd3f90e2f0756741d03c9e39489354f327c8a",
+     "bytes": 1019391
+    },
+    {
+     "path": "snapshots_v2/2026-12-06.csv.gz",
+     "git_blob": "d3aae2ec25a212d8f2b3a254c0bd20d3444d02c7",
+     "bytes": 931510
+    },
+    {
+     "path": "snapshots_v2/2026-12-07.csv.gz",
+     "git_blob": "63acb69e088cb7d96e138058c85952bbefb5b170",
+     "bytes": 985444
+    },
+    {
+     "path": "snapshots_v2/2026-12-08.csv.gz",
+     "git_blob": "d1597bf1e92373800d8a80c656e0c9df9e478ec1",
+     "bytes": 1017021
+    },
+    {
+     "path": "snapshots_v2/2026-12-09.csv.gz",
+     "git_blob": "8df7faa5554100dc433662f74b627ebaf1a52ac2",
+     "bytes": 1003088
+    }
+   ]
+  },
+  "rec_pmus_results_v2": {
+   "repo": "akilatrades/polymarket-us-crypto-bot",
+   "commit": "02d25e1bb07e4c9218ac63bf8a31716149aac452",
+   "prefix": "results_v2/",
+   "files": [
+    {
+     "path": "results_v2/2026-11-29.csv.gz",
+     "git_blob": "45e97c1e8d3cb65ba97d5affae21377ebfcaab3e",
+     "bytes": 6967
+    },
+    {
+     "path": "results_v2/2026-11-30.csv.gz",
+     "git_blob": "2f303ae046391331cf09ee0e94c657a367101629",
+     "bytes": 8495
+    },
+    {
+     "path": "results_v2/2026-12-01.csv.gz",
+     "git_blob": "eaf6bdfa8fd95d2ccf362eb026273e0c2cb04c07",
+     "bytes": 8482
+    },
+    {
+     "path": "results_v2/2026-12-02.csv.gz",
+     "git_blob": "8bb2596655e2d1ef207b33edd519e41398356035",
+     "bytes": 8370
+    },
+    {
+     "path": "results_v2/2026-12-03.csv.gz",
+     "git_blob": "b46a7e289d93a549755ad6d8f309a5e53a20acfb",
+     "bytes": 8604
+    },
+    {
+     "path": "results_v2/2026-12-04.csv.gz",
+     "git_blob": "e8d80367dfec0c1dc48e84400ed02a564cf5fbf4",
+     "bytes": 8668
+    },
+    {
+     "path": "results_v2/2026-12-05.csv.gz",
+     "git_blob": "a2108bc9f64db74c685c10cbbafbd28f202b861c",
+     "bytes": 8658
+    },
+    {
+     "path": "results_v2/2026-12-06.csv.gz",
+     "git_blob": "923dfa77f155b9c9b30af978fa80bd964bd7de0d",
+     "bytes": 8365
+    },
+    {
+     "path": "results_v2/2026-12-07.csv.gz",
+     "git_blob": "7b702413496087512c9d662d70011bf44a6e58f1",
+     "bytes": 8119
+    },
+    {
+     "path": "results_v2/2026-12-08.csv.gz",
+     "git_blob": "c785b1805814bc9fcdf21ab230d05d6f1b6ca863",
+     "bytes": 8455
+    },
+    {
+     "path": "results_v2/2026-12-09.csv.gz",
+     "git_blob": "7e2103e046067a98eef000c9ae7588a2e61007f0",
+     "bytes": 8488
+    }
+   ]
+  }
+ }
+}
