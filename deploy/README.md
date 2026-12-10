@@ -19,3 +19,13 @@ and cannot reach account endpoints (`lab/kalshi_public.py` refuses them).
 Capacity: at `KALSHI_RATE=3` the recorder keeps 142 markets' books at a 60 s
 cadence. If more markets qualify, it records a fixed subset chosen by a hash
 of the ticker, and the heartbeat shows the share recorded.
+
+## Option B: GitHub Actions instead of a server
+
+`.github/workflows/h4b-recorder.yml` runs the recorder in shifts of 340
+minutes every 6 hours and appends each shift's files to the `recordings`
+branch. No secrets are needed. Expect a gap of about 15–20 minutes between
+shifts; it shows in the heartbeat and is reported. Running 24/7 uses about
+43,000 runner minutes a month, which is free on a public repository but
+far beyond a private plan's included minutes. Start it once with **Actions →
+h4b-recorder → Run workflow**; after that the schedule takes over.

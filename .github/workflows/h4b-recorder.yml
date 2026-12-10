@@ -1,0 +1,49 @@
+# H4-03 forward recorder on GitHub Actions: one ~5h45m shift every 6 hours.
+# Public Kalshi data only; no secrets. Recordings go to the `recordings`
+# branch. Gaps between shifts (a few minutes) show in the heartbeat and are
+# reported, never filled. 24/7 shifts use about 43,000 runner minutes a
+# month: free on a public repository, not within a private plan's quota.
+name: h4b-recorder
+on:
+  schedule:
+    - cron: "7 */6 * * *"
+  workflow_dispatch:
+concurrency:
+  group: h4b-recorder
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas pyarrow numpy scipy
+      - name: Check out the recordings branch (or start it)
+        run: |
+          url="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" recordings >/dev/null; then
+            git clone -q --depth 1 --branch recordings "$url" recordings/h4b
+          else
+            mkdir -p recordings/h4b && cd recordings/h4b && git init -q -b recordings && git remote add origin "$url"
+          fi
+      - name: Record for 340 minutes
+        env:
+          H4B_DIR: recordings/h4b
+          KALSHI_RATE: "3"
+        run: python -m research.h4b_recorder record --minutes 340
+      - name: Settled results
+        env:
+          H4B_DIR: recordings/h4b
+        run: python -m research.h4b_recorder results || true
+      - name: Publish to the recordings branch (append, never overwrite)
+        if: always()
+        run: |
+          cd recordings/h4b
+          git config user.name "h4b-recorder" && git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "recordings $(date -u +%FT%TZ)" || exit 0
+          git push -q origin HEAD:recordings

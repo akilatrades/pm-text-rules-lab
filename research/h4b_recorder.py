@@ -229,11 +229,12 @@ def cmd_qualify(client, store):
         print(f"{s:20s} prior events {q.prior_events:4d}  median {q.median_contracts}  qualifies {q.qualifies}")
 
 
-def cmd_record(client, store):
+def cmd_record(client, store, minutes: float | None = None):
+    stop_at = time.time() + 60 * minutes if minutes else float("inf")
     vol = refresh_volumes(client, store, time.time())
     rec = Recorder(client, store, vol, rate=client.rate)
     last_volume_refresh = time.time()
-    while True:
+    while time.time() < stop_at:
         now = time.time()
         if now - last_volume_refresh > 86400:
             rec.volumes = refresh_volumes(client, store, now)
@@ -282,12 +283,15 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("command", choices=["qualify", "record", "results", "status"])
     ap.add_argument("--rate", type=float, default=float(os.environ.get("KALSHI_RATE", "3")))
+    ap.add_argument("--minutes", type=float, help="record: stop after this many minutes")
     a = ap.parse_args(argv)
     store = Store()
     if a.command == "status":
         return cmd_status(store)
     client = Client(rate=a.rate)
-    {"qualify": cmd_qualify, "record": cmd_record, "results": cmd_results}[a.command](client, store)
+    if a.command == "record":
+        return cmd_record(client, store, a.minutes)
+    {"qualify": cmd_qualify, "results": cmd_results}[a.command](client, store)
 
 
 if __name__ == "__main__":
