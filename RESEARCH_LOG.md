@@ -257,3 +257,12 @@ reported.
 **Kill rule.** Mean markout ≤ 0 or settlement net < 0: H4 stops. Passing
 earns a small live check with a budget the owner sets, scored on the same
 measures against these paper results.
+
+## 2026-12-10: H4-03 recording detail (before any data exists)
+
+Books are recorded until 2 hours before the anchor, not 3, so that fills in
+the last order hour have a 60-minute markout. Orders, fills and every other
+part of H4-03 are unchanged: orders are still placed and cancelled within
+14 to 3 hours before the anchor. A fill whose 60-minute mark has no book
+received within the 120 s before it has a missing markout, counted and
+reported.
