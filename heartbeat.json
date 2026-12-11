@@ -1,14 +1,11 @@
 {
- "time": "2026-12-11T13:05:24.412109Z",
- "markets": 83,
- "eligible_markets": 83,
+ "time": "2026-12-11T18:46:07.891600Z",
+ "markets": 138,
+ "eligible_markets": 138,
  "capacity": 142,
- "series_waiting_for_volumes": [
-  "KXNHLGOAL",
-  "KXNHLPTS"
- ],
- "requests": 33736,
- "errors": 1188,
- "trade_feed_gaps": 27,
- "median_cycle_s": 6.765839099884033
+ "series_waiting_for_volumes": [],
+ "requests": 55542,
+ "errors": 0,
+ "trade_feed_gaps": 0,
+ "median_cycle_s": 59.74732160568237
 }
