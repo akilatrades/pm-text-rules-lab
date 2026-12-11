@@ -1,0 +1,14 @@
+{
+ "time": "2026-12-11T13:05:24.412109Z",
+ "markets": 83,
+ "eligible_markets": 83,
+ "capacity": 142,
+ "series_waiting_for_volumes": [
+  "KXNHLGOAL",
+  "KXNHLPTS"
+ ],
+ "requests": 33736,
+ "errors": 1188,
+ "trade_feed_gaps": 27,
+ "median_cycle_s": 6.765839099884033
+}
