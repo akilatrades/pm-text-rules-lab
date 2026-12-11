@@ -576,3 +576,11 @@ every archived event were fetched (two requests per market at 3 a second).
 
 Rule H4-B, the orders, the measures and the pass bar are unchanged. No
 outcomes were read. m = 5.
+
+Later the same day, also engineering only: a volume fetch that still fails
+after its retries (for example repeated 429s) leaves that series waiting
+instead of ending the shift. Because the 00:07 UTC scheduled shift never
+started, each shift that recorded for at least an hour now starts the next
+one. The 6-hourly schedule stays as a backup. The first fixed shift started
+by hand at 01:02 UTC was stopped about 20 minutes in so the next one runs
+this code; its volume progress was published, and recording had not begun.

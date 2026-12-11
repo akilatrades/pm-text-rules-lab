@@ -5,6 +5,7 @@ endpoints: any path outside the allowlist raises before a request is made.
 from __future__ import annotations
 
 import json
+import math
 import os
 import threading
 import time
@@ -120,7 +121,7 @@ class Client:
             if path == "/historical/markets" and (lo is not None or hi is not None) and got:
                 close = to_seconds([m.get("close_time") for m in got])
                 got = [m for m, c in zip(got, close, strict=True)
-                       if c == c and (lo is None or c >= lo) and (hi is None or c <= hi)]
+                       if not math.isnan(c) and (lo is None or c >= lo) and (hi is None or c <= hi)]
             for m in got:
                 rows[m["ticker"]] = m
         return list(rows.values())

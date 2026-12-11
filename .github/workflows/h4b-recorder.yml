@@ -1,4 +1,6 @@
-# H4-03 forward recorder on GitHub Actions: one ~5h45m shift every 6 hours.
+# H4-03 forward recorder on GitHub Actions: back-to-back ~5h45m shifts. Each
+# shift that ran at least an hour starts the next; the 6-hourly schedule is a
+# backup, since GitHub can delay or drop scheduled runs.
 # Public Kalshi data only; no secrets. Recordings go to the `recordings`
 # branch. Gaps between shifts (a few minutes) show in the heartbeat and are
 # reported, never filled. 24/7 shifts use about 43,000 runner minutes a
@@ -13,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   record:
     runs-on: ubuntu-latest
@@ -32,10 +35,13 @@ jobs:
             mkdir -p recordings/h4b && cd recordings/h4b && git init -q -b recordings && git remote add origin "$url"
           fi
       - name: Record for 340 minutes
+        id: record
         env:
           H4B_DIR: recordings/h4b
           KALSHI_RATE: "3"
-        run: python -m research.h4b_recorder record --minutes 340
+        run: |
+          echo "REC_START=$(date +%s)" >> "$GITHUB_ENV"
+          python -m research.h4b_recorder record --minutes 340
       - name: Settled results
         env:
           H4B_DIR: recordings/h4b
@@ -47,3 +53,14 @@ jobs:
           git config user.name "h4b-recorder" && git config user.email "actions@users.noreply.github.com"
           git add -A && git commit -qm "recordings $(date -u +%FT%TZ)" || exit 0
           git push -q origin HEAD:recordings
+      - name: Start the next shift (only after a shift of an hour or more)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ran=$(( $(date +%s) - ${REC_START:-$(date +%s)} ))
+          if [ "$ran" -ge 3600 ]; then
+            gh workflow run h4b-recorder.yml -R "${{ github.repository }}" --ref main
+          else
+            echo "shift ran ${ran}s: not chaining; the schedule starts the next one"
+          fi

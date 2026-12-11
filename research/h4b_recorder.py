@@ -22,6 +22,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -92,6 +93,9 @@ def window_volume(client: Client, m: dict) -> float:
     return total
 
 
+FETCH_ERRORS = (RuntimeError, urllib.error.URLError, TimeoutError)  # HTTPError is a URLError
+
+
 def volume_status(store: Store) -> dict[str, float]:
     """Series whose volume refresh last finished, and when (Unix seconds)."""
     p = store.root / "volumes_status.json"
@@ -123,8 +127,8 @@ def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES,
         try:
             markets = [m for m in client.markets(s, status="settled", min_close_ts=lo, max_close_ts=int(now))
                        if h4b.is_ladder_market(m) and m.get("result") in ("yes", "no")]
-        except RuntimeError as e:  # too many pages: leave the series waiting, keep going
-            print(f"{s}: market list failed ({e}); series stays waiting", flush=True)
+        except FETCH_ERRORS as e:  # too many pages or the API kept failing: the series stays waiting
+            print(f"{s}: market list failed ({type(e).__name__}: {e}); series stays waiting", flush=True)
             continue
         by_event: dict[str, list] = {}
         for m in markets:
@@ -136,7 +140,12 @@ def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES,
             if time.time() > deadline:
                 finished = False
                 break
-            vol = sum(window_volume(client, m) for m in ms)
+            try:
+                vol = sum(window_volume(client, m) for m in ms)
+            except FETCH_ERRORS as e:
+                print(f"{s}: trades failed for {ev} ({type(e).__name__}: {e}); series stays waiting", flush=True)
+                finished = False
+                break
             close = max(float(to_seconds([m["close_time"]])[0]) for m in ms)
             rows.append({"series": s, "event_ticker": ev, "close_ts": close, "contracts": vol, "markets": len(ms)})
             known.add(ev)

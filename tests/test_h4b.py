@@ -168,6 +168,14 @@ def test_volume_refresh_marks_series_complete_and_recorder_waits_for_the_rest(tm
     store2 = rec.Store(tmp_path / "b")
     rec.refresh_volumes(VolumeClient(A), store2, A, series=("KXNHLPTS",), deadline=0)
     assert rec.volume_status(store2) == {}
+    # the API failing after its retries leaves the series waiting instead of ending the shift
+    class Failing(VolumeClient):
+        def trades(self, ticker, lo, hi):
+            raise urllib.error.HTTPError("u", 429, "slow", {}, None)
+
+    store3 = rec.Store(tmp_path / "c")
+    rec.refresh_volumes(Failing(A), store3, A, series=("KXNHLPTS", "KXNHLGOAL"))
+    assert set(rec.volume_status(store3)) == {"KXNHLGOAL"}
     r = rec.Recorder(FakeClient(A), store2, vol, ready=set())
     r.refresh_markets(A)
     assert r.markets == {} and r.waiting == {"KXNHLPTS"} and not (store2.root / "qualification.jsonl").exists()
