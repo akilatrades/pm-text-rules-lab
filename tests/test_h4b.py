@@ -270,7 +270,7 @@ class BrokenFeedClient(FakeClient):
         raise RuntimeError("/markets/trades: more than 100 pages")
 
 
-def test_trade_feed_failure_is_a_recorded_gap_and_books_still_poll(tmp_path):
+def test_trade_feed_failure_keeps_its_window_and_books_still_poll(tmp_path):
     now = A
     vol = pd.DataFrame({"series": ["KXNHLPTS"] * 5, "event_ticker": list("abcde"),
                         "close_ts": [now - 86400 * d for d in range(1, 6)], "contracts": [10] * 5})
@@ -278,14 +278,37 @@ def test_trade_feed_failure_is_a_recorded_gap_and_books_still_poll(tmp_path):
     r.cycle(now)  # the cycle polls at wall-clock time; books still come in
     lines = [json.loads(x) for p in (tmp_path / "events").glob("*.jsonl") for x in p.read_text().splitlines()]
     kinds = [x["event_type"] for x in lines]
-    assert kinds.count("book_snapshot") == 1 and kinds.count("trade_feed_gap") == 1
-    assert json.loads((tmp_path / "heartbeat.json").read_text())["trade_feed_gaps"] == 1
+    assert kinds.count("book_snapshot") == 1 and kinds.count("trade_feed_gap") == 0
+    # brief failures keep the window: nothing is lost, nothing recorded as a gap
     r2 = rec.Recorder(BrokenFeedClient(now), rec.Store(tmp_path / "b"), vol)
     r2.poll_trades(now)
     r2.poll_trades(now + 60)
+    assert r2.trades_since == now - rec.FIRST_TRADE_WINDOW_S and r2.trade_gaps == 0
+    # an outage longer than the catch-up limit drops only the part beyond it, as a gap
+    r2.poll_trades(now + 900)
     gaps = [json.loads(x) for p in (tmp_path / "b" / "events").glob("*.jsonl") for x in p.read_text().splitlines()]
-    assert gaps[0]["from"] == rec.iso(now - rec.FIRST_TRADE_WINDOW_S)  # the first window is short
-    assert gaps[1]["from"] == rec.iso(now - rec.TRADE_OVERLAP_S)  # and the feed moved on
+    assert len(gaps) == 1 and gaps[0]["reason"] == "outage"
+    assert gaps[0]["from"] == rec.iso(now - rec.FIRST_TRADE_WINDOW_S) and gaps[0]["to"] == rec.iso(now + 900 - rec.MAX_TRADE_WINDOW_S)
+    # once the feed works again it reads from the catch-up limit, not from before the outage
+    r2.client = FakeClient(now)
+    r2.poll_trades(now + 900)
+    assert r2.client.windows[0][0] == int(now + 900 - rec.MAX_TRADE_WINDOW_S) - 1 and r2.trade_gaps == 1
+
+
+def test_client_backs_off_on_429_and_honours_retry_after(monkeypatch):
+    slept = []
+    monkeypatch.setattr(kalshi_public.time, "sleep", lambda s: slept.append(s))
+    n = {"calls": 0}
+
+    def body(q):
+        n["calls"] += 1
+        if n["calls"] == 1:
+            raise urllib.error.HTTPError("u", 429, "slow", {"Retry-After": "7"}, None)
+        return {"ok": 1}
+
+    opener, _ = fake_api({"/markets": body})
+    c = kalshi_public.Client(rate=10, opener=opener)
+    assert c.get("/markets") == {"ok": 1} and c.throttled == 1 and 7.0 in slept
 
 
 def test_trades_all_returns_what_it_read_when_the_window_overflows():

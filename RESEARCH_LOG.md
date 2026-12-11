@@ -618,3 +618,40 @@ restarted on the fix. Its volume progress was published first.
 
 Rule H4-B, the orders, the measures and the pass bar are unchanged. No
 outcomes were read. m = 5.
+
+## 2026-12-11 (13:40 UTC): H4-03 operations: shift 4 recorded; rate limits handled more gently (engineering only)
+
+**Shift 4 recorded** (07:24 to 13:05 UTC, commit 47a4f65).
+- The volume refresh covered 40 of 42 series. NHL points and NHL goals still
+  wait after repeated 429s ("too many requests").
+- Recording began about 09:15 UTC.
+- Order books: 830 snapshots across 83 markets in 3 events, all after 12:53
+  UTC. That is when the first qualifying events' windows opened, about 14
+  hours before their anchors.
+- Trades: 2 prints, which fits thin markets.
+- 27 `trade_feed_gap` records, all caused by 429s, each 129 to 237 seconds
+  long. Neighbouring polls overlap by 120 seconds, so the polls before and
+  after each gap covered all of it.
+- **Scoring rule for gaps recorded before this fix:** a gap's uncovered span
+  is from its start plus 120 s to its end minus 120 s, and is empty when the
+  gap is under 240 s. On that rule, shift 4 lost no trade time.
+- Heartbeat: 33,736 requests, 1,188 errors (3.5%), median cycle 6.8 s.
+- The chain started shift 5 at 13:05 UTC.
+
+**Fix (engineering only; shift 5 keeps the old code, and the next shift
+starts from `main`).**
+- On a 429, every request of the client pauses, for Kalshi's `Retry-After`
+  when it is given, else 1, 2, 4 ... 30 s, with up to 6 retries.
+- A failed trade poll keeps its window, and the next cycle (about 7 s later)
+  reads it again.
+- Only time that is really dropped becomes a `trade_feed_gap`, now with a
+  `reason`:
+  - an outage's part older than 10 minutes (the catch-up limit, about 60
+    pages);
+  - the oldest part of a window that overflowed the page cap.
+- Gaps recorded from this fix on are exact, so no 120 s adjustment applies to
+  them.
+- The heartbeat adds `throttled` (429 count).
+
+Rule H4-B, the orders, the measures and the pass bar are unchanged. No
+outcomes were read. m = 5.

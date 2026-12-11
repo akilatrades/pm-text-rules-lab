@@ -41,6 +41,7 @@ CAPACITY_SHARE = 0.8  # share of the request budget spent on books
 VOLUME_BUDGET_S = 150 * 60  # longest a shift spends on the volume refresh before recording
 FIRST_TRADE_WINDOW_S = 120  # first trade poll of a shift looks back this far (the feed is ~100 trades a second)
 TRADE_OVERLAP_S = 120  # each poll re-reads this much of the last one; duplicates are dropped
+MAX_TRADE_WINDOW_S = 600  # after an outage the feed catches up at most this far back (~60 pages)
 
 
 def capacity(rate: float) -> int:
@@ -244,21 +245,25 @@ class Recorder:
             self.last_book[t] = received
 
     def poll_trades(self, now: float) -> None:
-        """One exchange-wide trade feed per cycle, kept for tracked markets. A window that could not
-        be read whole is written as a trade_feed_gap record (from, to) and the feed moves on, so one
-        failure never repeats and never stops the book polling."""
+        """One exchange-wide trade feed per cycle, kept for tracked markets. A failed poll keeps its
+        window and the next cycle reads it again, so a brief failure loses nothing. Only time that is
+        really dropped becomes a trade_feed_gap record (from, to): the part of an outage older than
+        MAX_TRADE_WINDOW_S, or the oldest part of a window that overflowed the page cap. A failure
+        never stops the book polling."""
         lo = self.trades_since if self.trades_since is not None else now - FIRST_TRADE_WINDOW_S
+        if lo < now - MAX_TRADE_WINDOW_S:
+            self._gap(lo, now - MAX_TRADE_WINDOW_S, 0, "outage", now)
+            lo = now - MAX_TRADE_WINDOW_S
+            self.trades_since = lo
         try:
             got, complete = self.client.trades_all(int(lo) - 1, int(now) + 1)
         except FETCH_ERRORS as e:
-            got, complete = [], False
-            print(f"[warn] trade feed failed: {type(e).__name__}: {e}", flush=True)
+            print(f"[warn] trade feed failed (window kept for the next cycle): {type(e).__name__}: {e}", flush=True)
+            self.trades_since = lo
+            return
         if not complete:
             ts = to_seconds([x.get("created_time") for x in got]) if got else []
-            oldest = float(min(ts)) if len(ts) else now
-            self.trade_gaps += 1
-            self.store.write({"event_type": "trade_feed_gap", "from": iso(lo), "to": iso(oldest), "trades_read": len(got),
-                              "received_at": iso(time.time())}, now)
+            self._gap(lo, float(min(ts)) if len(ts) else now, len(got), "page cap", now)
         for raw in got:
             t = raw.get("ticker")
             m = self.markets.get(t)
@@ -274,6 +279,11 @@ class Recorder:
                               **f, "received_at": iso(time.time())}, now)
         self.trades_since = now - TRADE_OVERLAP_S
 
+    def _gap(self, lo: float, hi: float, read: int, reason: str, now: float) -> None:
+        self.trade_gaps += 1
+        self.store.write({"event_type": "trade_feed_gap", "from": iso(lo), "to": iso(hi), "trades_read": read,
+                          "reason": reason, "received_at": iso(time.time())}, now)
+
     def cycle(self, now: float) -> None:
         if now - self.last_refresh >= MARKET_REFRESH_S:
             self.refresh_markets(now)
@@ -288,7 +298,7 @@ class Recorder:
                               "eligible_markets": self.eligible, "capacity": self.cap,
                               "series_waiting_for_volumes": sorted(self.waiting),
                               "requests": self.client.requests, "errors": self.client.errors,
-                              "trade_feed_gaps": self.trade_gaps,
+                              "trade_feed_gaps": self.trade_gaps, "throttled": getattr(self.client, "throttled", 0),
                               "median_cycle_s": sorted(self.cycle_seconds)[len(self.cycle_seconds) // 2]})
 
 

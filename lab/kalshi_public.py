@@ -46,6 +46,7 @@ class Client:
         self._lock = threading.Lock()
         self.requests = 0
         self.errors = 0
+        self.throttled = 0
         self._cutoffs: dict[str, float] = {}
         self._cutoffs_at = -1e18
 
@@ -57,13 +58,16 @@ class Client:
         if slot > now:
             time.sleep(slot - now)
 
-    def get(self, path: str, params: dict | None = None, retries: int = 4):
+    def get(self, path: str, params: dict | None = None, retries: int = 6):
+        """GET with retries. On 429 (too many requests) every request of this client pauses, for
+        Kalshi's Retry-After when given, else 1, 2, 4 ... 30 s."""
         check_path(path)
         q = urllib.parse.urlencode({k: v for k, v in (params or {}).items() if v is not None})
         url = f"{BASE}{path}" + (f"?{q}" if q else "")
         for attempt in range(retries + 1):
             self._wait()
             self.requests += 1
+            wait = min(30, 2**attempt)
             try:
                 req = urllib.request.Request(url, headers={"Accept": "application/json"})
                 with self.opener(req, timeout=self.timeout) as r:
@@ -74,11 +78,19 @@ class Client:
                     return None
                 if e.code not in (429, 500, 502, 503, 504) or attempt == retries:
                     raise
+                if e.code == 429:
+                    self.throttled += 1
+                    try:
+                        wait = max(wait, min(60.0, float((e.headers or {}).get("Retry-After"))))
+                    except (TypeError, ValueError):
+                        pass
+                    with self._lock:  # the whole client backs off, not just this request
+                        self._next = max(self._next, time.monotonic() + wait)
             except (urllib.error.URLError, TimeoutError):
                 self.errors += 1
                 if attempt == retries:
                     raise
-            time.sleep(min(30, 2**attempt))
+            time.sleep(wait)
         return None
 
     def paged(self, path: str, params: dict, key: str, max_pages: int = 200) -> list:
