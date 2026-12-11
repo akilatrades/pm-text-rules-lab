@@ -28,6 +28,12 @@ def check_path(path: str) -> None:
             raise PermissionError(f"path not allowed: {path}")
 
 
+class PageCapError(RuntimeError):
+    def __init__(self, msg: str, partial: list):
+        super().__init__(msg)
+        self.partial = partial
+
+
 class Client:
     def __init__(self, rate: float = 3.0, timeout: float = 20.0, opener=None):
         if not 0.2 <= rate <= 10:
@@ -76,6 +82,7 @@ class Client:
         return None
 
     def paged(self, path: str, params: dict, key: str, max_pages: int = 200) -> list:
+        """All pages; PageCapError (a RuntimeError carrying what was read) past max_pages."""
         out, cursor = [], ""
         for _ in range(max_pages):
             p = dict(params, limit=params.get("limit", 1000))
@@ -86,7 +93,7 @@ class Client:
             cursor = page.get("cursor") or ""
             if not cursor or not page.get(key):
                 return out
-        raise RuntimeError(f"{path}: more than {max_pages} pages")
+        raise PageCapError(f"{path}: more than {max_pages} pages", out)
 
     def cutoffs(self) -> dict[str, float]:
         """Unix seconds before which markets (settled) and trades (created)
@@ -138,9 +145,14 @@ class Client:
                 break
         return list(rows.values())
 
-    def trades_all(self, min_ts: int, max_ts: int, max_pages: int = 200) -> list:
-        """Every public trade on the exchange between two Unix times."""
-        return self.paged("/markets/trades", {"min_ts": int(min_ts), "max_ts": int(max_ts)}, "trades", max_pages)
+    def trades_all(self, min_ts: int, max_ts: int, max_pages: int = 100) -> tuple[list, bool]:
+        """Every public trade on the exchange between two Unix times (newest first), and whether the
+        whole window was read. The exchange prints about 100 trades a second, so a window longer
+        than about 15 minutes overflows the page cap: then the oldest trades are missing (False)."""
+        try:
+            return self.paged("/markets/trades", {"min_ts": int(min_ts), "max_ts": int(max_ts)}, "trades", max_pages), True
+        except PageCapError as e:
+            return e.partial, False
 
     def orderbook(self, ticker: str, depth: int = 10) -> dict | None:
         payload = self.get(f"/markets/{urllib.parse.quote(ticker, safe='')}/orderbook", {"depth": depth})

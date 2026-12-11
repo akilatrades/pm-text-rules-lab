@@ -584,3 +584,37 @@ started, each shift that recorded for at least an hour now starts the next
 one. The 6-hourly schedule stays as a backup. The first fixed shift started
 by hand at 01:02 UTC was stopped about 20 minutes in so the next one runs
 this code; its volume progress was published, and recording had not begun.
+
+## 2026-12-11 (07:30 UTC): H4-03 operations: the second shift recorded no books or trades (engineering fix, no rule change)
+
+**What happened.** Shift 2 (01:15 to 06:57 UTC, 11 Dec, commit d2372e2)
+refreshed volumes for 21 of 42 series in its 150 minutes, as designed. It then
+wrote 44 market snapshots and 8 qualification decisions, but all 156 of its
+recording cycles failed before polling a single order book. It wrote no
+books, no trades and no heartbeat. Coverage gap: the whole shift, so the 8
+events decided in it have no recording.
+
+**Cause.**
+- The first exchange-wide trade poll of a shift looked back one hour. The
+  exchange prints about 100 trades a second (measured 11 Dec 07:25 UTC: 1,000
+  trades in 10 seconds), so that window needed about 360 pages against a cap
+  of 200.
+- The error was raised before the feed advanced, so every cycle repeated it.
+- The trade poll ran before the book polls, so the books were skipped too.
+
+**Fix (engineering only).**
+- The first trade window is 2 minutes.
+- A window that cannot be read whole (page cap now 100 per poll, about 16
+  minutes of trades) is written as a `trade_feed_gap` record (from, to,
+  trades read), and the feed moves on.
+- A failed trade feed no longer stops the book polling.
+- The heartbeat counts `trade_feed_gaps`.
+- **Scoring requirement, added before any scoring:** an order whose resting
+  time overlaps a `trade_feed_gap` is unscorable and reported as a coverage
+  gap. It is never counted as unfilled.
+
+Shift 3 (started 06:57 UTC by the chain, on the same code) was stopped and
+restarted on the fix. Its volume progress was published first.
+
+Rule H4-B, the orders, the measures and the pass bar are unchanged. No
+outcomes were read. m = 5.

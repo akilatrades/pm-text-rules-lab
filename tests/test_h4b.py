@@ -261,7 +261,42 @@ class FakeClient:
         one = {"trade_id": "a", "ticker": "KXNHLPTS-E1-P-1", "created_time": "2027-01-15T00:00:00Z",
                "yes_price_dollars": "0.40", "count_fp": "1", "taker_outcome_side": "no"}
         other = dict(one, trade_id="b", ticker="KXNBAPTS-X-Y-1")
-        return [one, one, other]
+        self.windows = getattr(self, "windows", []) + [(lo, hi)]
+        return [one, one, other], True
+
+
+class BrokenFeedClient(FakeClient):
+    def trades_all(self, lo, hi):
+        raise RuntimeError("/markets/trades: more than 100 pages")
+
+
+def test_trade_feed_failure_is_a_recorded_gap_and_books_still_poll(tmp_path):
+    now = A
+    vol = pd.DataFrame({"series": ["KXNHLPTS"] * 5, "event_ticker": list("abcde"),
+                        "close_ts": [now - 86400 * d for d in range(1, 6)], "contracts": [10] * 5})
+    r = rec.Recorder(BrokenFeedClient(now), rec.Store(tmp_path), vol)
+    r.cycle(now)  # the cycle polls at wall-clock time; books still come in
+    lines = [json.loads(x) for p in (tmp_path / "events").glob("*.jsonl") for x in p.read_text().splitlines()]
+    kinds = [x["event_type"] for x in lines]
+    assert kinds.count("book_snapshot") == 1 and kinds.count("trade_feed_gap") == 1
+    assert json.loads((tmp_path / "heartbeat.json").read_text())["trade_feed_gaps"] == 1
+    r2 = rec.Recorder(BrokenFeedClient(now), rec.Store(tmp_path / "b"), vol)
+    r2.poll_trades(now)
+    r2.poll_trades(now + 60)
+    gaps = [json.loads(x) for p in (tmp_path / "b" / "events").glob("*.jsonl") for x in p.read_text().splitlines()]
+    assert gaps[0]["from"] == rec.iso(now - rec.FIRST_TRADE_WINDOW_S)  # the first window is short
+    assert gaps[1]["from"] == rec.iso(now - rec.TRADE_OVERLAP_S)  # and the feed moved on
+
+
+def test_trades_all_returns_what_it_read_when_the_window_overflows():
+    page = {"trades": [{"trade_id": "x", "created_time": "2027-01-15T00:00:00Z"}], "cursor": "more"}
+    opener, calls = fake_api({"/markets/trades": page})
+    c = kalshi_public.Client(rate=10, opener=opener)
+    got, complete = c.trades_all(0, 10, max_pages=3)
+    assert len(got) == 3 and complete is False and len(calls) == 3
+    opener, _ = fake_api({"/markets/trades": dict(page, cursor="")})
+    got, complete = kalshi_public.Client(rate=10, opener=opener).trades_all(0, 10)
+    assert len(got) == 1 and complete is True
 
 
 def test_recorder_records_only_qualifying_events_and_dedupes(tmp_path):
@@ -275,6 +310,7 @@ def test_recorder_records_only_qualifying_events_and_dedupes(tmp_path):
     r.poll_market("KXNHLPTS-E1-P-1", r.markets["KXNHLPTS-E1-P-1"], now)
     r.poll_trades(now)
     r.poll_trades(now)
+    assert r.client.windows[0][0] == now - rec.FIRST_TRADE_WINDOW_S - 1
     lines = [json.loads(x) for p in (tmp_path / "events").glob("*.jsonl") for x in open(p)]
     kinds = [x["event_type"] for x in lines]
     assert kinds.count("market_snapshot") == 1 and kinds.count("book_snapshot") == 1
