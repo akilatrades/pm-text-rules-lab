@@ -1,5 +1,6 @@
 import json
 import urllib.error
+import urllib.parse
 
 import pandas as pd
 import pytest
@@ -85,6 +86,91 @@ def test_client_backs_off_on_429_then_reads():
     finally:
         kalshi_public.time.sleep = c_sleep
     assert len(calls) == 2 and c.errors == 1
+
+
+def fake_api(routes):
+    """opener answering by URL path; routes: path -> body or callable(query) -> body."""
+    calls = []
+
+    class Resp:
+        def __init__(self, body):
+            self.body = body
+
+        def read(self):
+            return json.dumps(self.body).encode()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def opener(req, timeout):
+        u = urllib.parse.urlparse(req.full_url)
+        path = u.path.split("/trade-api/v2", 1)[1]
+        calls.append(path)
+        body = routes.get(path)
+        if body is None:
+            raise urllib.error.HTTPError(req.full_url, 404, "nf", {}, None)
+        return Resp(body(urllib.parse.parse_qs(u.query)) if callable(body) else body)
+
+    return opener, calls
+
+
+def iso_s(ts):
+    return pd.Timestamp(ts, unit="s", tz="UTC").isoformat().replace("+00:00", "Z")
+
+
+def test_historical_markets_skipped_after_cutoff_else_filtered_by_close_time():
+    now = A
+    old = {"ticker": "S-OLD-1", "close_time": iso_s(now - 400 * 86400)}
+    recent = {"ticker": "S-NEW-1", "close_time": iso_s(now - 40 * 86400)}
+    live = {"ticker": "S-LIVE-1", "close_time": iso_s(now - 2 * 86400)}
+    hist = {"markets": [old, recent], "cursor": ""}
+    opener, calls = fake_api({"/historical/cutoff": {"market_settled_ts": iso_s(now - 60 * 86400), "trades_created_ts": iso_s(now - 60 * 86400)},
+                              "/historical/markets": hist, "/markets": {"markets": [live], "cursor": ""}})
+    c = kalshi_public.Client(rate=10, opener=opener)
+    got = c.markets("S", status="settled", min_close_ts=int(now - 29 * 86400), max_close_ts=int(now))
+    assert [m["ticker"] for m in got] == ["S-LIVE-1"] and "/historical/markets" not in calls
+    got = c.markets("S", status="settled", min_close_ts=int(now - 90 * 86400), max_close_ts=int(now))
+    assert sorted(m["ticker"] for m in got) == ["S-LIVE-1", "S-NEW-1"]  # the 400-day-old market is dropped
+    # no cutoff available: the archive is read and still filtered by close time
+    opener, calls = fake_api({"/historical/markets": hist, "/markets": {"markets": [live], "cursor": ""}})
+    c = kalshi_public.Client(rate=10, opener=opener)
+    got = c.markets("S", status="settled", min_close_ts=int(now - 29 * 86400), max_close_ts=int(now))
+    assert [m["ticker"] for m in got] == ["S-LIVE-1"] and "/historical/markets" in calls
+
+
+class VolumeClient:
+    requests = errors = 0
+    rate = 3.0
+
+    def __init__(self, now):
+        self.now = now
+
+    def markets(self, series, status=None, **ts):
+        if series != "KXNHLPTS":
+            return []
+        c = iso_s(self.now - 86400)
+        return [{"ticker": f"KXNHLPTS-E{i}-P-1", "event_ticker": f"KXNHLPTS-E{i}", "occurrence_datetime": c,
+                 "close_time": c, "volume_fp": "3", "result": "yes"} for i in range(3)]
+
+    def trades(self, ticker, lo, hi):
+        return [{"trade_id": "t", "created_time": iso_s(lo + 60), "yes_price_dollars": "0.4", "count_fp": "2"}]
+
+
+def test_volume_refresh_marks_series_complete_and_recorder_waits_for_the_rest(tmp_path):
+    store = rec.Store(tmp_path)
+    vol = rec.refresh_volumes(VolumeClient(A), store, A, series=("KXNHLPTS", "KXNHLGOAL"))
+    assert len(vol) == 3 and set(vol.contracts) == {2.0}
+    assert set(rec.volume_status(store)) == {"KXNHLPTS", "KXNHLGOAL"}
+    # a refresh stopped at its deadline marks nothing complete
+    store2 = rec.Store(tmp_path / "b")
+    rec.refresh_volumes(VolumeClient(A), store2, A, series=("KXNHLPTS",), deadline=0)
+    assert rec.volume_status(store2) == {}
+    r = rec.Recorder(FakeClient(A), store2, vol, ready=set())
+    r.refresh_markets(A)
+    assert r.markets == {} and r.waiting == {"KXNHLPTS"} and not (store2.root / "qualification.jsonl").exists()
 
 
 # --- queue model -------------------------------------------------------------------

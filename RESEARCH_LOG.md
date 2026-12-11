@@ -544,3 +544,35 @@ props, 15,575 totals, 11,087 spreads, 8,930 futures, 2,169 moneylines,
 the venues, then hand-label at least 100 pairs for whether they settle on
 the same thing (as H1-02 did for crypto) before any language model reads
 the texts.
+
+## 2026-12-11: H4-03 operations: the first shift recorded nothing (engineering fix, no rule change)
+
+**What happened.** The first recorder shift (started 10 Dec 18:45 UTC) spent
+its whole 355-minute job limit refreshing event volumes and was cancelled
+before recording began. It wrote no books, trades, qualification decisions
+or heartbeat. `event_volumes.csv` received 385 events, only 73 of them inside
+the 29-day window. No scheduled shift had started by 00:59 UTC. Coverage gap:
+from 10 Dec 18:45 UTC to the next shift's first heartbeat. Reported, never
+filled.
+
+**Cause.** `GET /historical/markets` takes no close-time filter. The client
+passed one anyway, so each series' whole archive came back, and the trades of
+every archived event were fetched (two requests per market at 3 a second).
+
+**Fix (engineering only).**
+- The archive is skipped when the window starts after `GET /historical/cutoff`
+  (public). Otherwise archive markets are filtered by `close_time` in the
+  client. The trade cutoff is used the same way.
+- The volume refresh is capped at 150 minutes a shift. Progress is saved
+  after every event, and the next shift continues from there.
+- A series counts as refreshed only when all its in-window events are in.
+  Until then its events are neither decided nor recorded, because the
+  registered rule needs the 28-day median, which cannot be taken from part of
+  the events. Waiting series are listed in the heartbeat
+  (`series_waiting_for_volumes`) and reported as coverage gaps.
+- The 312 out-of-window rows stay in `event_volumes.csv` (append-only).
+  Qualification reads only the 28 days before each window start, so they are
+  unused.
+
+Rule H4-B, the orders, the measures and the pass bar are unchanged. No
+outcomes were read. m = 5.

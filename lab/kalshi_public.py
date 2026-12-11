@@ -12,8 +12,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from lab.timeutil import to_seconds
+
 BASE = os.environ.get("KALSHI_PUBLIC_BASE", "https://external-api.kalshi.com/trade-api/v2")
-ALLOWED = ("/series", "/events", "/markets", "/historical/markets", "/historical/trades")
+ALLOWED = ("/series", "/events", "/markets", "/historical/markets", "/historical/trades", "/historical/cutoff")
 FORBIDDEN = ("portfolio", "order", "balance", "position", "fills")
 
 
@@ -37,6 +39,8 @@ class Client:
         self._lock = threading.Lock()
         self.requests = 0
         self.errors = 0
+        self._cutoffs: dict[str, float] = {}
+        self._cutoffs_at = -1e18
 
     def _wait(self):
         with self._lock:
@@ -83,22 +87,49 @@ class Client:
                 return out
         raise RuntimeError(f"{path}: more than {max_pages} pages")
 
+    def cutoffs(self) -> dict[str, float]:
+        """Unix seconds before which markets (settled) and trades (created)
+        live only in the historical archive. Refreshed hourly; {} if unknown."""
+        if time.monotonic() - self._cutoffs_at > 3600:
+            self._cutoffs_at = time.monotonic()
+            try:
+                c = self.get("/historical/cutoff") or {}
+                self._cutoffs = {k: float(to_seconds([c[k]])[0]) for k in ("market_settled_ts", "trades_created_ts") if c.get(k)}
+            except (urllib.error.URLError, TimeoutError, ValueError):
+                self._cutoffs = {}
+        return self._cutoffs
+
     def markets(self, series: str, status: str | None = None, **ts) -> list:
+        """/historical/markets takes no close-time filter (it returns the
+        series' whole archive), so it is skipped when the window starts after
+        the archive cutoff, and otherwise filtered here by close_time."""
         rows = {}
+        lo, hi = ts.get("min_close_ts"), ts.get("max_close_ts")
         for path in ("/historical/markets", "/markets"):
             params = {"series_ticker": series, **ts}
             if status and path == "/markets":
                 params["status"] = status
-            if path == "/historical/markets" and status == "open":
-                continue
-            for m in self.paged(path, params, "markets"):
-                if m.get("ticker"):
-                    rows[m["ticker"]] = m
+            if path == "/historical/markets":
+                if status == "open":
+                    continue
+                cut = self.cutoffs().get("market_settled_ts")
+                if lo is not None and cut is not None and lo >= cut:
+                    continue
+                params = {"series_ticker": series}
+            got = [m for m in self.paged(path, params, "markets") if m.get("ticker")]
+            if path == "/historical/markets" and (lo is not None or hi is not None) and got:
+                close = to_seconds([m.get("close_time") for m in got])
+                got = [m for m, c in zip(got, close, strict=True)
+                       if c == c and (lo is None or c >= lo) and (hi is None or c <= hi)]
+            for m in got:
+                rows[m["ticker"]] = m
         return list(rows.values())
 
     def trades(self, ticker: str, min_ts: int, max_ts: int) -> list:
         rows = {}
-        for path in ("/historical/trades", "/markets/trades"):
+        cut = self.cutoffs().get("trades_created_ts")
+        paths = ("/markets/trades",) if cut is not None and min_ts >= cut else ("/historical/trades", "/markets/trades")
+        for path in paths:
             got = self.paged(path, {"ticker": ticker, "min_ts": int(min_ts), "max_ts": int(max_ts)}, "trades")
             for t in got:
                 rows[t.get("trade_id") or (t.get("created_time"), t.get("count_fp"), t.get("yes_price_dollars"))] = t

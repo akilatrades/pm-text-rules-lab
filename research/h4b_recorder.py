@@ -37,6 +37,7 @@ MARKET_REFRESH_S = 600
 BOOKS_UNTIL_S = 2 * 3600  # books continue to 2 h before anchor (log, 2026-12-10)
 SCHEMA = 1
 CAPACITY_SHARE = 0.8  # share of the request budget spent on books
+VOLUME_BUDGET_S = 150 * 60  # longest a shift spends on the volume refresh before recording
 
 
 def capacity(rate: float) -> int:
@@ -91,36 +92,65 @@ def window_volume(client: Client, m: dict) -> float:
     return total
 
 
+def volume_status(store: Store) -> dict[str, float]:
+    """Series whose volume refresh last finished, and when (Unix seconds)."""
+    p = store.root / "volumes_status.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
 def refresh_volumes(client: Client, store: Store, now: float, series=h4b.SERIES,
                     deadline: float = float("inf")) -> pd.DataFrame:
     """Window volume of every settled event closing in the last 29 days.
-    Settled events never change, so cached events are not fetched again."""
+    Settled events never change, so cached events are not fetched again.
+    Progress is saved after every event; a series is marked complete in
+    volumes_status.json only when all its events are in."""
     path = store.root / "event_volumes.csv"
     have = pd.read_csv(path) if path.exists() else pd.DataFrame(columns=["series", "event_ticker", "close_ts", "contracts", "markets"])
     known = set(have.event_ticker)
+    status = volume_status(store)
     lo = int(now - h4b.LOOKBACK_S - 86400)
-    rows = []
+    rows: list[dict] = []
+
+    def save():
+        out = pd.concat([have, pd.DataFrame(rows)], ignore_index=True) if rows else have
+        out.to_csv(path, index=False)
+        return out
+
     for s in series:
         if time.time() > deadline:
             print("volume refresh stopped at the deadline; the rest continues next run", flush=True)
             break
-        markets = [m for m in client.markets(s, status="settled", min_close_ts=lo, max_close_ts=int(now))
-                   if h4b.is_ladder_market(m) and m.get("result") in ("yes", "no")]
+        try:
+            markets = [m for m in client.markets(s, status="settled", min_close_ts=lo, max_close_ts=int(now))
+                       if h4b.is_ladder_market(m) and m.get("result") in ("yes", "no")]
+        except RuntimeError as e:  # too many pages: leave the series waiting, keep going
+            print(f"{s}: market list failed ({e}); series stays waiting", flush=True)
+            continue
         by_event: dict[str, list] = {}
         for m in markets:
             by_event.setdefault(m["event_ticker"], []).append(m)
+        new, finished = 0, True
         for ev, ms in by_event.items():
             if ev in known:
                 continue
+            if time.time() > deadline:
+                finished = False
+                break
             vol = sum(window_volume(client, m) for m in ms)
             close = max(float(to_seconds([m["close_time"]])[0]) for m in ms)
             rows.append({"series": s, "event_ticker": ev, "close_ts": close, "contracts": vol, "markets": len(ms)})
-        print(f"{s}: {len(by_event)} settled events in window, {sum(r['series'] == s for r in rows)} new", flush=True)
-        out = pd.concat([have, pd.DataFrame(rows)], ignore_index=True) if rows else have
-        out.to_csv(path, index=False)  # saved after every series
-    out = pd.concat([have, pd.DataFrame(rows)], ignore_index=True) if rows else have
-    out.to_csv(path, index=False)
-    return out
+            known.add(ev)
+            new += 1
+            if new % 25 == 0:
+                save()
+        save()
+        if finished:
+            status[s] = now
+            tmp = store.root / "volumes_status.json.tmp"
+            tmp.write_text(json.dumps(status, indent=1))
+            tmp.replace(store.root / "volumes_status.json")
+        print(f"{s}: {len(by_event)} settled events in window, {new} new{'' if finished else ', stopped at the deadline'}", flush=True)
+    return save()
 
 
 def qualification(volumes: pd.DataFrame, series: str, as_of: float) -> h4b.Qualification:
@@ -132,8 +162,13 @@ def qualification(volumes: pd.DataFrame, series: str, as_of: float) -> h4b.Quali
 
 
 class Recorder:
-    def __init__(self, client: Client, store: Store, volumes: pd.DataFrame, rate: float = 3.0):
+    def __init__(self, client: Client, store: Store, volumes: pd.DataFrame, rate: float = 3.0,
+                 ready: set[str] | None = None):
+        """ready: series whose volume refresh has finished. Events of other
+        series are neither decided nor recorded until it has (None = all)."""
         self.client, self.store, self.volumes = client, store, volumes
+        self.ready = ready
+        self.waiting: set[str] = set()
         self.cap = capacity(rate)
         self.eligible = 0
         self.trades_since = None
@@ -146,6 +181,7 @@ class Recorder:
 
     def refresh_markets(self, now: float) -> None:
         keep = {}
+        self.waiting = set()
         for s in h4b.SERIES:
             for m in self.client.markets(s, status="open", min_close_ts=int(now), max_close_ts=int(now + 3 * 86400)):
                 if not h4b.is_ladder_market({**m, "volume_fp": 1}):  # open markets may have no volume yet
@@ -154,6 +190,9 @@ class Recorder:
                 if not (a - h4b.WINDOW_START_S - MARKET_REFRESH_S <= now <= a - BOOKS_UNTIL_S):
                     continue
                 ev = m["event_ticker"]
+                if self.ready is not None and s not in self.ready:
+                    self.waiting.add(s)
+                    continue
                 if ev not in self.decided:
                     q = qualification(self.volumes, s, a - h4b.WINDOW_START_S)
                     self.decided[ev] = q.qualifies
@@ -223,6 +262,7 @@ class Recorder:
         self.cycle_seconds = (self.cycle_seconds + [took])[-60:]
         self.store.heartbeat({"time": iso(time.time()), "markets": len(self.markets),
                               "eligible_markets": self.eligible, "capacity": self.cap,
+                              "series_waiting_for_volumes": sorted(self.waiting),
                               "requests": self.client.requests, "errors": self.client.errors,
                               "median_cycle_s": sorted(self.cycle_seconds)[len(self.cycle_seconds) // 2]})
 
@@ -236,14 +276,17 @@ def cmd_qualify(client, store):
 
 
 def cmd_record(client, store, minutes: float | None = None):
-    stop_at = time.time() + 60 * minutes if minutes else float("inf")
-    vol = refresh_volumes(client, store, time.time(), deadline=stop_at - 600)
-    rec = Recorder(client, store, vol, rate=client.rate)
+    start = time.time()
+    stop_at = start + 60 * minutes if minutes else float("inf")
+    vol = refresh_volumes(client, store, start, deadline=min(stop_at - 600, start + VOLUME_BUDGET_S))
+    rec = Recorder(client, store, vol, rate=client.rate, ready=set(volume_status(store)))
+    print(f"recording; series waiting for volumes: {len(h4b.SERIES) - len(rec.ready)}", flush=True)
     last_volume_refresh = time.time()
     while time.time() < stop_at:
         now = time.time()
         if now - last_volume_refresh > 86400:
-            rec.volumes = refresh_volumes(client, store, now)
+            rec.volumes = refresh_volumes(client, store, now, deadline=now + VOLUME_BUDGET_S)
+            rec.ready = set(volume_status(store))
             last_volume_refresh = now
         try:
             rec.cycle(now)
