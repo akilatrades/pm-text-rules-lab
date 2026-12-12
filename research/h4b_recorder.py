@@ -55,6 +55,16 @@ def sample(tickers, cap: int) -> list[str]:
     return sorted(tickers, key=lambda t: hashlib.sha256(t.encode()).hexdigest())[:cap]
 
 
+def choose(eligible: dict, current: dict, cap: int) -> dict:
+    """At most `cap` markets: those already being recorded stay (lowest SHA-256 first if even they
+    exceed the cap), and new ones join in SHA-256 order while there is room. Unrelated to outcomes."""
+    if len(eligible) <= cap:
+        return eligible
+    stay = sample([t for t in eligible if t in current], cap)
+    new = [t for t in sample(list(eligible), len(eligible)) if t not in current][: cap - len(stay)]
+    return {t: eligible[t] for t in stay + new}
+
+
 def iso(ts: float) -> str:
     return datetime.fromtimestamp(ts, UTC).isoformat().replace("+00:00", "Z")
 
@@ -215,9 +225,7 @@ class Recorder:
                 if self.decided[ev]:
                     keep[m["ticker"]] = m
         self.eligible = len(keep)
-        if len(keep) > self.cap:
-            chosen = set(sample(keep, self.cap))
-            keep = {t: m for t, m in keep.items() if t in chosen or t in self.markets}
+        keep = choose(keep, self.markets, self.cap)
         for t, m in keep.items():
             if t not in self.markets:
                 self.store.write({"event_type": "market_snapshot", "market_id": t, "event_id": m["event_ticker"],

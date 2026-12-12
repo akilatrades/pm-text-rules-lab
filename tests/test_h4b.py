@@ -353,6 +353,21 @@ def test_sampling_is_deterministic_and_capped():
     assert rec.capacity(3.0) == 142
 
 
+def test_choose_never_exceeds_capacity_and_keeps_markets_being_recorded():
+    first = {f"M-{i}": {} for i in range(5)}
+    cur = rec.choose(first, {}, 3)
+    assert len(cur) == 3 and list(cur) == rec.sample(first, 3)
+    more = {**first, **{f"N-{i}": {} for i in range(20)}}  # later windows open
+    nxt = rec.choose(more, cur, 3)
+    assert nxt.keys() == cur.keys()  # full: the markets being recorded stay, nothing is added
+    gone = {t: m for t, m in more.items() if t not in list(cur)[:1]}  # one recorded market's window closed
+    after = rec.choose(gone, {t: {} for t in list(cur)[1:]}, 3)
+    assert len(after) == 3 and set(list(cur)[1:]) <= set(after)
+    added = (set(after) - set(cur)).pop()
+    assert added == next(t for t in rec.sample(list(gone), len(gone)) if t not in cur)  # SHA-256 order
+    assert rec.choose(first, {}, 10) == first
+
+
 def test_nba_report_urls_match_the_published_pattern():
     from datetime import date
 

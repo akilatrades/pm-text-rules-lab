@@ -655,3 +655,39 @@ starts from `main`).**
 
 Rule H4-B, the orders, the measures and the pass bar are unchanged. No
 outcomes were read. m = 5.
+
+## 2026-12-12 (01:05 UTC): H4-03 operations: shift 6 clean; capacity cap enforced (engineering only)
+
+**Shift 6 was clean** (18:46 UTC 11 Dec to 00:27 UTC 12 Dec, commit
+5ff22f8).
+- All 42 series had their volumes, including NHL points and NHL goals.
+- No 429s, no failed trade polls, no failed cycles, no `trade_feed_gap`
+  records. The only gaps on file are the 27 from shift 4 (pre-fix; none
+  longer than 240 s).
+- Heartbeat: 53,788 requests, 0 errors, 0 throttled.
+- 11 Dec, cumulative since the first books: 64,984 book snapshots across 152
+  markets in 5 events, and 1,087 public trades.
+- 40 qualification decisions so far.
+- The chain started shift 7 at 00:27 UTC.
+
+**Problem.** The heartbeat showed 151 markets tracked against a capacity of
+142, and a median cycle of 74 s against the registered 60 s cadence. The
+scorer's G3 counts a quote as stale after 90 s, so on a busy slate orders
+would have been gated.
+
+**Cause.** The SHA-256 subset was taken from all eligible markets, and the
+markets already being recorded were then added on top, so the tracked set
+grew past the cap as more windows opened.
+
+**Fix.** At most `capacity` markets are tracked:
+- markets already being recorded stay;
+- new markets join in SHA-256 order only while there is room.
+
+This is what the 2026-12-10 capacity entry describes. The share recorded
+(markets against eligible markets) stays in the heartbeat and is reported
+with the result. Shift 7 runs the old code, but Friday's windows close
+during it and Saturday's open after it ends. Shift 8 starts from `main`
+with the fix.
+
+Rule H4-B, the orders, the measures and the pass bar are unchanged. No
+outcomes were read. m = 5.
