@@ -1053,3 +1053,6 @@
 {"event_ticker": "KXNHLPTS-26DEC17LAPIT", "series": "KXNHLPTS", "as_of": 1797512400.0, "prior_events": 204, "median_contracts": 7018.0, "qualifies": false, "decided_at": 1797547759.4172447}
 {"event_ticker": "KXNHLPTS-26DEC17DETWSH", "series": "KXNHLPTS", "as_of": 1797512400.0, "prior_events": 204, "median_contracts": 7018.0, "qualifies": false, "decided_at": 1797547759.4172447}
 {"event_ticker": "KXNHLPTS-26DEC17CGYTB", "series": "KXNHLPTS", "as_of": 1797512400.0, "prior_events": 204, "median_contracts": 7018.0, "qualifies": false, "decided_at": 1797547759.4172447}
+{"event_ticker": "KXNHLGOAL-26DEC18CHIOTT", "series": "KXNHLGOAL", "as_of": 1797577200.0, "prior_events": 199, "median_contracts": 38401.939999999995, "qualifies": false, "decided_at": 1797576660.3238397}
+{"event_ticker": "KXNHLAST-26DEC18CHIOTT", "series": "KXNHLAST", "as_of": 1797577200.0, "prior_events": 199, "median_contracts": 2150.3199999999997, "qualifies": true, "decided_at": 1797582105.241935}
+{"event_ticker": "KXNHLPTS-26DEC18CHIOTT", "series": "KXNHLPTS", "as_of": 1797577200.0, "prior_events": 199, "median_contracts": 7263.259999999999, "qualifies": false, "decided_at": 1797583325.7558966}
