@@ -1,12 +1,12 @@
 {
- "time": "2026-12-18T21:34:46.847222Z",
- "markets": 142,
- "eligible_markets": 351,
+ "time": "2026-12-19T03:17:13.135679Z",
+ "markets": 31,
+ "eligible_markets": 31,
  "capacity": 142,
  "series_waiting_for_volumes": [],
- "requests": 56925,
- "errors": 0,
- "trade_feed_gaps": 0,
- "throttled": 0,
- "median_cycle_s": 64.09410572052002
+ "requests": 54414,
+ "errors": 963,
+ "trade_feed_gaps": 7,
+ "throttled": 963,
+ "median_cycle_s": 28.86849808692932
 }
