@@ -2110,3 +2110,12 @@
 {"event_ticker": "KXNFLREC-26DEC24HOUPHI", "series": "KXNFLREC", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 91375.975, "qualifies": false, "decided_at": 1798140396.8153758}
 {"event_ticker": "KXNFLRECYDS-26DEC24HOUPHI", "series": "KXNFLRECYDS", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 198201.775, "qualifies": false, "decided_at": 1798140396.8153758}
 {"event_ticker": "KXNFLRSHYDS-26DEC24HOUPHI", "series": "KXNFLRSHYDS", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 183053.115, "qualifies": false, "decided_at": 1798140396.8153758}
+{"event_ticker": "KXNFLFFPTS-26DEC24HOUPHI", "series": "KXNFLFFPTS", "as_of": 1798121700.0, "prior_events": 41, "median_contracts": 2043.97, "qualifies": true, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNFLLONGREC-26DEC24HOUPHI", "series": "KXNFLLONGREC", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 2824.6, "qualifies": true, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNFLPASSTDS-26DEC24HOUPHI", "series": "KXNFLPASSTDS", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 18740.225, "qualifies": false, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNFLPASSYDS-26DEC24HOUPHI", "series": "KXNFLPASSYDS", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 60657.375, "qualifies": false, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNFLREC-26DEC24HOUPHI", "series": "KXNFLREC", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 91375.975, "qualifies": false, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNFLRECYDS-26DEC24HOUPHI", "series": "KXNFLRECYDS", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 198201.775, "qualifies": false, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNFLRSHYDS-26DEC24HOUPHI", "series": "KXNFLRSHYDS", "as_of": 1798121700.0, "prior_events": 60, "median_contracts": 183053.115, "qualifies": false, "decided_at": 1798161001.6931186}
+{"event_ticker": "KXNBABLK-26DEC25SASNYK", "series": "KXNBABLK", "as_of": 1798178400.0, "prior_events": 180, "median_contracts": 2395.09, "qualifies": true, "decided_at": 1798178050.8767357}
+{"event_ticker": "KXNBASTL-26DEC25SASNYK", "series": "KXNBASTL", "as_of": 1798178400.0, "prior_events": 183, "median_contracts": 3466.36, "qualifies": false, "decided_at": 1798178050.8767357}
