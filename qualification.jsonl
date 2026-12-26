@@ -2199,3 +2199,14 @@
 {"event_ticker": "KXNFLRSHYDS-26DEC25LARSEA", "series": "KXNFLRSHYDS", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 179358.11000000004, "qualifies": false, "decided_at": 1798222919.420212}
 {"event_ticker": "KXNFLRSHYDS-26DEC25BUFDEN", "series": "KXNFLRSHYDS", "as_of": 1798194600.0, "prior_events": 58, "median_contracts": 179358.11000000004, "qualifies": false, "decided_at": 1798222919.420212}
 {"event_ticker": "KXNFLRSHYDS-26DEC25GBCHI", "series": "KXNFLRSHYDS", "as_of": 1798182000.0, "prior_events": 58, "median_contracts": 179358.11000000004, "qualifies": false, "decided_at": 1798222919.420212}
+{"event_ticker": "KXNBABLK-26DEC25DENGSW", "series": "KXNBABLK", "as_of": 1798216200.0, "prior_events": 180, "median_contracts": 2395.09, "qualifies": true, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNBABLK-26DEC25OKCMIN", "series": "KXNBABLK", "as_of": 1798207200.0, "prior_events": 180, "median_contracts": 2395.09, "qualifies": true, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNBASTL-26DEC25DENGSW", "series": "KXNBASTL", "as_of": 1798216200.0, "prior_events": 183, "median_contracts": 3466.36, "qualifies": false, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNBASTL-26DEC25OKCMIN", "series": "KXNBASTL", "as_of": 1798207200.0, "prior_events": 183, "median_contracts": 3466.36, "qualifies": false, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLFFPTS-26DEC25LARSEA", "series": "KXNFLFFPTS", "as_of": 1798208100.0, "prior_events": 40, "median_contracts": 1993.4199999999998, "qualifies": true, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLLONGREC-26DEC25LARSEA", "series": "KXNFLLONGREC", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 2569.115, "qualifies": true, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLPASSTDS-26DEC25LARSEA", "series": "KXNFLPASSTDS", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 18603.73, "qualifies": false, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLPASSYDS-26DEC25LARSEA", "series": "KXNFLPASSYDS", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 59521.645000000004, "qualifies": false, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLREC-26DEC25LARSEA", "series": "KXNFLREC", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 85998.35500000001, "qualifies": false, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLRECYDS-26DEC25LARSEA", "series": "KXNFLRECYDS", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 196620.28999999998, "qualifies": false, "decided_at": 1798243700.1915035}
+{"event_ticker": "KXNFLRSHYDS-26DEC25LARSEA", "series": "KXNFLRSHYDS", "as_of": 1798208100.0, "prior_events": 58, "median_contracts": 179358.11000000004, "qualifies": false, "decided_at": 1798243700.1915035}
