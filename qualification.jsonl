@@ -2835,3 +2835,10 @@
 {"event_ticker": "KXNHLPTS-26DEC28NSHFLA", "series": "KXNHLPTS", "as_of": 1798462800.0, "prior_events": 189, "median_contracts": 8954.6, "qualifies": false, "decided_at": 1798491642.788049}
 {"event_ticker": "KXNHLPTS-26DEC28EDMWSH", "series": "KXNHLPTS", "as_of": 1798462800.0, "prior_events": 189, "median_contracts": 8954.6, "qualifies": false, "decided_at": 1798491642.788049}
 {"event_ticker": "KXNHLPTS-26DEC28DETBUF", "series": "KXNHLPTS", "as_of": 1798462800.0, "prior_events": 189, "median_contracts": 8954.6, "qualifies": false, "decided_at": 1798491642.788049}
+{"event_ticker": "KXNBABLK-26DEC28MINDEN", "series": "KXNBABLK", "as_of": 1798475400.0, "prior_events": 179, "median_contracts": 2675.0899999999997, "qualifies": true, "decided_at": 1798512391.407733}
+{"event_ticker": "KXNBABLK-26DEC28GSWPHX", "series": "KXNBABLK", "as_of": 1798470000.0, "prior_events": 179, "median_contracts": 2675.0899999999997, "qualifies": true, "decided_at": 1798512391.407733}
+{"event_ticker": "KXNBASTL-26DEC28MINDEN", "series": "KXNBASTL", "as_of": 1798475400.0, "prior_events": 182, "median_contracts": 3613.035, "qualifies": false, "decided_at": 1798512391.407733}
+{"event_ticker": "KXNBASTL-26DEC28GSWPHX", "series": "KXNBASTL", "as_of": 1798470000.0, "prior_events": 182, "median_contracts": 3613.035, "qualifies": false, "decided_at": 1798512391.407733}
+{"event_ticker": "KXNHLAST-26DEC28LAVAN", "series": "KXNHLAST", "as_of": 1798471800.0, "prior_events": 189, "median_contracts": 2846.24, "qualifies": true, "decided_at": 1798512391.407733}
+{"event_ticker": "KXNHLGOAL-26DEC28LAVAN", "series": "KXNHLGOAL", "as_of": 1798471800.0, "prior_events": 189, "median_contracts": 44958.57, "qualifies": false, "decided_at": 1798512391.407733}
+{"event_ticker": "KXNHLPTS-26DEC28LAVAN", "series": "KXNHLPTS", "as_of": 1798471800.0, "prior_events": 189, "median_contracts": 8954.6, "qualifies": false, "decided_at": 1798512391.407733}
